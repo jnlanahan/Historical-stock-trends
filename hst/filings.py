@@ -68,6 +68,12 @@ def outcomes_for(annual: pd.DataFrame, idx: pd.DataFrame, horizon_days: int = 36
         row = {"cik": r["cik"], "accessionNumber": r["accessionNumber"]}
         for code in EVENT_ITEMS:
             row[f"ev_{code.replace('.', '_')}"] = int(code in items)
+        # Same events in the year BEFORE the 10-K, to tell foreshadowing from
+        # a company describing something already under way.
+        ep = eights[(eights["acceptance"] > t0 - pd.Timedelta(days=horizon_days)) & (eights["acceptance"] <= t0)]
+        prior = {i for lst in ep["item_list"] for i in lst}
+        for code in EVENT_ITEMS:
+            row[f"prior_ev_{code.replace('.', '_')}"] = int(code in prior)
         row["ev_nt_10k"] = int(w["form"].isin({"NT 10-K", "NT 10-K/A"}).any())
         row["ev_10k_amend"] = int((w["form"] == "10-K/A").any())
         row["ev_delisting_form25"] = int(w["form"].isin({"25", "25-NSE"}).any())

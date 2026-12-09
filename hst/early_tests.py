@@ -133,13 +133,20 @@ def foreshadowing(df: pd.DataFrame) -> list[dict]:
             ev = f"ev_{item.replace('.', '_')}"
             if ev not in df:
                 continue
-            d = df[[col, ev]].dropna()
+            pcol = "prior_" + ev
+            fresh_only = pcol in df
+            d = df[[col, ev] + ([pcol] if fresh_only else [])].dropna()
+            if fresh_only:
+                # Only firm-years with no such event in the prior 12 months:
+                # the risk is new and the event has not happened yet.
+                d = d[d[pcol] == 0]
             added = d[d[col] > 0][ev]
             not_added = d[d[col] == 0][ev]
             if len(added) < 10:
                 continue
             rows.append({
                 "topic": t, "8k_item": item, "firm_years_added": int(len(added)),
+                "excludes_prior_year_event": bool(fresh_only),
                 "event_rate_if_added": float(added.mean()),
                 "event_rate_otherwise": float(not_added.mean()),
                 "lift": float(added.mean() / not_added.mean()) if not_added.mean() else None,
