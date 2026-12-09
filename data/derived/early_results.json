@@ -4757,6 +4757,7 @@
    "topic": "cybersecurity",
    "8k_item": "1.05",
    "firm_years_added": 207,
+   "excludes_prior_year_event": true,
    "event_rate_if_added": 0.0,
    "event_rate_otherwise": 0.0,
    "lift": null,
@@ -4766,100 +4767,91 @@
    "topic": "going_concern_liquidity",
    "8k_item": "1.03",
    "firm_years_added": 130,
+   "excludes_prior_year_event": true,
    "event_rate_if_added": 0.015384615384615385,
-   "event_rate_otherwise": 0.0035460992907801418,
-   "lift": 4.338461538461539,
-   "p_fisher": 0.13428803301254216
+   "event_rate_otherwise": 0.0035587188612099642,
+   "lift": 4.323076923076924,
+   "p_fisher": 0.13500061374946676
   },
   {
    "topic": "going_concern_liquidity",
    "8k_item": "2.04",
-   "firm_years_added": 130,
-   "event_rate_if_added": 0.05384615384615385,
-   "event_rate_otherwise": 0.02009456264775414,
-   "lift": 2.6796380090497736,
-   "p_fisher": 0.03086344497537338
+   "firm_years_added": 128,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.0546875,
+   "event_rate_otherwise": 0.014545454545454545,
+   "lift": 3.759765625,
+   "p_fisher": 0.008360379506246561
   },
   {
    "topic": "debt_covenants",
    "8k_item": "2.04",
-   "firm_years_added": 123,
-   "event_rate_if_added": 0.04878048780487805,
-   "event_rate_otherwise": 0.021101992966002344,
-   "lift": 2.3116531165311653,
-   "p_fisher": 0.07012566646200559
+   "firm_years_added": 120,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.041666666666666664,
+   "event_rate_otherwise": 0.01680672268907563,
+   "lift": 2.4791666666666665,
+   "p_fisher": 0.0790328646359436
   },
   {
    "topic": "debt_covenants",
    "8k_item": "1.03",
-   "firm_years_added": 123,
-   "event_rate_if_added": 0.008130081300813009,
+   "firm_years_added": 120,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.008333333333333333,
    "event_rate_otherwise": 0.004689331770222743,
-   "lift": 1.7337398373983743,
-   "p_fisher": 0.49084231108723786
-  },
-  {
-   "topic": "customer_concentration",
-   "8k_item": "1.02",
-   "firm_years_added": 10,
-   "event_rate_if_added": 0.1,
-   "event_rate_otherwise": 0.15734989648033126,
-   "lift": 0.6355263157894737,
-   "p_fisher": 0.8198015593240588
-  },
-  {
-   "topic": "key_personnel",
-   "8k_item": "5.02",
-   "firm_years_added": 77,
-   "event_rate_if_added": 0.935064935064935,
-   "event_rate_otherwise": 0.899888765294772,
-   "lift": 1.0390894643057806,
-   "p_fisher": 0.21701913093918046
+   "lift": 1.7770833333333333,
+   "p_fisher": 0.48292807779659847
   },
   {
    "topic": "internal_control",
    "8k_item": "4.02",
    "firm_years_added": 56,
+   "excludes_prior_year_event": true,
    "event_rate_if_added": 0.05357142857142857,
-   "event_rate_otherwise": 0.007608695652173913,
-   "lift": 7.040816326530612,
-   "p_fisher": 0.01611090996873243
+   "event_rate_otherwise": 0.007683863885839737,
+   "lift": 6.971938775510203,
+   "p_fisher": 0.016519986947285625
   },
   {
    "topic": "internal_control",
    "8k_item": "4.01",
-   "firm_years_added": 56,
-   "event_rate_if_added": 0.05357142857142857,
-   "event_rate_otherwise": 0.015217391304347827,
-   "lift": 3.520408163265306,
-   "p_fisher": 0.06862711589921724
+   "firm_years_added": 55,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.05454545454545454,
+   "event_rate_otherwise": 0.014396456256921373,
+   "lift": 3.788811188811189,
+   "p_fisher": 0.05890883284738385
   },
   {
    "topic": "impairment",
    "8k_item": "2.06",
-   "firm_years_added": 96,
-   "event_rate_if_added": 0.0625,
-   "event_rate_otherwise": 0.038636363636363635,
-   "lift": 1.6176470588235294,
-   "p_fisher": 0.1920094870274142
+   "firm_years_added": 91,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.054945054945054944,
+   "event_rate_otherwise": 0.03076923076923077,
+   "lift": 1.7857142857142856,
+   "p_fisher": 0.17503486766745605
   },
   {
    "topic": "restructuring",
    "8k_item": "2.05",
-   "firm_years_added": 50,
-   "event_rate_if_added": 0.2,
-   "event_rate_otherwise": 0.056155507559395246,
-   "lift": 3.5615384615384618,
-   "p_fisher": 0.0007060208174555615
+   "firm_years_added": 43,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.18604651162790697,
+   "event_rate_otherwise": 0.04377880184331797,
+   "lift": 4.24969400244798,
+   "p_fisher": 0.0008640935644203363
   },
   {
    "topic": "listing",
    "8k_item": "3.01",
-   "firm_years_added": 14,
-   "event_rate_if_added": 0.21428571428571427,
-   "event_rate_otherwise": 0.02598752598752599,
-   "lift": 8.245714285714286,
-   "p_fisher": 0.006235490382616557
+   "firm_years_added": 13,
+   "excludes_prior_year_event": true,
+   "event_rate_if_added": 0.15384615384615385,
+   "event_rate_otherwise": 0.025559105431309903,
+   "lift": 6.01923076923077,
+   "p_fisher": 0.04651781292096026
   }
  ]
 }

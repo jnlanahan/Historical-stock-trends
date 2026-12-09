@@ -1,9 +1,9 @@
-# Pipeline run 2026-12-09 13:40 UTC
+# Pipeline run 2026-12-09 22:59 UTC
 
 - SEC archive refused this client (403 from SEC for https://www.sec.gov/Archives/edgar/data/320...); using EDGAR-CORPUS text (filings to 2020)
 - Text source: hf
 - Universe: 861 filers with public float >= $2B in frame CY2013Q2I
-- Sample: 150 companies across 22 sectors (seed 20261209)
+- Sample: 857 companies across 22 sectors (seed 20261209)
 - EDGAR-CORPUS 2012/train: cached
 - EDGAR-CORPUS 2012/validate: cached
 - EDGAR-CORPUS 2012/test: cached
@@ -34,49 +34,49 @@
 - Firm-years with text features: 1063
 - Individual risk factors parsed: 69541
 - Major-customer mentions: 88
-- Errors: 42
+- Errors: 5185
 
 ## Section extraction notes (count of firm-years)
 - source:edgar-corpus: 1063
 
 ## First errors
-- 8818: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 8818: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 93556: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 93556: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 216228: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 216228: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 200406: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 200406: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 350563: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 354869: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 703360: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 721683: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 768251: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 773840: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 789073: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 817366: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 849213: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 895421: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 895421: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 895655: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 916365: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 921847: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 916540: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 916540: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 1015780: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 1096343: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 1091862: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1110803: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 1110803: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 1125920: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 1275283: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1315695: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 1305294: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 1336920: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 1373835: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1410838: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 1386926: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1524471: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 1555365: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1560443: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 3570: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 1800: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 2488: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 4281: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 4977: 2019: FileNotFoundError: not in EDGAR-CORPUS

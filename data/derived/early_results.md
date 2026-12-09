@@ -53,17 +53,15 @@ Spread = worst-quintile minus best-quintile outcome, signed so positive means th
 
 | topic added | 8-K item | firm-years | rate if added | rate otherwise | lift | p (one-sided) |
 |---|---|---|---|---|---|---|
-| listing | 3.01 | 14 | 0.214 | 0.026 | 8.25 | 0.006 |
-| internal_control | 4.02 | 56 | 0.054 | 0.008 | 7.04 | 0.016 |
-| going_concern_liquidity | 1.03 | 130 | 0.015 | 0.004 | 4.34 | 0.134 |
-| restructuring | 2.05 | 50 | 0.200 | 0.056 | 3.56 | 0.001 |
-| internal_control | 4.01 | 56 | 0.054 | 0.015 | 3.52 | 0.069 |
-| going_concern_liquidity | 2.04 | 130 | 0.054 | 0.020 | 2.68 | 0.031 |
-| debt_covenants | 2.04 | 123 | 0.049 | 0.021 | 2.31 | 0.070 |
-| debt_covenants | 1.03 | 123 | 0.008 | 0.005 | 1.73 | 0.491 |
-| impairment | 2.06 | 96 | 0.062 | 0.039 | 1.62 | 0.192 |
-| key_personnel | 5.02 | 77 | 0.935 | 0.900 | 1.04 | 0.217 |
-| customer_concentration | 1.02 | 10 | 0.100 | 0.157 | 0.64 | 0.820 |
+| internal_control | 4.02 | 56 | 0.054 | 0.008 | 6.97 | 0.017 |
+| listing | 3.01 | 13 | 0.154 | 0.026 | 6.02 | 0.047 |
+| going_concern_liquidity | 1.03 | 130 | 0.015 | 0.004 | 4.32 | 0.135 |
+| restructuring | 2.05 | 43 | 0.186 | 0.044 | 4.25 | 0.001 |
+| internal_control | 4.01 | 55 | 0.055 | 0.014 | 3.79 | 0.059 |
+| going_concern_liquidity | 2.04 | 128 | 0.055 | 0.015 | 3.76 | 0.008 |
+| debt_covenants | 2.04 | 120 | 0.042 | 0.017 | 2.48 | 0.079 |
+| impairment | 2.06 | 91 | 0.055 | 0.031 | 1.79 | 0.175 |
+| debt_covenants | 1.03 | 120 | 0.008 | 0.005 | 1.78 | 0.483 |
 | cybersecurity | 1.05 | 207 | 0.000 | 0.000 | nan | 1.000 |
 
 ## Signal coverage (share of firm-years with a value)
