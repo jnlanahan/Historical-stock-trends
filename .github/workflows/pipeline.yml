@@ -1,0 +1,68 @@
+name: text-signals-pipeline
+
+on:
+  push:
+    branches: [feat/text-signals-pipeline]
+    paths:
+      - "hst/**"
+      - "tests/**"
+      - "pipeline.env"
+      - "requirements.txt"
+      - ".github/workflows/pipeline.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pipeline-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - name: Install
+        run: pip install -r requirements.txt pysentiment2
+      - name: Unit tests
+        run: python -m pytest -q tests
+      - name: Restore SEC download cache
+        uses: actions/cache@v4
+        with:
+          path: |
+            data/raw
+            data/sections
+          key: sec-cache-${{ github.run_id }}
+          restore-keys: sec-cache-
+      - name: Run pipeline
+        env:
+          SEC_USER_AGENT_VAR: ${{ vars.SEC_USER_AGENT }}
+        run: |
+          set -a; source pipeline.env; set +a
+          if [ -n "$SEC_USER_AGENT_VAR" ]; then export SEC_USER_AGENT="$SEC_USER_AGENT_VAR"; fi
+          ARGS="--sample $SAMPLE --workers $WORKERS"
+          if [ "$QUICK" = "1" ]; then ARGS="$ARGS --quick"; fi
+          python -m hst.run $ARGS 2>&1 | tee data/derived/run_stdout.txt
+          python -m hst.early_tests
+      - name: Save a few extracted sections for inspection
+        if: always()
+        run: |
+          mkdir -p data/derived/samples
+          find data/sections -name '*.json.gz' | sort | head -6 | while read f; do
+            cp "$f" "data/derived/samples/$(echo $f | tr '/' '_' | sed 's/^data_sections_//')"
+          done || true
+      - name: Commit structured outputs
+        if: always()
+        run: |
+          git config user.name "pipeline-bot"
+          git config user.email "pipeline-bot@users.noreply.github.com"
+          git add -f data/derived
+          git commit -m "data: pipeline outputs from run ${{ github.run_id }}" || echo "nothing to commit"
+          git pull --rebase origin ${{ github.ref_name }} || true
+          git push origin HEAD:${{ github.ref_name }}
