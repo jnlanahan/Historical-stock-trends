@@ -38,6 +38,14 @@ def load_sections(cik: int, row) -> dict:
 
 
 def process_firm(cik: int) -> dict:
+    """Everything for one company, with any crash reported instead of raised."""
+    try:
+        return _process_firm(cik)
+    except Exception:  # noqa: BLE001
+        return {"cik": cik, "errors": ["crash: " + traceback.format_exc()[-1500:]]}
+
+
+def _process_firm(cik: int) -> dict:
     """Everything for one company. Returns dataframes as records."""
     t0 = time.time()
     out = {"cik": cik, "errors": []}
@@ -158,6 +166,10 @@ def main() -> None:
                 print(f"{i}/{len(futs)} firms done", flush=True)
 
     fy = pd.DataFrame(firm_years)
+    if fy.empty:
+        (config.DERIVED / "run_log.md").write_text("\n".join(log + ["", "## No firm-years produced", ""] + [f"- {e}" for e in errors[:20]]) + "\n")
+        print("\n".join(errors[:20]))
+        raise SystemExit(1)
     fy = fy.merge(sample[["cik", "name", "sector", "sic", "tickers"]], on="cik", how="left")
     fy.to_parquet(config.DERIVED / "firm_years.parquet", index=False)
     pd.DataFrame(rfs).to_parquet(config.DERIVED / "risk_factors.parquet", index=False)
