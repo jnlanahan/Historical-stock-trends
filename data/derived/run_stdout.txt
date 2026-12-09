@@ -1,23 +1,20 @@
-Traceback (most recent call last):
-  File "<frozen runpy>", line 198, in _run_module_as_main
-  File "<frozen runpy>", line 88, in _run_code
-  File "/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/run.py", line 185, in <module>
-    main()
-  File "/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/run.py", line 161, in main
-    fy = fy.merge(sample[["cik", "name", "sector", "sic", "tickers"]], on="cik", how="left")
-         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/frame.py", line 16192, in merge
-    return merge(
-           ^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 391, in merge
-    op = _MergeOperation(
-         ^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 1014, in __init__
-    ) = self._get_merge_keys()
-        ^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/reshape/merge.py", line 1646, in _get_merge_keys
-    left_keys.append(left._get_label_or_level_values(lk))
-                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.12.16/x64/lib/python3.12/site-packages/pandas/core/generic.py", line 1708, in _get_label_or_level_values
-    raise KeyError(key)
-KeyError: 'cik'
+106535: 2022: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/106535/000095017023003217/wy-20221231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+106535: 2023: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/106535/000095017024016434/wy-20231231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+106535: 2024: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/106535/000095017025021254/wy-20241231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+106535: 2025: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/106535/000119312526051422/wy-20251231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+39263: 2022: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/39263/000003926323000008/cfr-20221231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+39263: 2023: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/39263/000003926324000013/cfr-20231231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+39263: 2024: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/39263/000003926325000017/cfr-20241231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+39263: 2025: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/39263/000003926326000011/cfr-20251231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+916540: 2022: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/916540/000091654023000007/dar-20221231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+916540: 2023: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/916540/000091654024000009/dar-20231230.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+916540: 2024: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/916540/000091654025000008/dar-20241228.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+916540: 2025: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/916540/000091654026000008/dar-20260103.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+927066: 2022: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/927066/000092706623000011/dva-20221231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+927066: 2023: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/927066/000092706624000013/dva-20231231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+927066: 2024: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/927066/000092706625000012/dva-20241231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+927066: 2025: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/927066/000092706626000012/dva-20251231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+1521332: 2022: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/1521332/000152133223000013/aptv-20221231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+1521332: 2023: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/1521332/000152133224000011/aptv-20231231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+1521332: 2024: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/1521332/000152133225000010/aptv-20241231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
+1521332: 2025: SecError: 403 from SEC for https://www.sec.gov/Archives/edgar/data/1521332/000152133226000009/aptv-20251231.htm. SEC may require a User-Agent with a contact address; set SEC_USER_AGENT.
