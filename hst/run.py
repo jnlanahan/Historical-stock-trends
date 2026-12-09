@@ -16,7 +16,7 @@ from concurrent.futures import ProcessPoolExecutor, as_completed
 
 import pandas as pd
 
-from . import config, filings, fin_features, kpi, risk_factors, sec, tenk_text, text_features, universe
+from . import config, corpus_hf, filings, fin_features, kpi, risk_factors, sec, tenk_text, text_features, universe
 
 
 def _section_path(cik: int, fy: int):
@@ -24,6 +24,13 @@ def _section_path(cik: int, fy: int):
 
 
 def load_sections(cik: int, row) -> dict:
+    if config.TEXT_SOURCE == "hf":
+        d = corpus_hf.load(cik, int(row["filingDate"].year))
+        if d is None:
+            raise FileNotFoundError("not in EDGAR-CORPUS")
+        d["notes"] = "source:edgar-corpus"
+        d["full_words"] = None
+        return d
     p = _section_path(cik, int(row["fiscal_year"]))
     if p.exists():
         return json.loads(tenk_text.read_gz(p))
@@ -137,6 +144,18 @@ def main() -> None:
     if args.quick:
         config.FIRST_FISCAL_YEAR = config.LAST_FISCAL_YEAR - 3
     log = [f"# Pipeline run {pd.Timestamp.now(tz='UTC'):%Y-%m-%d %H:%M} UTC", ""]
+    if config.TEXT_SOURCE == "auto":
+        try:
+            sec.get("https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm")
+            config.TEXT_SOURCE = "sec"
+        except sec.SecError as e:
+            config.TEXT_SOURCE = "hf"
+            log.append(f"- SEC archive refused this client ({str(e)[:60]}...); using EDGAR-CORPUS text (filings to 2020)")
+    log.append(f"- Text source: {config.TEXT_SOURCE}")
+    if config.TEXT_SOURCE == "hf":
+        config.LAST_FISCAL_YEAR = min(config.LAST_FISCAL_YEAR, 2019)
+        if args.quick:
+            config.FIRST_FISCAL_YEAR = config.LAST_FISCAL_YEAR - 3
     uni = universe.build_universe()
     log.append(f"- Universe: {len(uni)} filers with public float >= ${config.UNIVERSE_MIN_FLOAT/1e9:.0f}B in frame {config.UNIVERSE_FLOAT_FRAME}")
     # SIC lookups for the whole universe are cheap and make the sample stratifiable.
@@ -146,6 +165,11 @@ def main() -> None:
     sample.to_csv(config.DERIVED / "sample.csv", index=False)
     log.append(f"- Sample: {len(sample)} companies across {sample['sector'].nunique()} sectors (seed {config.SAMPLE_SEED})")
 
+    if config.TEXT_SOURCE == "hf":
+        stats = corpus_hf.prefetch(set(int(c) for c in sample["cik"]),
+                                   range(config.FIRST_FISCAL_YEAR, config.LAST_FISCAL_YEAR + 2))
+        log.append(f"- EDGAR-CORPUS records kept by filing year: {stats}")
+        print(log[-1], flush=True)
     # The SEC limit is per client, so split it across worker processes (forked).
     config.SEC_MAX_RPS = max(1.0, config.SEC_MAX_RPS / args.workers)
     firm_years, rfs, custs, errors = [], [], [], []

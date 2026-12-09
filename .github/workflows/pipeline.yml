@@ -33,7 +33,7 @@ jobs:
       - name: Unit tests
         run: python -m pytest -q tests
       - name: Restore SEC download cache
-        uses: actions/cache@v4
+        uses: actions/cache/restore@v4
         with:
           path: |
             data/raw
@@ -52,11 +52,19 @@ jobs:
           set -o pipefail
           python -m hst.run $ARGS 2>&1 | tee data/derived/run_stdout.txt
           python -m hst.early_tests
+      - name: Save download cache
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: |
+            data/raw
+            data/sections
+          key: sec-cache-${{ github.run_id }}
       - name: Save a few extracted sections for inspection
         if: always()
         run: |
           mkdir -p data/derived/samples
-          find data/sections -name '*.json.gz' | sort | head -6 | while read f; do
+          find data/sections -name '*.json.gz' | sort | head -4 | while read f; do
             cp "$f" "data/derived/samples/$(echo $f | tr '/' '_' | sed 's/^data_sections_//')"
           done || true
       - name: Commit structured outputs

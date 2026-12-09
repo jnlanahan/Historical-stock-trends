@@ -1,0 +1,103 @@
+"""Fallback 10-K text source: EDGAR-CORPUS (Loukas et al. 2021) on Hugging Face.
+
+Used when the SEC archive refuses our requests (www.sec.gov asks automated
+clients for a User-Agent with a contact address; set SEC_USER_AGENT to use the
+SEC directly). EDGAR-CORPUS holds 10-K sections already split by item for
+filings from 1993 to 2020, Apache-2.0 licence. Its plain text has no bold
+captions, so risk factors are split into paragraphs rather than captions.
+"""
+from __future__ import annotations
+
+import gzip
+import json
+import re
+
+import requests
+
+from . import config
+
+BASE = "https://huggingface.co/datasets/eloukas/edgar-corpus/resolve/main/{year}/{split}.jsonl"
+DIR = config.SECTIONS / "hf"
+_cik_rx = re.compile(r'"cik"\s*:\s*"?0*(\d+)')
+
+
+def path_for(cik: int, filing_year: int):
+    return DIR / f"{int(cik)}_{int(filing_year)}.json.gz"
+
+
+def prefetch(ciks: set[int], years: range) -> dict:
+    """Stream each year's files once and keep only our companies' records."""
+    DIR.mkdir(parents=True, exist_ok=True)
+    stats = {}
+    for y in years:
+        if y > 2020:
+            continue
+        kept = 0
+        for split in ("train", "validate", "test"):
+            url = BASE.format(year=y, split=split)
+            try:
+                with requests.get(url, stream=True, timeout=120) as r:
+                    if r.status_code != 200:
+                        stats[f"{y}/{split}"] = f"HTTP {r.status_code}"
+                        continue
+                    for raw in r.iter_lines():
+                        m = _cik_rx.search(raw[:400].decode("utf-8", "ignore"))
+                        if not m or int(m.group(1)) not in ciks:
+                            continue
+                        rec = json.loads(raw)
+                        cik = int(m.group(1))
+                        out = {
+                            "item1": rec.get("section_1", "") or "",
+                            "item1a": rec.get("section_1A", "") or "",
+                            "item3": rec.get("section_3", "") or "",
+                            "item7": rec.get("section_7", "") or "",
+                            "filename": rec.get("filename"),
+                            "source": "edgar-corpus",
+                        }
+                        p = path_for(cik, y)
+                        # Keep the longest record if a company has two in a year (e.g. a 10-K/A).
+                        if p.exists():
+                            old = json.loads(gzip.decompress(p.read_bytes()))
+                            if len(old.get("item7", "")) + len(old.get("item1a", "")) >= len(out["item7"]) + len(out["item1a"]):
+                                continue
+                        p.write_bytes(gzip.compress(json.dumps(out).encode()))
+                        kept += 1
+            except requests.RequestException as e:
+                stats[f"{y}/{split}"] = f"error {e}"
+        stats[str(y)] = kept
+    return stats
+
+
+def to_marked_text(s: str) -> str:
+    """EDGAR-CORPUS text keeps line breaks unevenly. Normalise to one paragraph
+    per line; very long lines are cut at sentence ends into ~120-word chunks."""
+    s = s.replace("\r", "")
+    paras = [re.sub(r"\s+", " ", p).strip() for p in re.split(r"\n\s*\n|\n(?=[A-Z])", s)]
+    out = []
+    for p in paras:
+        if not p:
+            continue
+        ws = p.split()
+        if len(ws) <= 250:
+            out.append(p)
+            continue
+        sents = re.split(r"(?<=[\.\?\!])\s+(?=[A-Z])", p)
+        buf: list[str] = []
+        for snt in sents:
+            buf.append(snt)
+            if sum(len(x.split()) for x in buf) >= 120:
+                out.append(" ".join(buf))
+                buf = []
+        if buf:
+            out.append(" ".join(buf))
+    return "\n".join(out)
+
+
+def load(cik: int, filing_year: int) -> dict | None:
+    p = path_for(cik, filing_year)
+    if not p.exists():
+        return None
+    d = json.loads(gzip.decompress(p.read_bytes()))
+    for k in ("item1", "item1a", "item3", "item7"):
+        d[k] = to_marked_text(d.get(k, ""))
+    return d

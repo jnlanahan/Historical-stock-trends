@@ -27,5 +27,9 @@ SAMPLE_SEED = int(os.environ.get("SAMPLE_SEED", "20261209"))
 FIRST_FISCAL_YEAR = int(os.environ.get("FIRST_FISCAL_YEAR", "2012"))
 LAST_FISCAL_YEAR = int(os.environ.get("LAST_FISCAL_YEAR", "2025"))
 
+# Where 10-K text comes from: "sec" (EDGAR archive), "hf" (EDGAR-CORPUS on
+# Hugging Face, filings up to 2020) or "auto" (SEC, falling back to hf if refused).
+TEXT_SOURCE = os.environ.get("TEXT_SOURCE", "auto")
+
 for p in (RAW, SECTIONS, DERIVED):
     p.mkdir(parents=True, exist_ok=True)
