@@ -1,4 +1,4 @@
-# Pipeline run 2026-12-09 13:24 UTC
+# Pipeline run 2026-12-09 13:33 UTC
 
 - SEC archive refused this client (403 from SEC for https://www.sec.gov/Archives/edgar/data/320...); using EDGAR-CORPUS text (filings to 2020)
 - Text source: hf
