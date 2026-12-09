@@ -22,7 +22,9 @@ from . import config
 BASE = "https://huggingface.co/datasets/eloukas/edgar-corpus/resolve/main/{year}/{split}.jsonl"
 DIR = config.SECTIONS / "hf"
 _lock = threading.Lock()
-_cik_rx = re.compile(r'"cik"\s*:\s*"?0*(\d+)')
+# The cik key is not always near the start of a record, so search the whole line;
+# the look-behind skips an escaped "cik" inside filing text.
+_cik_rx = re.compile(r'(?<!\\)"cik"\s*:\s*"?0*(\d+)|(?<!\\)"filename"\s*:\s*"0*(\d+)_')
 
 
 def path_for(cik: int, filing_year: int):
@@ -32,7 +34,7 @@ def path_for(cik: int, filing_year: int):
 def _fetch_split(y: int, split: str, ciks: set[int]) -> str:
     """Stream one year/split file and keep our companies' records. A marker file
     records a finished split so a re-run (with the Actions cache) skips it."""
-    done = DIR / f"_done_{y}_{split}"
+    done = DIR / f"_done_v2_{y}_{split}"
     if done.exists():
         return f"{y}/{split}: cached"
     url = BASE.format(year=y, split=split)
@@ -44,11 +46,11 @@ def _fetch_split(y: int, split: str, ciks: set[int]) -> str:
                 return f"{y}/{split}: HTTP {r.status_code}"
             for raw in r.iter_lines(chunk_size=1 << 20):
                 n += 1
-                m = _cik_rx.search(raw[:400].decode("utf-8", "ignore"))
-                if not m or int(m.group(1)) not in ciks:
+                m = _cik_rx.search(raw.decode("utf-8", "ignore"))
+                if not m or int(m.group(1) or m.group(2)) not in ciks:
                     continue
                 rec = json.loads(raw)
-                cik = int(m.group(1))
+                cik = int(m.group(1) or m.group(2))
                 out = {
                     "item1": rec.get("section_1", "") or "",
                     "item1a": rec.get("section_1A", "") or "",
