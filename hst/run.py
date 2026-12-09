@@ -168,7 +168,7 @@ def main() -> None:
     if config.TEXT_SOURCE == "hf":
         stats = corpus_hf.prefetch(set(int(c) for c in sample["cik"]),
                                    range(config.FIRST_FISCAL_YEAR, config.LAST_FISCAL_YEAR + 2))
-        log.append(f"- EDGAR-CORPUS records kept by filing year: {stats}")
+        log.extend(["- EDGAR-CORPUS " + m for m in stats])
         print(log[-1], flush=True)
     # The SEC limit is per client, so split it across worker processes (forked).
     config.SEC_MAX_RPS = max(1.0, config.SEC_MAX_RPS / args.workers)

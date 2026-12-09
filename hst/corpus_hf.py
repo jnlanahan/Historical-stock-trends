@@ -11,6 +11,9 @@ from __future__ import annotations
 import gzip
 import json
 import re
+import threading
+import time
+from concurrent.futures import ThreadPoolExecutor
 
 import requests
 
@@ -18,6 +21,7 @@ from . import config
 
 BASE = "https://huggingface.co/datasets/eloukas/edgar-corpus/resolve/main/{year}/{split}.jsonl"
 DIR = config.SECTIONS / "hf"
+_lock = threading.Lock()
 _cik_rx = re.compile(r'"cik"\s*:\s*"?0*(\d+)')
 
 
@@ -25,47 +29,59 @@ def path_for(cik: int, filing_year: int):
     return DIR / f"{int(cik)}_{int(filing_year)}.json.gz"
 
 
-def prefetch(ciks: set[int], years: range) -> dict:
-    """Stream each year's files once and keep only our companies' records."""
-    DIR.mkdir(parents=True, exist_ok=True)
-    stats = {}
-    for y in years:
-        if y > 2020:
-            continue
-        kept = 0
-        for split in ("train", "validate", "test"):
-            url = BASE.format(year=y, split=split)
-            try:
-                with requests.get(url, stream=True, timeout=120) as r:
-                    if r.status_code != 200:
-                        stats[f"{y}/{split}"] = f"HTTP {r.status_code}"
-                        continue
-                    for raw in r.iter_lines():
-                        m = _cik_rx.search(raw[:400].decode("utf-8", "ignore"))
-                        if not m or int(m.group(1)) not in ciks:
+def _fetch_split(y: int, split: str, ciks: set[int]) -> str:
+    """Stream one year/split file and keep our companies' records. A marker file
+    records a finished split so a re-run (with the Actions cache) skips it."""
+    done = DIR / f"_done_{y}_{split}"
+    if done.exists():
+        return f"{y}/{split}: cached"
+    url = BASE.format(year=y, split=split)
+    kept = n = 0
+    t0 = time.time()
+    try:
+        with requests.get(url, stream=True, timeout=120) as r:
+            if r.status_code != 200:
+                return f"{y}/{split}: HTTP {r.status_code}"
+            for raw in r.iter_lines(chunk_size=1 << 20):
+                n += 1
+                m = _cik_rx.search(raw[:400].decode("utf-8", "ignore"))
+                if not m or int(m.group(1)) not in ciks:
+                    continue
+                rec = json.loads(raw)
+                cik = int(m.group(1))
+                out = {
+                    "item1": rec.get("section_1", "") or "",
+                    "item1a": rec.get("section_1A", "") or "",
+                    "item3": rec.get("section_3", "") or "",
+                    "item7": rec.get("section_7", "") or "",
+                    "filename": rec.get("filename"),
+                    "source": "edgar-corpus",
+                }
+                p = path_for(cik, y)
+                with _lock:
+                    # Keep the longest record if a company has two in a year (e.g. a 10-K/A).
+                    if p.exists():
+                        old = json.loads(gzip.decompress(p.read_bytes()))
+                        if len(old.get("item7", "")) + len(old.get("item1a", "")) >= len(out["item7"]) + len(out["item1a"]):
                             continue
-                        rec = json.loads(raw)
-                        cik = int(m.group(1))
-                        out = {
-                            "item1": rec.get("section_1", "") or "",
-                            "item1a": rec.get("section_1A", "") or "",
-                            "item3": rec.get("section_3", "") or "",
-                            "item7": rec.get("section_7", "") or "",
-                            "filename": rec.get("filename"),
-                            "source": "edgar-corpus",
-                        }
-                        p = path_for(cik, y)
-                        # Keep the longest record if a company has two in a year (e.g. a 10-K/A).
-                        if p.exists():
-                            old = json.loads(gzip.decompress(p.read_bytes()))
-                            if len(old.get("item7", "")) + len(old.get("item1a", "")) >= len(out["item7"]) + len(out["item1a"]):
-                                continue
-                        p.write_bytes(gzip.compress(json.dumps(out).encode()))
-                        kept += 1
-            except requests.RequestException as e:
-                stats[f"{y}/{split}"] = f"error {e}"
-        stats[str(y)] = kept
-    return stats
+                    p.write_bytes(gzip.compress(json.dumps(out).encode()))
+                kept += 1
+    except requests.RequestException as e:
+        return f"{y}/{split}: error {str(e)[:80]}"
+    done.write_text(str(kept))
+    return f"{y}/{split}: {n} filings read, {kept} kept, {time.time() - t0:.0f}s"
+
+
+def prefetch(ciks: set[int], years: range, workers: int = 8) -> list[str]:
+    """Read every year/split file in parallel and keep only our companies."""
+    DIR.mkdir(parents=True, exist_ok=True)
+    jobs = [(y, sp) for y in years if y <= 2020 for sp in ("train", "validate", "test")]
+    out = []
+    with ThreadPoolExecutor(workers) as ex:
+        for msg in ex.map(lambda j: _fetch_split(j[0], j[1], ciks), jobs):
+            print("  EDGAR-CORPUS", msg, flush=True)
+            out.append(msg)
+    return out
 
 
 def to_marked_text(s: str) -> str:
