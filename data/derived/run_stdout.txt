@@ -41,7 +41,7 @@
 130/150 firms done
 140/150 firms done
 150/150 firms done
-# Pipeline run 2026-12-09 13:33 UTC
+# Pipeline run 2026-12-09 13:40 UTC
 
 - SEC archive refused this client (403 from SEC for https://www.sec.gov/Archives/edgar/data/320...); using EDGAR-CORPUS text (filings to 2020)
 - Text source: hf
@@ -121,5 +121,5 @@
 - 1410838: 2013: FileNotFoundError: not in EDGAR-CORPUS
 - 1386926: 2016: FileNotFoundError: not in EDGAR-CORPUS
 - 1524471: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 1560443: 2014: FileNotFoundError: not in EDGAR-CORPUS
 - 1555365: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 1560443: 2014: FileNotFoundError: not in EDGAR-CORPUS
