@@ -9,6 +9,7 @@ captions, so risk factors are split into paragraphs rather than captions.
 from __future__ import annotations
 
 import gzip
+import hashlib
 import json
 import re
 import threading
@@ -34,7 +35,9 @@ def path_for(cik: int, filing_year: int):
 def _fetch_split(y: int, split: str, ciks: set[int]) -> str:
     """Stream one year/split file and keep our companies' records. A marker file
     records a finished split so a re-run (with the Actions cache) skips it."""
-    done = DIR / f"_done_v2_{y}_{split}"
+    # The marker is tied to the set of companies, so a bigger sample re-reads the file.
+    key = hashlib.sha1(",".join(map(str, sorted(ciks))).encode()).hexdigest()[:10]
+    done = DIR / f"_done_v3_{key}_{y}_{split}"
     if done.exists():
         return f"{y}/{split}: cached"
     url = BASE.format(year=y, split=split)
