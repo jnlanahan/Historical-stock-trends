@@ -48,6 +48,8 @@ jobs:
           if [ -n "$SEC_USER_AGENT_VAR" ]; then export SEC_USER_AGENT="$SEC_USER_AGENT_VAR"; fi
           ARGS="--sample $SAMPLE --workers $WORKERS"
           if [ "$QUICK" = "1" ]; then ARGS="$ARGS --quick"; fi
+          mkdir -p data/derived
+          set -o pipefail
           python -m hst.run $ARGS 2>&1 | tee data/derived/run_stdout.txt
           python -m hst.early_tests
       - name: Save a few extracted sections for inspection

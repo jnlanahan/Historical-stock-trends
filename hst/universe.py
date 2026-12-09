@@ -88,7 +88,8 @@ def attach_sic(df: pd.DataFrame) -> pd.DataFrame:
 
 def stratified_sample(df: pd.DataFrame, n: int, seed: int) -> pd.DataFrame:
     """Proportional random sample by sector, with at least 2 per sector."""
-    df = df[~df["sic"].fillna("0").astype(int).isin(EXCLUDE_SIC)]
+    sic = pd.to_numeric(df["sic"], errors="coerce").fillna(0).astype(int)
+    df = df[~sic.isin(EXCLUDE_SIC)]
     df = df[df["sector"] != "Unknown"]
     frac = n / len(df)
     parts = []
