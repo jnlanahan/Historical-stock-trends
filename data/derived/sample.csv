@@ -1,6 +1,151 @@
 cik,name,public_float_2013,sic,sic_description,tickers,state_of_inc,fiscal_year_end,sector
+4962,AMERICAN EXPRESS CO,80800000000.0,6199,Finance Services,AXP,NY,1231,Banks & Credit
+5513,UNUM GROUP,7700000000.0,6321,Accident & Health Insurance,"UNM,UNMA",DE,1231,Insurance
+8818,AVERY DENNISON CORPORATION,4184795586.0,2670,Converted Paper & Paperboard Prods (No Contaners/Boxes),AVY,DE,1231,Consumer Products
+11544,W. R. BERKLEY CORP,4360513620.0,6331,"Fire, Marine & Casualty Insurance","WRB,WRB-PE,WRB-PF,WRB-PG,WRB-PH",DE,1231,Insurance
+12927,BOEING CO,77200000000.0,3721,Aircraft,"BA,BA-PA",DE,1231,Transportation Equipment
+14272,BRISTOL-MYERS SQUIBB COMPANY,73472457302.0,2834,Pharmaceutical Preparations,"BMY,CELG-RI",DE,1231,Chemicals & Pharma
+18230,CATERPILLAR INC,53300000000.0,3531,Construction Machinery & Equip,CAT,DE,1231,Industrial Machinery
+18349,Synovus Financial Corp.,2483319017.0,6021,National Commercial Banks,,X1,1231,Banks & Credit
+18926,"LUMEN TECHNOLOGIES, INC.",21300000000.0,4813,Telephone Communications (No Radiotelephone),LUMN,LA,1231,Telecom & Media
+21665,COLGATE-PALMOLIVE COMPANY,53000000000.0,2844,"Perfumes, Cosmetics & Other Toilet Preparations",CL,DE,1231,Chemicals & Pharma
+27419,TARGET CORP,45036171526.0,5331,Retail-Variety Stores,TGT,MN,0201,Retail
+27904,"DELTA AIR LINES, INC.",16100000000.0,4512,"Air Transportation, Scheduled",DAL,DE,1231,Transportation
+29534,DOLLAR GENERAL CORPORATION,18010000000.0,5331,Retail-Variety Stores,DG,TN,0129,Retail
+33185,EQUIFAX INC,7146921851.0,7320,"Services-Consumer Credit Reporting, Collection Agencies",EFX,GA,1231,Software & IT Services
+33213,EQT CORPORATION,11900000000.0,1311,Crude Petroleum & Natural Gas,EQT,PA,1231,Mining & Energy
+36047,"CORELOGIC, INC.",2215145000.0,7374,Services-Computer Processing & Data Preparation,,DE,1231,Software & IT Services
 39263,"Cullen/Frost Bankers, Inc.",3900000000.0,6021,National Commercial Banks,"CFR,CFR-PB",TX,1231,Banks & Credit
+42582,GOODYEAR TIRE & RUBBER CO /OH/,3800000000.0,3011,Tires & Inner Tubes,GT,OH,1231,Materials
+51143,INTERNATIONAL BUSINESS MACHINES CORPORATION,209300000000.0,3570,Computer & office Equipment,IBM,NY,1231,Industrial Machinery
+58492,LEGGETT & PLATT INC,4242267870.0,2510,Household Furniture,,MO,1231,Consumer Products
+59478,ELI LILLY & Co,46911000000.0,2834,Pharmaceutical Preparations,LLY,IN,1231,Chemicals & Pharma
+62996,Masco Corporation,6794823000.0,3430,"Heating Equip, Except Elec & Warm Air; & Plumbing Fixtures",MAS,DE,1231,Industrial Machinery
+67716,MDU Resources Group Inc,4892599006.0,4924,Natural Gas Distribution,MDU,,1231,Utilities
+70318,TENET HEALTHCARE CORP,3900000000.0,8062,"Services-General Medical & Surgical Hospitals, NEC",THC,NV,1231,Services
+74260,OLD REPUBLIC INTERNATIONAL CORPORATION,3046777352.0,6351,Surety Insurance,ORI,DE,1231,Insurance
+77877,"PDC Energy, Inc.",2237411889.0,1311,Crude Petroleum & Natural Gas,,DE,1231,Mining & Energy
+79879,"PPG INDUSTRIES, INC.",20847000000.0,2851,"Paints, Varnishes, Lacquers, Enamels & Allied Prods",PPG,PA,1231,Chemicals & Pharma
+86312,"Travelers Companies, Inc.",29744391793.0,6331,"Fire, Marine & Casualty Insurance",TRV,MN,1231,Insurance
+91767,SONOCO PRODUCTS COMPANY,3448286908.0,2650,Paperboard Containers & Boxes,SON,SC,1231,Consumer Products
+93410,Chevron Corp,228635687380.0,2911,Petroleum Refining,CVX,DE,1231,Mining & Energy
+93556,"Stanley Black & Decker, Inc.",12400000000.0,3420,"Cutlery, Handtools & General Hardware",SWK,CT,0102,Industrial Machinery
+96223,Jefferies Financial Group Inc.,8808895000.0,6211,"Security Brokers, Dealers & Flotation Companies",JEF,NY,1130,Brokers & Asset Managers
+97476,TEXAS INSTRUMENTS INC,37754545231.0,3674,Semiconductors & Related Devices,TXN,DE,1231,Electronics & Semis
+98246,TIFFANY & CO,10091092432.0,5944,Retail-Jewelry Stores,,DE,0131,Retail
 106535,WEYERHAEUSER COMPANY,16200000000.0,6798,Real Estate Investment Trusts,WY,WA,1231,Real Estate & Holding
+200406,Johnson & Johnson,242000000000.0,2834,Pharmaceutical Preparations,JNJ,NJ,0103,Chemicals & Pharma
+216228,ITT INC.,2600000000.0,3561,Pumps & Pumping Equipment,ITT,,1231,Industrial Machinery
+225648,COVANTA HOLDING CORP,2100000000.0,4991,Cogeneration Services & Small Power Producers,,DE,1231,Utilities
+277135,"W.W. Grainger, Inc.",16677711460.0,5000,Wholesale-Durable Goods,GWW,IL,1231,Wholesale
+310764,STRYKER CORP,22463504679.0,3841,Surgical & Medical Instruments & Apparatus,SYK,MI,1231,Instruments & Medical
+315293,Aon plc,19785131502.0,6411,"Insurance Agents, Brokers & Service",AON,L2,1231,Insurance
+350563,TECO ENERGY INC,3690000000.0,4911,Electric Services,,FL,1231,Utilities
+350698,"AUTONATION, INC.",2700000000.0,5500,Retail-Auto Dealers & Gasoline Stations,AN,DE,1231,Retail
+354707,"Hawaiian Electric Industries, Inc.",2506804981.0,4911,Electric Services,HE,HI,1231,Utilities
+354869,FIRSTMERIT CORP /OH/,3305860323.44,6021,National Commercial Banks,,OH,1231,Banks & Credit
+355811,GENTEX CORPORATION,3206059559.0,3714,Motor Vehicle Parts & Accessories,GNTX,MI,1231,Transportation Equipment
+702165,NORFOLK SOUTHERN CORPORATION,22587575039.0,4011,"Railroads, Line-Haul Operating",NSC,VA,1231,Transportation
+703360,LSI CORP,3900000000.0,3674,Semiconductors & Related Devices,,DE,1231,Electronics & Semis
+721683,TOTAL SYSTEM SERVICES INC,4469154000.0,7389,"Services-Business Services, NEC",,GA,1231,Software & IT Services
+728535,HUNT J B TRANSPORT SERVICES INC,6600000000.0,4213,Trucking (No Local),JBHT,AR,1231,Transportation
+749251,"Gartner, Inc.",5152997503.0,8741,Services-Management Services,IT,DE,1231,Services
+768251,ALTERA CORP,10513223806.0,3674,Semiconductors & Related Devices,,DE,1231,Electronics & Semis
+773840,HONEYWELL INTERNATIONAL INC,62300000000.0,3724,Aircraft Engines & Engine Parts,HON,DE,1231,Transportation Equipment
+783325,"WEC ENERGY GROUP, INC.",9300000000.0,4931,Electric & Other Services Combined,WEC,WI,1231,Utilities
+785161,Encompass Health Corporation,2500000000.0,8060,Services-Hospitals,EHC,DE,1231,Services
+789073,BEAM INC,10207695016.0,2080,Beverages,,DE,1231,Food
+790816,Brandywine Realty Trust,2091192105.0,6798,Real Estate Investment Trusts,BDN,MD,1231,Real Estate & Holding
+794323,"LEVEL 3 PARENT, LLC",2429000000.0,4813,Telephone Communications (No Radiotelephone),,DE,1231,Telecom & Media
+798354,FISERV INC,11248610213.0,7389,"Services-Business Services, NEC",FISV,WI,1231,Software & IT Services
+812074,"O-I GLASS, INC.",4901946000.0,3221,Glass Containers,OI,DE,1231,Materials
+817366,VCA INC,2200000000.0,0700,Agricultural Services,,DE,1231,Agriculture
+818479,DENTSPLY SIRONA Inc.,5825578435.0,3843,Dental Equipment & Supplies,XRAY,DE,1231,Instruments & Medical
+849213,PLUM CREEK TIMBER CO INC,6683462748.0,6798,Real Estate Investment Trusts,,DE,1231,Real Estate & Holding
+849869,SILGAN HOLDINGS INC,2055000000.0,3411,Metal Cans,SLGN,DE,1231,Industrial Machinery
+860730,"HCA Healthcare, Inc.",9867000000.0,8062,"Services-General Medical & Surgical Hospitals, NEC",HCA,,1231,Services
+861884,RELIANCE STEEL & ALUMINUM CO,4840000000.0,5051,Wholesale-Metals Service Centers & of fices,RS,DE,1231,Wholesale
+877212,ZEBRA TECHNOLOGIES CORPORATION,2102525626.0,3560,General Industrial Machinery & Equipment,ZBRA,,1231,Industrial Machinery
+880266,AGCO CORP /DE,4600000000.0,3523,Farm Machinery & Equipment,AGCO,DE,1231,Industrial Machinery
+893538,SM Energy Co,3929174218.54,1311,Crude Petroleum & Natural Gas,SM,DE,1231,Mining & Energy
+895421,Morgan Stanley,45831657254.0,6211,"Security Brokers, Dealers & Flotation Companies","MS,MS-PK,MS-PE,MS-PA,MS-PF,MS-PI,MS-PL,MS-PO,MS-PP,MS-PQ",DE,1231,Brokers & Asset Managers
+895655,JARDEN CORP,4700000000.0,5190,Wholesale-Miscellaneous Nondurable Goods,,FL,1231,Wholesale
+906163,"NVR, Inc.",4100372390.0,1531,Operative Builders,NVR,VA,1231,Construction
+912595,"MID-AMERICA APARTMENT COMMUNITIES, INC.",2896227801.18,6798,Real Estate Investment Trusts,MAA,TN,1231,Real Estate & Holding
+916365,TRACTOR SUPPLY CO /DE/,7000000000.0,5200,"Retail-Building Materials, Hardware, Garden Supply",TSCO,DE,1228,Retail
 916540,DARLING INGREDIENTS INC.,2176185000.0,2070,Fats & Oils,DAR,DE,0102,Food
+921847,HUDSON CITY BANCORP INC,4472904759.0,6036,"Savings Institutions, Not Federally Chartered",,DE,1231,Banks & Credit
+922864,APARTMENT INVESTMENT AND MANAGEMENT CO,4300000000.0,6798,Real Estate Investment Trusts,AIV,MD,1231,Real Estate & Holding
+923796,GEO GROUP INC,2100000000.0,1520,General Bldg Contractors - Residential Bldgs,GEO,FL,1231,Construction
 927066,DAVITA INC.,12800000000.0,8090,"Services-Misc Health & Allied Services, NEC",DVA,DE,1231,Services
+1000697,Waters Corporation,8523967000.0,3826,Laboratory Analytical Instruments,WAT,DE,1231,Instruments & Medical
+1001082,DISH NETWORK CORPORATION,9000000000.0,4841,Cable & Other Pay Television Services,,NV,1231,Telecom & Media
+1012100,SEALED AIR CORP/DE,4549000000.0,2820,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)",,DE,1231,Chemicals & Pharma
+1015780,E TRADE FINANCIAL CORP,2900000000.0,6035,"Savings Institution, Federally Chartered",,DE,1231,Banks & Credit
+1018724,"AMAZON.COM, INC.",102548300912.0,5961,Retail-Catalog & Mail-Order Houses,AMZN,DE,1231,Retail
+1018840,Abercrombie & Fitch Co.,3892916542.0,5651,Retail-Family Clothing Stores,ANF,OH,0130,Retail
+1022321,GENESIS ENERGY LP,3300000000.0,4610,Pipe Lines (No Natural Gas),GEL,DE,1231,Transportation
+1024725,TENNECO INC,2700000000.0,3714,Motor Vehicle Parts & Accessories,,DE,1231,Transportation Equipment
+1031296,FIRSTENERGY CORP,15570961427.0,4911,Electric Services,FE,OH,1231,Utilities
+1034054,SBA COMMUNICATIONS CORPORATION,9400000000.0,6798,Real Estate Investment Trusts,SBAC,FL,1231,Real Estate & Holding
+1037976,Jones Lang LaSalle Incorporated,4051358049.0,6531,Real Estate Agents & Managers (For Others),JLL,MD,1231,Real Estate & Holding
+1042776,"Piedmont Office Realty Trust, Inc.",2965463289.0,6512,Opeators of  Nonresidential Buildings,PDM,MD,1231,Real Estate & Holding
+1043219,Annaly Capital Management Inc,11900000000.0,6798,Real Estate Investment Trusts,"NLY,NLY-PF,NLY-PG,NLY-PJ",MD,1231,Real Estate & Holding
+1045309,W. R. GRACE & CO.,6435601758.0,2800,Chemicals & Allied Products,,DE,1231,Chemicals & Pharma
+1051470,Crown Castle International Corp,21000000000.0,6798,Real Estate Investment Trusts,CCI,DE,1231,Real Estate & Holding
+1053507,AMERICAN TOWER CORP /MA/,28700000000.0,6798,Real Estate Investment Trusts,AMT,DE,1231,Real Estate & Holding
+1058290,COGNIZANT TECHNOLOGY SOLUTIONS CORPORATION,18777386589.0,7371,Services-Computer Programming Services,CTSH,,1231,Software & IT Services
+1063761,"SIMON PROPERTY GROUP, INC.",48635000000.0,6798,Real Estate Investment Trusts,"SPG,SPG-PJ",IN,1231,Real Estate & Holding
+1067701,"UNITED RENTALS, INC.",4130000000.0,7359,"Services-Equipment Rental & Leasing, NEC",URI,DE,1231,Software & IT Services
+1069157,"EAST WEST BANCORP, INC.",3745654275.0,6022,State Commercial Banks,EWBC,DE,1231,Banks & Credit
+1070412,CNX Resources Corporation,3294530080.0,1311,Crude Petroleum & Natural Gas,CNX,DE,1231,Mining & Energy
+1089063,"DICK'S SPORTING GOODS, INC.",5218689431.0,5940,Retail-Miscellaneous Shopping Goods Stores,DKS,DE,0130,Retail
+1091862,CHEMTURA CORP,2000000000.0,2820,"Plastic Material, Synth Resin/Rubber, Cellulos (No Glass)",,DE,1231,Chemicals & Pharma
+1096343,Markel Corporation,7085000000.0,6331,"Fire, Marine & Casualty Insurance",MKL,VA,1231,Insurance
+1099219,METLIFE INC,50200000000.0,6311,Life Insurance,"MET,MET-PA,MET-PE,MET-PF",DE,1231,Insurance
+1099590,"MercadoLibre, Inc.",3470000342.0,7389,"Services-Business Services, NEC",MELI,,1231,Software & IT Services
+1110803,"Illumina, Inc.",6900000000.0,3826,Laboratory Analytical Instruments,ILMN,DE,0103,Instruments & Medical
+1125920,SHUTTERFLY INC,2104507024.0,7384,Services-Photofinishing Laboratories,,,0301,Software & IT Services
+1127703,ProAssurance Corporation,3178444502.0,6331,"Fire, Marine & Casualty Insurance",,DE,1231,Insurance
+1130310,CENTERPOINT ENERGY INC,9975930939.0,4911,Electric Services,CNP,TX,1231,Utilities
+1135971,PEPCO HOLDINGS INC,5010300000.0,4931,Electric & Other Services Combined,,DE,1231,Utilities
+1136869,"ZIMMER BIOMET HOLDINGS, INC.",12648249024.0,3842,"Orthopedic, Prosthetic & Surgical Appliances & Supplies",ZBH,DE,1231,Instruments & Medical
+1156375,CME GROUP INC.,25100000000.0,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",CME,DE,1231,Brokers & Asset Managers
+1166126,"OLD COPPER COMPANY, INC.",2462547444.0,5311,Retail-Department Stores,,DE,0201,Retail
+1171825,CIT GROUP INC,9347819855.0,6021,National Commercial Banks,,DE,1231,Banks & Credit
+1214816,AXIS CAPITAL HOLDINGS LIMITED,5100000000.0,6331,"Fire, Marine & Casualty Insurance","AXS,AXS-PE",,1231,Insurance
+1273813,ASSURED GUARANTY LTD.,3659040438.0,6351,Surety Insurance,AGO,D0,1231,Insurance
+1275283,REYNOLDS AMERICAN INC,15000000000.0,2111,Cigarettes,,,1231,Consumer Products
+1276187,ENERGY TRANSFER LP,12590000000.0,4922,Natural Gas Transmission,"ET,ET-PI",OK,1231,Utilities
+1282637,NEWMARKET CORP,2626274517.0,2860,Industrial Organic Chemicals,NEU,VA,1231,Chemicals & Pharma
+1289490,EXTRA SPACE STORAGE INC.,4421398748.0,6798,Real Estate Investment Trusts,EXR,MD,1231,Real Estate & Holding
+1305294,QLIK TECHNOLOGIES INC,2400000000.0,7372,Services-Prepackaged Software,,DE,1231,Software & IT Services
+1315695,"ROCKWOOD HOLDINGS, INC.",4131358194.0,2800,Chemicals & Allied Products,,DE,1231,Chemicals & Pharma
+1326160,DUKE ENERGY CORPORATION,47550155353.0,4931,Electric & Other Services Combined,"DUK,DUKB,DUK-PA,DUKU",DE,1231,Utilities
+1331875,"FIDELITY NATIONAL FINANCIAL, INC.",5145188402.0,6361,Title Insurance,FNF,,1231,Insurance
+1336920,"Leidos Holdings, Inc.",5324836935.0,7373,Services-Computer Integrated Systems Design,LDOS,,0101,Software & IT Services
+1373835,SPECTRA ENERGY CORP.,23000000000.0,4923,Natural Gas Transmisison & Distribution,,DE,1231,Utilities
+1386926,KKR FINANCIAL HOLDINGS LLC,2095884047.0,6199,Finance Services,,DE,1231,Banks & Credit
+1393311,PUBLIC STORAGE,22171992000.0,6798,Real Estate Investment Trusts,"PSA,PSA-PH,PSA-PU,PSA-PF,PSA-PG,PSA-PI,PSA-PJ,PSA-PK,PSA-PL,PSA-PM,PSA-PN,PSA-PO,PSA-PP,PSA-PQ,PSA-PR,PSA-PS,PSA-PT",MD,1231,Real Estate & Holding
+1410838,"EL PASO PIPELINE PARTNERS, L.P.",5558190957.0,4922,Natural Gas Transmission,,DE,1231,Utilities
+1418135,Keurig Dr Pepper Inc.,9360953662.0,2080,Beverages,KDP,DE,1231,Food
+1437071,Invesco Mortgage Capital Inc.,2237930986.0,6798,Real Estate Investment Trusts,"IVR,IVR-PC",MD,1231,Real Estate & Holding
+1439095,MRC Global inc.,2209000000.0,5084,Wholesale-Industrial Machinery & Equipment,,DE,1231,Wholesale
+1451505,Transocean Ltd,17300000000.0,1381,Drilling Oil & Gas Wells,RIG,V8,1231,Mining & Energy
+1466258,TRANE TECHNOLOGIES PLC,15400000000.0,3822,Auto Controls For Regulating Residential & Comml Environments,TT,L2,1231,Instruments & Medical
+1470215,TOWERS WATSON & CO.,3954873847.0,8742,Services-Management Consulting Services,,DE,1231,Services
+1486159,OASIS PETROLEUM INC.,3636448683.0,1311,Crude Petroleum & Natural Gas,CHRD,DE,1231,Mining & Energy
+1489979,"FRESH MARKET, INC.",2550000000.0,5411,Retail-Grocery Stores,,DE,0131,Retail
+1490281,"Groupon, Inc.",3972482199.0,7311,Services-Advertising Agencies,GRPN,DE,1231,Software & IT Services
+1498710,"SPIRIT AIRLINES, INC.",2100000000.0,4512,"Air Transportation, Scheduled",,,1231,Transportation
+1506307,"KINDER MORGAN, INC.",25669830461.0,4922,Natural Gas Transmission,"KMI,EP-PC",DE,1231,Utilities
+1510295,Marathon Petroleum Corporation,22500000000.0,2911,Petroleum Refining,MPC,DE,1231,Mining & Energy
+1519751,"FORTUNE BRANDS HOME & SECURITY, INC.",6395146591.0,2430,"Millwood, Veneer, Plywood, & Structural Wood Members",FBIN,DE,1227,Consumer Products
+1520262,Alkermes plc.,3850629514.0,2834,Pharmaceutical Preparations,ALKS,,1231,Chemicals & Pharma
 1521332,Aptiv PLC,15623292731.0,3714,Motor Vehicle Parts & Accessories,APTV,Y9,1231,Transportation Equipment
+1524471,EXELIS INC.,2600000000.0,3669,"Communications Equipment, NEC",,IN,1231,Electronics & Semis
+1533932,"WORLDPAY, INC.",2400000000.0,7389,"Services-Business Services, NEC",,DE,1231,Software & IT Services
+1555365,WHITEWAVE FOODS CO,2200000000.0,2020,Dairy Products,,DE,1231,Food
+1560443,NEW SOURCE ENERGY PARTNERS L.P.,86700000000.0,1311,Crude Petroleum & Natural Gas,,DE,1231,Mining & Energy
+1570585,Liberty Global plc,27300000000.0,4841,Cable & Other Pay Television Services,"LBTYA,LBTYB,LBTYK",,1231,Telecom & Media
+1571949,"INTERCONTINENTAL EXCHANGE, INC.",12595251282.0,6200,"Security & Commodity Brokers, Dealers, Exchanges & Services",ICE,DE,1231,Brokers & Asset Managers
