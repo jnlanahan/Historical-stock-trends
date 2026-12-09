@@ -1,31 +1,31 @@
-  EDGAR-CORPUS 2012/train: cached
-  EDGAR-CORPUS 2012/validate: cached
-  EDGAR-CORPUS 2012/test: cached
-  EDGAR-CORPUS 2013/train: cached
-  EDGAR-CORPUS 2013/validate: cached
-  EDGAR-CORPUS 2013/test: cached
-  EDGAR-CORPUS 2014/train: cached
-  EDGAR-CORPUS 2014/validate: cached
-  EDGAR-CORPUS 2014/test: cached
-  EDGAR-CORPUS 2015/train: cached
-  EDGAR-CORPUS 2015/validate: cached
-  EDGAR-CORPUS 2015/test: cached
-  EDGAR-CORPUS 2016/train: cached
-  EDGAR-CORPUS 2016/validate: cached
-  EDGAR-CORPUS 2016/test: cached
-  EDGAR-CORPUS 2017/train: cached
-  EDGAR-CORPUS 2017/validate: cached
-  EDGAR-CORPUS 2017/test: cached
-  EDGAR-CORPUS 2018/train: cached
-  EDGAR-CORPUS 2018/validate: cached
-  EDGAR-CORPUS 2018/test: cached
-  EDGAR-CORPUS 2019/train: cached
-  EDGAR-CORPUS 2019/validate: cached
-  EDGAR-CORPUS 2019/test: cached
-  EDGAR-CORPUS 2020/train: cached
-  EDGAR-CORPUS 2020/validate: cached
-  EDGAR-CORPUS 2020/test: cached
-- EDGAR-CORPUS 2020/test: cached
+  EDGAR-CORPUS 2012/train: 6479 filings read, 550 kept, 56s
+  EDGAR-CORPUS 2012/validate: 810 filings read, 78 kept, 8s
+  EDGAR-CORPUS 2012/test: 810 filings read, 72 kept, 7s
+  EDGAR-CORPUS 2013/train: 6372 filings read, 546 kept, 55s
+  EDGAR-CORPUS 2013/validate: 797 filings read, 69 kept, 7s
+  EDGAR-CORPUS 2013/test: 796 filings read, 87 kept, 8s
+  EDGAR-CORPUS 2014/train: 6261 filings read, 542 kept, 55s
+  EDGAR-CORPUS 2014/validate: 783 filings read, 72 kept, 7s
+  EDGAR-CORPUS 2014/test: 783 filings read, 59 kept, 6s
+  EDGAR-CORPUS 2015/train: 6028 filings read, 518 kept, 53s
+  EDGAR-CORPUS 2015/validate: 754 filings read, 58 kept, 6s
+  EDGAR-CORPUS 2015/test: 753 filings read, 76 kept, 8s
+  EDGAR-CORPUS 2016/train: 5812 filings read, 480 kept, 50s
+  EDGAR-CORPUS 2016/validate: 727 filings read, 82 kept, 8s
+  EDGAR-CORPUS 2016/test: 727 filings read, 63 kept, 6s
+  EDGAR-CORPUS 2017/train: 5635 filings read, 495 kept, 49s
+  EDGAR-CORPUS 2017/validate: 705 filings read, 60 kept, 6s
+  EDGAR-CORPUS 2017/test: 704 filings read, 51 kept, 5s
+  EDGAR-CORPUS 2018/train: 5508 filings read, 440 kept, 41s
+  EDGAR-CORPUS 2018/validate: 689 filings read, 74 kept, 7s
+  EDGAR-CORPUS 2018/test: 688 filings read, 71 kept, 7s
+  EDGAR-CORPUS 2019/train: 5354 filings read, 448 kept, 30s
+  EDGAR-CORPUS 2019/validate: 670 filings read, 61 kept, 6s
+  EDGAR-CORPUS 2019/test: 669 filings read, 49 kept, 5s
+  EDGAR-CORPUS 2020/train: 5480 filings read, 406 kept, 19s
+  EDGAR-CORPUS 2020/validate: 686 filings read, 65 kept, 5s
+  EDGAR-CORPUS 2020/test: 685 filings read, 57 kept, 5s
+- EDGAR-CORPUS 2020/test: 685 filings read, 57 kept, 5s
 10/857 firms done
 20/857 firms done
 30/857 firms done
@@ -111,85 +111,85 @@
 830/857 firms done
 840/857 firms done
 850/857 firms done
-# Pipeline run 2026-12-09 22:59 UTC
+# Pipeline run 2026-12-09 23:10 UTC
 
 - SEC archive refused this client (403 from SEC for https://www.sec.gov/Archives/edgar/data/320...); using EDGAR-CORPUS text (filings to 2020)
 - Text source: hf
 - Universe: 861 filers with public float >= $2B in frame CY2013Q2I
 - Sample: 857 companies across 22 sectors (seed 20261209)
-- EDGAR-CORPUS 2012/train: cached
-- EDGAR-CORPUS 2012/validate: cached
-- EDGAR-CORPUS 2012/test: cached
-- EDGAR-CORPUS 2013/train: cached
-- EDGAR-CORPUS 2013/validate: cached
-- EDGAR-CORPUS 2013/test: cached
-- EDGAR-CORPUS 2014/train: cached
-- EDGAR-CORPUS 2014/validate: cached
-- EDGAR-CORPUS 2014/test: cached
-- EDGAR-CORPUS 2015/train: cached
-- EDGAR-CORPUS 2015/validate: cached
-- EDGAR-CORPUS 2015/test: cached
-- EDGAR-CORPUS 2016/train: cached
-- EDGAR-CORPUS 2016/validate: cached
-- EDGAR-CORPUS 2016/test: cached
-- EDGAR-CORPUS 2017/train: cached
-- EDGAR-CORPUS 2017/validate: cached
-- EDGAR-CORPUS 2017/test: cached
-- EDGAR-CORPUS 2018/train: cached
-- EDGAR-CORPUS 2018/validate: cached
-- EDGAR-CORPUS 2018/test: cached
-- EDGAR-CORPUS 2019/train: cached
-- EDGAR-CORPUS 2019/validate: cached
-- EDGAR-CORPUS 2019/test: cached
-- EDGAR-CORPUS 2020/train: cached
-- EDGAR-CORPUS 2020/validate: cached
-- EDGAR-CORPUS 2020/test: cached
-- Firm-years with text features: 1063
-- Individual risk factors parsed: 69541
-- Major-customer mentions: 88
-- Errors: 5185
+- EDGAR-CORPUS 2012/train: 6479 filings read, 550 kept, 56s
+- EDGAR-CORPUS 2012/validate: 810 filings read, 78 kept, 8s
+- EDGAR-CORPUS 2012/test: 810 filings read, 72 kept, 7s
+- EDGAR-CORPUS 2013/train: 6372 filings read, 546 kept, 55s
+- EDGAR-CORPUS 2013/validate: 797 filings read, 69 kept, 7s
+- EDGAR-CORPUS 2013/test: 796 filings read, 87 kept, 8s
+- EDGAR-CORPUS 2014/train: 6261 filings read, 542 kept, 55s
+- EDGAR-CORPUS 2014/validate: 783 filings read, 72 kept, 7s
+- EDGAR-CORPUS 2014/test: 783 filings read, 59 kept, 6s
+- EDGAR-CORPUS 2015/train: 6028 filings read, 518 kept, 53s
+- EDGAR-CORPUS 2015/validate: 754 filings read, 58 kept, 6s
+- EDGAR-CORPUS 2015/test: 753 filings read, 76 kept, 8s
+- EDGAR-CORPUS 2016/train: 5812 filings read, 480 kept, 50s
+- EDGAR-CORPUS 2016/validate: 727 filings read, 82 kept, 8s
+- EDGAR-CORPUS 2016/test: 727 filings read, 63 kept, 6s
+- EDGAR-CORPUS 2017/train: 5635 filings read, 495 kept, 49s
+- EDGAR-CORPUS 2017/validate: 705 filings read, 60 kept, 6s
+- EDGAR-CORPUS 2017/test: 704 filings read, 51 kept, 5s
+- EDGAR-CORPUS 2018/train: 5508 filings read, 440 kept, 41s
+- EDGAR-CORPUS 2018/validate: 689 filings read, 74 kept, 7s
+- EDGAR-CORPUS 2018/test: 688 filings read, 71 kept, 7s
+- EDGAR-CORPUS 2019/train: 5354 filings read, 448 kept, 30s
+- EDGAR-CORPUS 2019/validate: 670 filings read, 61 kept, 6s
+- EDGAR-CORPUS 2019/test: 669 filings read, 49 kept, 5s
+- EDGAR-CORPUS 2020/train: 5480 filings read, 406 kept, 19s
+- EDGAR-CORPUS 2020/validate: 686 filings read, 65 kept, 5s
+- EDGAR-CORPUS 2020/test: 685 filings read, 57 kept, 5s
+- Firm-years with text features: 5990
+- Individual risk factors parsed: 394958
+- Major-customer mentions: 665
+- Errors: 258
 
 ## Section extraction notes (count of firm-years)
-- source:edgar-corpus: 1063
+- source:edgar-corpus: 5990
 
 ## First errors
-- 3570: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2017: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 3570: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2017: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 1800: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2017: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 2488: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2017: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 4281: 2019: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2012: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2013: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2014: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2015: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2016: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2017: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2018: FileNotFoundError: not in EDGAR-CORPUS
-- 4977: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 7332: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 7789: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 8818: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 8818: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 9892: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 11199: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 20171: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 20740: 2016: FileNotFoundError: not in EDGAR-CORPUS
+- 29915: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 31791: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 31791: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 38067: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 40545: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 40545: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 40545: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 50104: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 50863: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 52795: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 52795: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 55067: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 55067: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 63908: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 63908: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 69499: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 72207: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 75677: 2015: FileNotFoundError: not in EDGAR-CORPUS
+- 86144: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 82811: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 82811: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 85408: 2018: FileNotFoundError: not in EDGAR-CORPUS
+- 90185: 2014: FileNotFoundError: not in EDGAR-CORPUS
+- 91440: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 91440: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 93556: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 93556: 2019: FileNotFoundError: not in EDGAR-CORPUS
+- 102379: 2012: FileNotFoundError: not in EDGAR-CORPUS
+- 103379: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 103379: 2017: FileNotFoundError: not in EDGAR-CORPUS
+- 101830: 2013: FileNotFoundError: not in EDGAR-CORPUS
+- 106640: 2019: FileNotFoundError: not in EDGAR-CORPUS
