@@ -1,0 +1,96 @@
+cik,fiscal_year,customer,pct
+93556,2015,U.S.,27.0
+86312,2012,Workers,75.0
+86312,2013,Workers,76.0
+86312,2014,Workers,73.0
+86312,2015,Workers,72.0
+86312,2016,Workers,71.0
+86312,2017,Workers,69.0
+350698,2012,For,57.0
+350698,2012,Used,24.0
+350698,2013,For,57.0
+350698,2013,Used,23.0
+350698,2014,For,57.0
+350698,2014,Used,23.0
+350698,2015,For,57.0
+350698,2015,Used,23.0
+350698,2016,For,57.0
+350698,2016,Used,23.0
+350698,2017,For,55.0
+350698,2017,Used,24.0
+350698,2018,For,52.0
+350698,2018,Used,26.0
+350698,2019,For,51.0
+350698,2019,Used,27.0
+721683,2012,North America Services,46.0
+721683,2012,Merchant Services,25.0
+721683,2012,International Services,19.0
+721683,2012,NetSpend,10.0
+721683,2013,North America Services,45.0
+721683,2013,Merchant Services,21.0
+721683,2013,NetSpend,19.0
+721683,2013,International Services,15.0
+721683,2014,North America Services,47.0
+721683,2014,NetSpend,21.0
+721683,2014,Merchant Services,20.0
+721683,2014,International Services,12.0
+721683,2015,Merchant Services,44.0
+721683,2015,North America Services,32.0
+721683,2015,Netspend,16.0
+721683,2015,International Services,8.0
+721683,2016,Merchant Solutions,49.0
+721683,2016,Issuer Solutions,36.0
+721683,2016,Netspend,15.0
+721683,2017,Issuer Solutions,46.0
+721683,2017,Merchant Solutions,34.0
+721683,2017,Consumer Solutions,20.0
+768251,2012,"Arrow Electronics, Inc.",41.0
+768251,2012,"Macnica, Inc.",23.0
+768251,2012,"Toronto and Turin.
+Huawei Technologies Co., Ltd.",11.0
+768251,2012,"Huawei Technologies Co., Ltd.",11.0
+768251,2013,"Arrow Electronics, Inc.",39.0
+768251,2013,"Macnica, Inc.",22.0
+768251,2013,"Asia.
+Huawei Technologies Co., Ltd.",10.0
+768251,2013,LM Ericsson Telephone Company,10.0
+768251,2013,"Japan and EMEA.
+Huawei Technologies Co., Ltd.",10.0
+818479,2016,U.S.,65.0
+818479,2016,For,15.0
+818479,2016,"Patterson Companies, Inc.",12.0
+818479,2016,"Henry Schein, Inc.",11.0
+818479,2017,December,12.0
+818479,2017,Henry Schein.,15.0
+818479,2018,For,10.0
+818479,2019,For,10.0
+877212,2013,Enterprise,44.0
+877212,2014,December,44.0
+877212,2015,December,45.0
+877212,2016,December,57.3
+880266,2012,Tractors,60.0
+880266,2012,Combines,6.0
+880266,2012,Application,5.0
+880266,2012,Hay,9.0
+880266,2012,Grain,7.0
+880266,2012,Replacement,13.0
+923796,2019,Executive Order. For,12.0
+923796,2019,For,13.0
+1470215,2012,"Data, Surveys and Technology.
+The Talent and Rewards",17.0
+1470215,2013,"Data, Surveys and Technology.
+The Talent and Rewards",17.0
+1520262,2013,VIVITROL. Revenues,74.0
+1520262,2014,ARISTADA. Revenues,88.0
+1520262,2015,ARISTADA. Revenues,92.0
+1520262,2016,BYDUREON. Revenues,91.0
+1520262,2017,FAMPYRA. Revenues,80.0
+1555365,2012,"Wal-Mart Stores, Inc.",17.5
+1521332,2017,European,32.0
+1521332,2018,European,33.0
+1521332,2019,OEM,69.0
+1521332,2019,European,34.0
+1571949,2017,"EU, Canada and Singapore.
+The Trading and Clearing",49.0
+1571949,2018,"EU, Canada and Singapore.
+The Trading and Clearing",49.0
