@@ -11,6 +11,7 @@ import json
 
 import numpy as np
 import pandas as pd
+from scipy.stats import fisher_exact
 
 from . import config
 
@@ -29,8 +30,8 @@ SIGNALS = {
     "item7_lm_negative": ("MD&A negative-word rate (Loughran-McDonald)", +1),
     "item7_lm_uncertainty": ("MD&A uncertainty-word rate (Loughran-McDonald)", +1),
     "item7_hedge_rate": ("MD&A hedging-word rate (own list)", +1),
-    "tone_change": ("Change in MD&A net tone vs last year", +1),
-    "say_do_gap": ("MD&A tone rising while receivables and inventory days rise", +1),
+    "tone_change": ("Change in MD&A net tone vs last year", -1),
+    "say_do_gap": ("MD&A tone rising while receivables and inventory outgrow sales (both must hold)", +1),
     "lag_vs_own_median": ("10-K filed later than the company's own usual", +1),
     "filed_friday": ("10-K accepted on a Friday", +1),
     "dso_change": ("Days sales outstanding change", +1),
@@ -49,7 +50,6 @@ SIGNALS = {
 # outcome -> (description, +1 if higher is worse)
 OUTCOMES = {
     "ev_severe": ("Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)", +1),
-    "ev_5_02": ("Officer or director departure 8-K within 12 months", +1),
     "ev_2_06": ("Material impairment 8-K within 12 months", +1),
     "ev_2_05": ("Restructuring 8-K within 12 months", +1),
     "ev_10k_amend": ("10-K amended within 12 months", +1),
@@ -73,11 +73,11 @@ def add_derived(df: pd.DataFrame) -> pd.DataFrame:
     if "item7_lm_net_tone" in df:
         df["tone_change"] = (df["item7_lm_net_tone"] - g["item7_lm_net_tone"].shift(1)).where(ok)
     if {"tone_change", "dso_change", "inventory_growth_minus_sales"} <= set(df):
-        parts = []
-        for col in ("tone_change", "dso_change", "inventory_growth_minus_sales"):
-            parts.append(df.groupby("fiscal_year")[col].transform(_z).clip(-3, 3))
-        df["say_do_gap"] = parts[0] + 0.5 * (parts[1].fillna(0) + parts[2].fillna(0))
-        df.loc[parts[0].isna(), "say_do_gap"] = np.nan
+        zt = df.groupby("fiscal_year")["tone_change"].transform(_z).clip(-3, 3)
+        zo = pd.concat([df.groupby("fiscal_year")[c].transform(_z).clip(-3, 3)
+                        for c in ("dso_change", "inventory_growth_minus_sales")], axis=1).mean(axis=1)
+        # High only when BOTH hold: words got more upbeat and working capital got worse.
+        df["say_do_gap"] = np.minimum(zt, zo)
     return df
 
 
@@ -137,6 +137,10 @@ def foreshadowing(df: pd.DataFrame) -> list[dict]:
                 "event_rate_if_added": float(added.mean()),
                 "event_rate_otherwise": float(not_added.mean()),
                 "lift": float(added.mean() / not_added.mean()) if not_added.mean() else None,
+                # One-sided Fisher exact test: is the event more common after the topic was added?
+                "p_fisher": float(fisher_exact([[int(added.sum()), int(len(added) - added.sum())],
+                                                [int(not_added.sum()), int(len(not_added) - not_added.sum())]],
+                                               alternative="greater")[1]),
             })
     return rows
 
@@ -156,7 +160,8 @@ def main() -> None:
                 continue
             # Positive 'spread_in_expected_direction' means the warning sign worked.
             res.update({"signal": sig, "signal_desc": sdesc, "outcome": out, "outcome_desc": odesc,
-                        "spread_in_expected_direction": res["spread"] * odir})
+                        "spread_in_expected_direction": res["spread"] * odir,
+                        "ci95_expected_direction": sorted(x * odir for x in res["ci95"])})
             results.append(res)
     res_df = pd.DataFrame(results)
     m = len(res_df)
@@ -188,11 +193,11 @@ def main() -> None:
     if m:
         top = res_df.sort_values("p_boot").head(30)
         for _, r in top.iterrows():
-            ci = r["ci95"]
+            ci = r["ci95_expected_direction"]
             lines.append(f"| {r.signal} | {r.outcome} | {r.spread_in_expected_direction:+.3f} | [{ci[0]:+.3f}, {ci[1]:+.3f}] | {r.p_boot:.3f} | {'yes' if r.survives_fdr10 else ''} | {r.n} |")
-    lines += ["", "## Risk-factor foreshadowing", "", "| topic added | 8-K item | firm-years | rate if added | rate otherwise | lift |", "|---|---|---|---|---|---|"]
+    lines += ["", "## Risk-factor foreshadowing", "", "| topic added | 8-K item | firm-years | rate if added | rate otherwise | lift | p (one-sided) |", "|---|---|---|---|---|---|---|"]
     for r in sorted(fs, key=lambda x: -(x["lift"] or 0)):
-        lines.append(f"| {r['topic']} | {r['8k_item']} | {r['firm_years_added']} | {r['event_rate_if_added']:.3f} | {r['event_rate_otherwise']:.3f} | {r['lift'] or float('nan'):.2f} |")
+        lines.append(f"| {r['topic']} | {r['8k_item']} | {r['firm_years_added']} | {r['event_rate_if_added']:.3f} | {r['event_rate_otherwise']:.3f} | {r['lift'] or float('nan'):.2f} | {r['p_fisher']:.3f} |")
     lines += ["", "## Signal coverage (share of firm-years with a value)", ""]
     lines += [f"- {k}: {v:.2f}" for k, v in coverage.items()]
     (config.DERIVED / "early_results.md").write_text("\n".join(lines) + "\n")
