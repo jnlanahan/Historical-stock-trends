@@ -42,7 +42,7 @@ jobs:
           restore-keys: sec-cache-
       - name: Run pipeline
         env:
-          SEC_USER_AGENT_VAR: ${{ vars.SEC_USER_AGENT }}
+          SEC_USER_AGENT_VAR: ${{ secrets.SEC_USER_AGENT }}
         run: |
           set -a; source pipeline.env; set +a
           if [ -n "$SEC_USER_AGENT_VAR" ]; then export SEC_USER_AGENT="$SEC_USER_AGENT_VAR"; fi
