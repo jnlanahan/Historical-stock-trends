@@ -52,6 +52,7 @@ jobs:
           set -o pipefail
           python -m hst.run $ARGS 2>&1 | tee data/derived/run_stdout.txt
           python -m hst.early_tests
+          python -m hst.controls
       - name: Save download cache
         if: always()
         uses: actions/cache/save@v4

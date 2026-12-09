@@ -67,7 +67,55 @@
     0.025576503938114406,
     0.09737752643466577
    ],
-   "bh_threshold": 0.0006493506493506494,
+   "bh_threshold": 0.0005102040816326531,
+   "survives_fdr10": true
+  },
+  {
+   "n": 874,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.09409190371991247,
+   "best_quintile_mean": 0.023980815347721823,
+   "spread": 0.07011108837219064,
+   "ci95": [
+    0.036716174879957875,
+    0.110974146377638
+   ],
+   "p_boot": 0.0,
+   "spearman": 0.1446992085837815,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.07011108837219064,
+   "ci95_expected_direction": [
+    0.036716174879957875,
+    0.110974146377638
+   ],
+   "bh_threshold": 0.0010204081632653062,
+   "survives_fdr10": true
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.0,
+   "best_quintile_mean": 0.043478260869565216,
+   "spread": -0.043478260869565216,
+   "ci95": [
+    -0.06520505352699577,
+    -0.025205687870871078
+   ],
+   "p_boot": 0.0,
+   "spearman": -0.051992265710426776,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": -0.043478260869565216,
+   "ci95_expected_direction": [
+    -0.06520505352699577,
+    -0.025205687870871078
+   ],
+   "bh_threshold": 0.0015306122448979593,
    "survives_fdr10": true
   },
   {
@@ -91,31 +139,7 @@
     0.04088796154028353,
     0.12370203169033149
    ],
-   "bh_threshold": 0.0012987012987012987,
-   "survives_fdr10": true
-  },
-  {
-   "n": 593,
-   "n_firms": 110,
-   "worst_quintile_mean": 0.18065606371133236,
-   "best_quintile_mean": 0.011568603055703133,
-   "spread": 0.16908746065562924,
-   "ci95": [
-    0.10581919505177444,
-    0.24136730400945922
-   ],
-   "p_boot": 0.0,
-   "spearman": 0.32159219237634085,
-   "signal": "dso_change",
-   "signal_desc": "Days sales outstanding change",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": -0.16908746065562924,
-   "ci95_expected_direction": [
-    -0.24136730400945922,
-    -0.10581919505177444
-   ],
-   "bh_threshold": 0.0019480519480519483,
+   "bh_threshold": 0.0020408163265306124,
    "survives_fdr10": true
   },
   {
@@ -139,7 +163,31 @@
     0.08021877136021874,
     0.23293900864019215
    ],
-   "bh_threshold": 0.0025974025974025974,
+   "bh_threshold": 0.002551020408163265,
+   "survives_fdr10": true
+  },
+  {
+   "n": 593,
+   "n_firms": 110,
+   "worst_quintile_mean": 0.18065606371133236,
+   "best_quintile_mean": 0.011568603055703133,
+   "spread": 0.16908746065562924,
+   "ci95": [
+    0.10581919505177444,
+    0.24136730400945922
+   ],
+   "p_boot": 0.0,
+   "spearman": 0.32159219237634085,
+   "signal": "dso_change",
+   "signal_desc": "Days sales outstanding change",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.16908746065562924,
+   "ci95_expected_direction": [
+    -0.24136730400945922,
+    -0.10581919505177444
+   ],
+   "bh_threshold": 0.0030612244897959186,
    "survives_fdr10": true
   },
   {
@@ -163,7 +211,7 @@
     0.02269058829834937,
     0.0483692402539889
    ],
-   "bh_threshold": 0.003246753246753247,
+   "bh_threshold": 0.0035714285714285718,
    "survives_fdr10": true
   },
   {
@@ -187,7 +235,7 @@
     -0.2842069078244436,
     -0.12636942453159763
    ],
-   "bh_threshold": 0.0038961038961038965,
+   "bh_threshold": 0.004081632653061225,
    "survives_fdr10": true
   },
   {
@@ -211,7 +259,7 @@
     -0.15503354999425611,
     -0.03784191186925794
    ],
-   "bh_threshold": 0.004545454545454546,
+   "bh_threshold": 0.004591836734693878,
    "survives_fdr10": true
   },
   {
@@ -235,7 +283,31 @@
     -0.1640283879862101,
     -0.023401366531427863
    ],
-   "bh_threshold": 0.005194805194805195,
+   "bh_threshold": 0.00510204081632653,
+   "survives_fdr10": true
+  },
+  {
+   "n": 679,
+   "n_firms": 130,
+   "worst_quintile_mean": 0.17228464419475656,
+   "best_quintile_mean": 0.09223300970873786,
+   "spread": 0.0800516344860187,
+   "ci95": [
+    0.023628046339989345,
+    0.14546968970353844
+   ],
+   "p_boot": 0.005,
+   "spearman": 0.13522561471946504,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.0800516344860187,
+   "ci95_expected_direction": [
+    0.023628046339989345,
+    0.14546968970353844
+   ],
+   "bh_threshold": 0.005612244897959184,
    "survives_fdr10": true
   },
   {
@@ -259,7 +331,7 @@
     0.0018025728415896251,
     0.02082424689976242
    ],
-   "bh_threshold": 0.005844155844155844,
+   "bh_threshold": 0.006122448979591837,
    "survives_fdr10": false
   },
   {
@@ -283,7 +355,55 @@
     0.0030973754409786914,
     0.02380893646162395
    ],
-   "bh_threshold": 0.006493506493506494,
+   "bh_threshold": 0.00663265306122449,
+   "survives_fdr10": false
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.08115183246073299,
+   "best_quintile_mean": 0.04206500956022945,
+   "spread": 0.03908682290050354,
+   "ci95": [
+    0.009193927695396658,
+    0.06934347887810044
+   ],
+   "p_boot": 0.01,
+   "spearman": 0.07508776684670831,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.03908682290050354,
+   "ci95_expected_direction": [
+    0.009193927695396658,
+    0.06934347887810044
+   ],
+   "bh_threshold": 0.0071428571428571435,
+   "survives_fdr10": false
+  },
+  {
+   "n": 874,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.05470459518599562,
+   "best_quintile_mean": 0.02158273381294964,
+   "spread": 0.033121861373045985,
+   "ci95": [
+    0.006805117720619327,
+    0.06437681996825445
+   ],
+   "p_boot": 0.01,
+   "spearman": 0.07928798012540832,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.033121861373045985,
+   "ci95_expected_direction": [
+    0.006805117720619327,
+    0.06437681996825445
+   ],
+   "bh_threshold": 0.007653061224489796,
    "survives_fdr10": false
   },
   {
@@ -307,7 +427,7 @@
     0.014790164821990134,
     0.12264501391728524
    ],
-   "bh_threshold": 0.0071428571428571435,
+   "bh_threshold": 0.00816326530612245,
    "survives_fdr10": false
   },
   {
@@ -331,7 +451,7 @@
     -0.1463373261790307,
     -0.0068519182741784345
    ],
-   "bh_threshold": 0.007792207792207793,
+   "bh_threshold": 0.008673469387755104,
    "survives_fdr10": false
   },
   {
@@ -355,55 +475,7 @@
     0.0014496071269990243,
     0.02208074674439806
    ],
-   "bh_threshold": 0.008441558441558443,
-   "survives_fdr10": false
-  },
-  {
-   "n": 714,
-   "n_firms": 137,
-   "worst_quintile_mean": -0.00926282366195866,
-   "best_quintile_mean": 0.00025655247841332003,
-   "spread": -0.00951937614037198,
-   "ci95": [
-    -0.018915484350137835,
-    -0.0014358465846411005
-   ],
-   "p_boot": 0.025,
-   "spearman": -0.028441011509938365,
-   "signal": "item7_new_sentence_share",
-   "signal_desc": "Share of MD&A sentences that are new vs last year",
-   "outcome": "fwd_roa_change",
-   "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": 0.00951937614037198,
-   "ci95_expected_direction": [
-    0.0014358465846411005,
-    0.018915484350137835
-   ],
-   "bh_threshold": 0.009090909090909092,
-   "survives_fdr10": false
-  },
-  {
-   "n": 817,
-   "n_firms": 144,
-   "worst_quintile_mean": 0.04785444912922681,
-   "best_quintile_mean": 0.10842009169007041,
-   "spread": -0.060565642560843604,
-   "ci95": [
-    -0.11185827763369195,
-    -0.00660011376537428
-   ],
-   "p_boot": 0.025,
-   "spearman": -0.05647141694584507,
-   "signal": "item7_hedge_rate",
-   "signal_desc": "MD&A hedging-word rate (own list)",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": 0.060565642560843604,
-   "ci95_expected_direction": [
-    0.00660011376537428,
-    0.11185827763369195
-   ],
-   "bh_threshold": 0.00974025974025974,
+   "bh_threshold": 0.009183673469387756,
    "survives_fdr10": false
   },
   {
@@ -427,7 +499,103 @@
     -0.0847665646289114,
     -0.0064917338319679585
    ],
-   "bh_threshold": 0.01038961038961039,
+   "bh_threshold": 0.009693877551020408,
+   "survives_fdr10": false
+  },
+  {
+   "n": 714,
+   "n_firms": 137,
+   "worst_quintile_mean": -0.00926282366195866,
+   "best_quintile_mean": 0.00025655247841332003,
+   "spread": -0.00951937614037198,
+   "ci95": [
+    -0.018915484350137835,
+    -0.0014358465846411005
+   ],
+   "p_boot": 0.025,
+   "spearman": -0.028441011509938365,
+   "signal": "item7_new_sentence_share",
+   "signal_desc": "Share of MD&A sentences that are new vs last year",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.00951937614037198,
+   "ci95_expected_direction": [
+    0.0014358465846411005,
+    0.018915484350137835
+   ],
+   "bh_threshold": 0.01020408163265306,
+   "survives_fdr10": false
+  },
+  {
+   "n": 817,
+   "n_firms": 144,
+   "worst_quintile_mean": 0.04785444912922681,
+   "best_quintile_mean": 0.10842009169007041,
+   "spread": -0.060565642560843604,
+   "ci95": [
+    -0.11185827763369195,
+    -0.00660011376537428
+   ],
+   "p_boot": 0.025,
+   "spearman": -0.05647141694584507,
+   "signal": "item7_hedge_rate",
+   "signal_desc": "MD&A hedging-word rate (own list)",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": 0.060565642560843604,
+   "ci95_expected_direction": [
+    0.00660011376537428,
+    0.11185827763369195
+   ],
+   "bh_threshold": 0.010714285714285714,
+   "survives_fdr10": false
+  },
+  {
+   "n": 878,
+   "n_firms": 146,
+   "worst_quintile_mean": -0.006852660686777606,
+   "best_quintile_mean": -0.0005897825629837891,
+   "spread": -0.006262878123793817,
+   "ci95": [
+    -0.014746859161655983,
+    -0.0009822586278063078
+   ],
+   "p_boot": 0.03,
+   "spearman": -0.00896255944260686,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.006262878123793817,
+   "ci95_expected_direction": [
+    0.0009822586278063078,
+    0.014746859161655983
+   ],
+   "bh_threshold": 0.011224489795918368,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.08605341246290801,
+   "best_quintile_mean": 0.04918032786885246,
+   "spread": 0.036873084594055555,
+   "ci95": [
+    0.004010553486791131,
+    0.07482783015074597
+   ],
+   "p_boot": 0.03,
+   "spearman": 0.06412719041871615,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.036873084594055555,
+   "ci95_expected_direction": [
+    0.004010553486791131,
+    0.07482783015074597
+   ],
+   "bh_threshold": 0.011734693877551022,
    "survives_fdr10": false
   },
   {
@@ -451,31 +619,7 @@
     0.008325287341719317,
     0.14848435062314724
    ],
-   "bh_threshold": 0.011038961038961041,
-   "survives_fdr10": false
-  },
-  {
-   "n": 620,
-   "n_firms": 127,
-   "worst_quintile_mean": 0.08909696484611941,
-   "best_quintile_mean": 0.04757554523987892,
-   "spread": 0.04152141960624049,
-   "ci95": [
-    0.003197489707134748,
-    0.08282168659207254
-   ],
-   "p_boot": 0.035,
-   "spearman": -0.0418720165513505,
-   "signal": "item1a_sim_cosine",
-   "signal_desc": "Risk-factor word similarity to last year (Lazy Prices)",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": -0.04152141960624049,
-   "ci95_expected_direction": [
-    -0.08282168659207254,
-    -0.003197489707134748
-   ],
-   "bh_threshold": 0.011688311688311689,
+   "bh_threshold": 0.012244897959183675,
    "survives_fdr10": false
   },
   {
@@ -499,7 +643,31 @@
     -0.13546904445429034,
     -0.007742009038927208
    ],
-   "bh_threshold": 0.012337662337662338,
+   "bh_threshold": 0.012755102040816327,
+   "survives_fdr10": false
+  },
+  {
+   "n": 620,
+   "n_firms": 127,
+   "worst_quintile_mean": 0.08909696484611941,
+   "best_quintile_mean": 0.04757554523987892,
+   "spread": 0.04152141960624049,
+   "ci95": [
+    0.003197489707134748,
+    0.08282168659207254
+   ],
+   "p_boot": 0.035,
+   "spearman": -0.0418720165513505,
+   "signal": "item1a_sim_cosine",
+   "signal_desc": "Risk-factor word similarity to last year (Lazy Prices)",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.04152141960624049,
+   "ci95_expected_direction": [
+    -0.08282168659207254,
+    -0.003197489707134748
+   ],
+   "bh_threshold": 0.01326530612244898,
    "survives_fdr10": false
   },
   {
@@ -523,7 +691,31 @@
     0.0009262540655204318,
     0.020659925309444382
    ],
-   "bh_threshold": 0.012987012987012988,
+   "bh_threshold": 0.013775510204081633,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.09361702127659574,
+   "best_quintile_mean": 0.05254237288135593,
+   "spread": 0.04107464839523981,
+   "ci95": [
+    0.00267646369458366,
+    0.08283117549468054
+   ],
+   "p_boot": 0.04,
+   "spearman": 0.05358040448964814,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.04107464839523981,
+   "ci95_expected_direction": [
+    0.00267646369458366,
+    0.08283117549468054
+   ],
+   "bh_threshold": 0.014285714285714287,
    "survives_fdr10": false
   },
   {
@@ -547,7 +739,7 @@
     0.00017848836536807542,
     0.029276921268533682
    ],
-   "bh_threshold": 0.013636363636363637,
+   "bh_threshold": 0.014795918367346941,
    "survives_fdr10": false
   },
   {
@@ -571,55 +763,31 @@
     -0.08735629013812647,
     -0.0028542443212241776
    ],
-   "bh_threshold": 0.014285714285714287,
+   "bh_threshold": 0.015306122448979591,
    "survives_fdr10": false
   },
   {
-   "n": 878,
-   "n_firms": 143,
-   "worst_quintile_mean": 0.05084745762711865,
-   "best_quintile_mean": 0.011560693641618497,
-   "spread": 0.03928676398550015,
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.12962962962962962,
+   "best_quintile_mean": 0.05405405405405406,
+   "spread": 0.07557557557557557,
    "ci95": [
-    0.002081535462691674,
-    0.08121017277777326
+    0.0028255207464976113,
+    0.18285844643031884
    ],
    "p_boot": 0.05,
-   "spearman": 0.05610908232039334,
-   "signal": "item7_new_sentence_share",
-   "signal_desc": "Share of MD&A sentences that are new vs last year",
-   "outcome": "ev_2_06",
-   "outcome_desc": "Material impairment 8-K within 12 months",
-   "spread_in_expected_direction": 0.03928676398550015,
+   "spearman": 0.07680938651338494,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.07557557557557557,
    "ci95_expected_direction": [
-    0.002081535462691674,
-    0.08121017277777326
+    0.0028255207464976113,
+    0.18285844643031884
    ],
-   "bh_threshold": 0.014935064935064937,
-   "survives_fdr10": false
-  },
-  {
-   "n": 520,
-   "n_firms": 112,
-   "worst_quintile_mean": 0.14150943396226415,
-   "best_quintile_mean": 0.24509803921568626,
-   "spread": -0.10358860525342212,
-   "ci95": [
-    -0.21680582428380402,
-    -0.0053270203142561975
-   ],
-   "p_boot": 0.05,
-   "spearman": -0.12146586910588741,
-   "signal": "say_do_gap",
-   "signal_desc": "MD&A tone rising while receivables and inventory outgrow sales (both must hold)",
-   "outcome": "fwd_loss",
-   "outcome_desc": "Net loss next year",
-   "spread_in_expected_direction": -0.10358860525342212,
-   "ci95_expected_direction": [
-    -0.21680582428380402,
-    -0.0053270203142561975
-   ],
-   "bh_threshold": 0.015584415584415586,
+   "bh_threshold": 0.015816326530612244,
    "survives_fdr10": false
   },
   {
@@ -643,55 +811,55 @@
     -0.15137438852637863,
     -0.0023716218116524796
    ],
-   "bh_threshold": 0.016233766233766232,
+   "bh_threshold": 0.0163265306122449,
    "survives_fdr10": false
   },
   {
-   "n": 1063,
-   "n_firms": 150,
-   "worst_quintile_mean": 0.1111111111111111,
-   "best_quintile_mean": 0.04784688995215311,
-   "spread": 0.063264221158958,
+   "n": 520,
+   "n_firms": 112,
+   "worst_quintile_mean": 0.14150943396226415,
+   "best_quintile_mean": 0.24509803921568626,
+   "spread": -0.10358860525342212,
    "ci95": [
-    -0.0001636794433341872,
-    0.13372793231704122
+    -0.21680582428380402,
+    -0.0053270203142561975
    ],
-   "p_boot": 0.055,
-   "spearman": 0.10413569202470252,
-   "signal": "item7_lm_negative",
-   "signal_desc": "MD&A negative-word rate (Loughran-McDonald)",
-   "outcome": "ev_2_05",
-   "outcome_desc": "Restructuring 8-K within 12 months",
-   "spread_in_expected_direction": 0.063264221158958,
+   "p_boot": 0.05,
+   "spearman": -0.12146586910588741,
+   "signal": "say_do_gap",
+   "signal_desc": "MD&A tone rising while receivables and inventory outgrow sales (both must hold)",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": -0.10358860525342212,
    "ci95_expected_direction": [
-    -0.0001636794433341872,
-    0.13372793231704122
+    -0.21680582428380402,
+    -0.0053270203142561975
    ],
-   "bh_threshold": 0.016883116883116885,
+   "bh_threshold": 0.01683673469387755,
    "survives_fdr10": false
   },
   {
-   "n": 620,
-   "n_firms": 127,
-   "worst_quintile_mean": 0.08287380238098614,
-   "best_quintile_mean": 0.046169754834330015,
-   "spread": 0.03670404754665613,
+   "n": 878,
+   "n_firms": 143,
+   "worst_quintile_mean": 0.05084745762711865,
+   "best_quintile_mean": 0.011560693641618497,
+   "spread": 0.03928676398550015,
    "ci95": [
-    -0.00033715214952105115,
-    0.07879803285369862
+    0.002081535462691674,
+    0.08121017277777326
    ],
-   "p_boot": 0.055,
-   "spearman": 0.05216315633439138,
-   "signal": "item1a_new_sentence_share",
-   "signal_desc": "Share of risk-factor sentences that are new vs last year",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": -0.03670404754665613,
+   "p_boot": 0.05,
+   "spearman": 0.05610908232039334,
+   "signal": "item7_new_sentence_share",
+   "signal_desc": "Share of MD&A sentences that are new vs last year",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.03928676398550015,
    "ci95_expected_direction": [
-    -0.07879803285369862,
-    0.00033715214952105115
+    0.002081535462691674,
+    0.08121017277777326
    ],
-   "bh_threshold": 0.017532467532467535,
+   "bh_threshold": 0.017346938775510207,
    "survives_fdr10": false
   },
   {
@@ -715,31 +883,55 @@
     -0.11098884114314264,
     3.5878025842408004e-05
    ],
-   "bh_threshold": 0.018181818181818184,
+   "bh_threshold": 0.017857142857142856,
    "survives_fdr10": false
   },
   {
-   "n": 229,
-   "n_firms": 47,
-   "worst_quintile_mean": 0.16666666666666666,
-   "best_quintile_mean": 0.06,
-   "spread": 0.10666666666666666,
+   "n": 620,
+   "n_firms": 127,
+   "worst_quintile_mean": 0.08287380238098614,
+   "best_quintile_mean": 0.046169754834330015,
+   "spread": 0.03670404754665613,
    "ci95": [
-    -0.004344943700337671,
-    0.22086712863325342
+    -0.00033715214952105115,
+    0.07879803285369862
    ],
-   "p_boot": 0.065,
-   "spearman": -0.16522235045798175,
-   "signal": "defrev_growth_minus_sales",
-   "signal_desc": "Deferred revenue growth minus sales growth",
-   "outcome": "ev_10k_amend",
-   "outcome_desc": "10-K amended within 12 months",
-   "spread_in_expected_direction": 0.10666666666666666,
+   "p_boot": 0.055,
+   "spearman": 0.05216315633439138,
+   "signal": "item1a_new_sentence_share",
+   "signal_desc": "Share of risk-factor sentences that are new vs last year",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.03670404754665613,
    "ci95_expected_direction": [
-    -0.004344943700337671,
-    0.22086712863325342
+    -0.07879803285369862,
+    0.00033715214952105115
    ],
-   "bh_threshold": 0.018831168831168834,
+   "bh_threshold": 0.018367346938775512,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.1111111111111111,
+   "best_quintile_mean": 0.04784688995215311,
+   "spread": 0.063264221158958,
+   "ci95": [
+    -0.0001636794433341872,
+    0.13372793231704122
+   ],
+   "p_boot": 0.055,
+   "spearman": 0.10413569202470252,
+   "signal": "item7_lm_negative",
+   "signal_desc": "MD&A negative-word rate (Loughran-McDonald)",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.063264221158958,
+   "ci95_expected_direction": [
+    -0.0001636794433341872,
+    0.13372793231704122
+   ],
+   "bh_threshold": 0.018877551020408164,
    "survives_fdr10": false
   },
   {
@@ -763,31 +955,31 @@
     -0.0038195417506255314,
     0.18954202023972286
    ],
-   "bh_threshold": 0.01948051948051948,
+   "bh_threshold": 0.019387755102040816,
    "survives_fdr10": false
   },
   {
-   "n": 878,
-   "n_firms": 146,
-   "worst_quintile_mean": -0.0037464253268583696,
-   "best_quintile_mean": 0.002637654493882847,
-   "spread": -0.006384079820741217,
+   "n": 229,
+   "n_firms": 47,
+   "worst_quintile_mean": 0.16666666666666666,
+   "best_quintile_mean": 0.06,
+   "spread": 0.10666666666666666,
    "ci95": [
-    -0.013438188472383678,
-    0.0002827885860230113
+    -0.004344943700337671,
+    0.22086712863325342
    ],
-   "p_boot": 0.07,
-   "spearman": -0.017919267380138337,
-   "signal": "item7_hedge_rate",
-   "signal_desc": "MD&A hedging-word rate (own list)",
-   "outcome": "fwd_roa_change",
-   "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": 0.006384079820741217,
+   "p_boot": 0.065,
+   "spearman": -0.16522235045798175,
+   "signal": "defrev_growth_minus_sales",
+   "signal_desc": "Deferred revenue growth minus sales growth",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": 0.10666666666666666,
    "ci95_expected_direction": [
-    -0.0002827885860230113,
-    0.013438188472383678
+    -0.004344943700337671,
+    0.22086712863325342
    ],
-   "bh_threshold": 0.02012987012987013,
+   "bh_threshold": 0.019897959183673472,
    "survives_fdr10": false
   },
   {
@@ -811,7 +1003,7 @@
     -0.13148067028229732,
     0.0016619228336495837
    ],
-   "bh_threshold": 0.02077922077922078,
+   "bh_threshold": 0.02040816326530612,
    "survives_fdr10": false
   },
   {
@@ -835,31 +1027,31 @@
     -0.004333602295140751,
     0.11523753940708499
    ],
-   "bh_threshold": 0.02142857142857143,
+   "bh_threshold": 0.020918367346938777,
    "survives_fdr10": false
   },
   {
-   "n": 914,
+   "n": 878,
    "n_firms": 146,
-   "worst_quintile_mean": 0.08982035928143713,
-   "best_quintile_mean": 0.03954802259887006,
-   "spread": 0.050272336682567066,
+   "worst_quintile_mean": -0.0037464253268583696,
+   "best_quintile_mean": 0.002637654493882847,
+   "spread": -0.006384079820741217,
    "ci95": [
-    -0.004825906651488042,
-    0.09901978169619384
+    -0.013438188472383678,
+    0.0002827885860230113
    ],
-   "p_boot": 0.075,
-   "spearman": 0.04706146289965312,
-   "signal": "lag_vs_own_median",
-   "signal_desc": "10-K filed later than the company's own usual",
-   "outcome": "ev_severe",
-   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
-   "spread_in_expected_direction": 0.050272336682567066,
+   "p_boot": 0.07,
+   "spearman": -0.017919267380138337,
+   "signal": "item7_hedge_rate",
+   "signal_desc": "MD&A hedging-word rate (own list)",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.006384079820741217,
    "ci95_expected_direction": [
-    -0.004825906651488042,
-    0.09901978169619384
+    -0.0002827885860230113,
+    0.013438188472383678
    ],
-   "bh_threshold": 0.022077922077922082,
+   "bh_threshold": 0.02142857142857143,
    "survives_fdr10": false
   },
   {
@@ -883,7 +1075,31 @@
     -0.0013248140720304048,
     0.07961128527042344
    ],
-   "bh_threshold": 0.022727272727272728,
+   "bh_threshold": 0.02193877551020408,
+   "survives_fdr10": false
+  },
+  {
+   "n": 914,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.08982035928143713,
+   "best_quintile_mean": 0.03954802259887006,
+   "spread": 0.050272336682567066,
+   "ci95": [
+    -0.004825906651488042,
+    0.09901978169619384
+   ],
+   "p_boot": 0.075,
+   "spearman": 0.04706146289965312,
+   "signal": "lag_vs_own_median",
+   "signal_desc": "10-K filed later than the company's own usual",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.050272336682567066,
+   "ci95_expected_direction": [
+    -0.004825906651488042,
+    0.09901978169619384
+   ],
+   "bh_threshold": 0.022448979591836737,
    "survives_fdr10": false
   },
   {
@@ -907,7 +1123,7 @@
     -0.005567064155961652,
     0.12005362898552534
    ],
-   "bh_threshold": 0.023376623376623377,
+   "bh_threshold": 0.02295918367346939,
    "survives_fdr10": false
   },
   {
@@ -931,7 +1147,7 @@
     -0.19234724187478117,
     0.019701718444226992
    ],
-   "bh_threshold": 0.024025974025974027,
+   "bh_threshold": 0.023469387755102045,
    "survives_fdr10": false
   },
   {
@@ -955,7 +1171,7 @@
     -0.17821276919186235,
     0.01013621443496998
    ],
-   "bh_threshold": 0.024675324675324677,
+   "bh_threshold": 0.023979591836734693,
    "survives_fdr10": false
   },
   {
@@ -979,7 +1195,7 @@
     -0.1598622423299399,
     0.008743621475189112
    ],
-   "bh_threshold": 0.025324675324675326,
+   "bh_threshold": 0.02448979591836735,
    "survives_fdr10": false
   },
   {
@@ -1003,31 +1219,7 @@
     -0.1146150286789598,
     0.006627380291701567
    ],
-   "bh_threshold": 0.025974025974025976,
-   "survives_fdr10": false
-  },
-  {
-   "n": 878,
-   "n_firms": 146,
-   "worst_quintile_mean": -0.0006092710251182983,
-   "best_quintile_mean": -0.005346869642335274,
-   "spread": 0.004737598617216976,
-   "ci95": [
-    -0.0005119760275216534,
-    0.010636034141545719
-   ],
-   "p_boot": 0.09,
-   "spearman": -0.01413243977938055,
-   "signal": "item7_lm_negative",
-   "signal_desc": "MD&A negative-word rate (Loughran-McDonald)",
-   "outcome": "fwd_roa_change",
-   "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": -0.004737598617216976,
-   "ci95_expected_direction": [
-    -0.010636034141545719,
-    0.0005119760275216534
-   ],
-   "bh_threshold": 0.026623376623376625,
+   "bh_threshold": 0.025,
    "survives_fdr10": false
   },
   {
@@ -1051,55 +1243,31 @@
     -0.019610628392823255,
     0.24445105820105817
    ],
-   "bh_threshold": 0.027272727272727275,
+   "bh_threshold": 0.025510204081632654,
    "survives_fdr10": false
   },
   {
-   "n": 914,
+   "n": 878,
    "n_firms": 146,
-   "worst_quintile_mean": 0.029940119760479042,
-   "best_quintile_mean": 0.07344632768361582,
-   "spread": -0.04350620792313678,
+   "worst_quintile_mean": -0.0006092710251182983,
+   "best_quintile_mean": -0.005346869642335274,
+   "spread": 0.004737598617216976,
    "ci95": [
-    -0.10827228397206903,
-    0.010024665257223394
+    -0.0005119760275216534,
+    0.010636034141545719
    ],
-   "p_boot": 0.095,
-   "spearman": -0.06637601541023819,
-   "signal": "lag_vs_own_median",
-   "signal_desc": "10-K filed later than the company's own usual",
-   "outcome": "ev_2_06",
-   "outcome_desc": "Material impairment 8-K within 12 months",
-   "spread_in_expected_direction": -0.04350620792313678,
+   "p_boot": 0.09,
+   "spearman": -0.01413243977938055,
+   "signal": "item7_lm_negative",
+   "signal_desc": "MD&A negative-word rate (Loughran-McDonald)",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": -0.004737598617216976,
    "ci95_expected_direction": [
-    -0.10827228397206903,
-    0.010024665257223394
+    -0.010636034141545719,
+    0.0005119760275216534
    ],
-   "bh_threshold": 0.02792207792207792,
-   "survives_fdr10": false
-  },
-  {
-   "n": 817,
-   "n_firms": 144,
-   "worst_quintile_mean": 0.05820166007200612,
-   "best_quintile_mean": 0.09819991626966743,
-   "spread": -0.03999825619766131,
-   "ci95": [
-    -0.08915137097652899,
-    0.01002951665139728
-   ],
-   "p_boot": 0.095,
-   "spearman": -0.024095621109281127,
-   "signal": "item7_lm_uncertainty",
-   "signal_desc": "MD&A uncertainty-word rate (Loughran-McDonald)",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": 0.03999825619766131,
-   "ci95_expected_direction": [
-    -0.01002951665139728,
-    0.08915137097652899
-   ],
-   "bh_threshold": 0.028571428571428574,
+   "bh_threshold": 0.02602040816326531,
    "survives_fdr10": false
   },
   {
@@ -1123,7 +1291,55 @@
     -0.008626666682855909,
     0.07927902526673619
    ],
-   "bh_threshold": 0.02922077922077922,
+   "bh_threshold": 0.02653061224489796,
+   "survives_fdr10": false
+  },
+  {
+   "n": 914,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.029940119760479042,
+   "best_quintile_mean": 0.07344632768361582,
+   "spread": -0.04350620792313678,
+   "ci95": [
+    -0.10827228397206903,
+    0.010024665257223394
+   ],
+   "p_boot": 0.095,
+   "spearman": -0.06637601541023819,
+   "signal": "lag_vs_own_median",
+   "signal_desc": "10-K filed later than the company's own usual",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": -0.04350620792313678,
+   "ci95_expected_direction": [
+    -0.10827228397206903,
+    0.010024665257223394
+   ],
+   "bh_threshold": 0.027040816326530617,
+   "survives_fdr10": false
+  },
+  {
+   "n": 817,
+   "n_firms": 144,
+   "worst_quintile_mean": 0.05820166007200612,
+   "best_quintile_mean": 0.09819991626966743,
+   "spread": -0.03999825619766131,
+   "ci95": [
+    -0.08915137097652899,
+    0.01002951665139728
+   ],
+   "p_boot": 0.095,
+   "spearman": -0.024095621109281127,
+   "signal": "item7_lm_uncertainty",
+   "signal_desc": "MD&A uncertainty-word rate (Loughran-McDonald)",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": 0.03999825619766131,
+   "ci95_expected_direction": [
+    -0.01002951665139728,
+    0.08915137097652899
+   ],
+   "bh_threshold": 0.027551020408163266,
    "survives_fdr10": false
   },
   {
@@ -1147,7 +1363,31 @@
     -0.014292302789851117,
     0.18949931835445316
    ],
-   "bh_threshold": 0.029870129870129873,
+   "bh_threshold": 0.02806122448979592,
+   "survives_fdr10": false
+  },
+  {
+   "n": 619,
+   "n_firms": 127,
+   "worst_quintile_mean": 0.07048633734295001,
+   "best_quintile_mean": 0.046897493285523215,
+   "spread": 0.023588844057426797,
+   "ci95": [
+    -0.003916000249820695,
+    0.05235725910990928
+   ],
+   "p_boot": 0.1,
+   "spearman": 0.03264219098555587,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.023588844057426797,
+   "ci95_expected_direction": [
+    -0.05235725910990928,
+    0.003916000249820695
+   ],
+   "bh_threshold": 0.028571428571428574,
    "survives_fdr10": false
   },
   {
@@ -1171,7 +1411,7 @@
     -0.0025537485667622662,
     0.02006097572280809
    ],
-   "bh_threshold": 0.03051948051948052,
+   "bh_threshold": 0.029081632653061226,
    "survives_fdr10": false
   },
   {
@@ -1195,7 +1435,7 @@
     -0.19422239891368798,
     0.02550853558206498
    ],
-   "bh_threshold": 0.031168831168831172,
+   "bh_threshold": 0.029591836734693882,
    "survives_fdr10": false
   },
   {
@@ -1219,55 +1459,7 @@
     -0.02233219596293432,
     0.0027437179466709228
    ],
-   "bh_threshold": 0.03181818181818182,
-   "survives_fdr10": false
-  },
-  {
-   "n": 619,
-   "n_firms": 127,
-   "worst_quintile_mean": 0.06641576267629129,
-   "best_quintile_mean": 0.045744612196714725,
-   "spread": 0.020671150479576565,
-   "ci95": [
-    -0.010672023686503534,
-    0.04540535302339539
-   ],
-   "p_boot": 0.12,
-   "spearman": 0.03264219098555587,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": -0.020671150479576565,
-   "ci95_expected_direction": [
-    -0.04540535302339539,
-    0.010672023686503534
-   ],
-   "bh_threshold": 0.032467532467532464,
-   "survives_fdr10": false
-  },
-  {
-   "n": 741,
-   "n_firms": 141,
-   "worst_quintile_mean": -0.010207104326330211,
-   "best_quintile_mean": -0.0019464680674397019,
-   "spread": -0.00826063625889051,
-   "ci95": [
-    -0.018706429475240205,
-    0.002304283481452847
-   ],
-   "p_boot": 0.125,
-   "spearman": -0.035374855401014364,
-   "signal": "lag_vs_own_median",
-   "signal_desc": "10-K filed later than the company's own usual",
-   "outcome": "fwd_roa_change",
-   "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": 0.00826063625889051,
-   "ci95_expected_direction": [
-    -0.002304283481452847,
-    0.018706429475240205
-   ],
-   "bh_threshold": 0.03311688311688312,
+   "bh_threshold": 0.03010204081632653,
    "survives_fdr10": false
   },
   {
@@ -1291,7 +1483,7 @@
     -0.012291980290178733,
     0.12399663072776279
    ],
-   "bh_threshold": 0.03376623376623377,
+   "bh_threshold": 0.030612244897959183,
    "survives_fdr10": false
   },
   {
@@ -1315,7 +1507,31 @@
     -0.013535831793413295,
     0.07838416151016955
    ],
-   "bh_threshold": 0.03441558441558442,
+   "bh_threshold": 0.03112244897959184,
+   "survives_fdr10": false
+  },
+  {
+   "n": 741,
+   "n_firms": 141,
+   "worst_quintile_mean": -0.010207104326330211,
+   "best_quintile_mean": -0.0019464680674397019,
+   "spread": -0.00826063625889051,
+   "ci95": [
+    -0.018706429475240205,
+    0.002304283481452847
+   ],
+   "p_boot": 0.125,
+   "spearman": -0.035374855401014364,
+   "signal": "lag_vs_own_median",
+   "signal_desc": "10-K filed later than the company's own usual",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.00826063625889051,
+   "ci95_expected_direction": [
+    -0.002304283481452847,
+    0.018706429475240205
+   ],
+   "bh_threshold": 0.03163265306122449,
    "survives_fdr10": false
   },
   {
@@ -1339,31 +1555,7 @@
     -0.11548678170796575,
     0.009465992567742554
    ],
-   "bh_threshold": 0.03506493506493507,
-   "survives_fdr10": false
-  },
-  {
-   "n": 825,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.07602339181286549,
-   "best_quintile_mean": 0.03910614525139665,
-   "spread": 0.036917246561468844,
-   "ci95": [
-    -0.00782412510333425,
-    0.08151643984071233
-   ],
-   "p_boot": 0.13,
-   "spearman": 0.052559152745955996,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "ev_severe",
-   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
-   "spread_in_expected_direction": 0.036917246561468844,
-   "ci95_expected_direction": [
-    -0.00782412510333425,
-    0.08151643984071233
-   ],
-   "bh_threshold": 0.03571428571428571,
+   "bh_threshold": 0.03214285714285715,
    "survives_fdr10": false
   },
   {
@@ -1387,31 +1579,31 @@
     -0.01658951093828498,
     0.09243531079079248
    ],
-   "bh_threshold": 0.03636363636363637,
+   "bh_threshold": 0.0326530612244898,
    "survives_fdr10": false
   },
   {
-   "n": 614,
-   "n_firms": 113,
-   "worst_quintile_mean": 0.05609497714465544,
-   "best_quintile_mean": 0.08364053581623347,
-   "spread": -0.027545558671578034,
+   "n": 747,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.06666666666666667,
+   "best_quintile_mean": 0.12108262108262108,
+   "spread": -0.05441595441595441,
    "ci95": [
-    -0.0764470858511143,
-    0.006929096516312463
+    -0.11715722865722866,
+    0.025029816437857143
    ],
-   "p_boot": 0.16,
-   "spearman": 0.04883458437594085,
-   "signal": "tax_to_book_change",
-   "signal_desc": "Current tax / pretax income change",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": 0.027545558671578034,
+   "p_boot": 0.145,
+   "spearman": -0.039775945197176525,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": -0.05441595441595441,
    "ci95_expected_direction": [
-    -0.006929096516312463,
-    0.0764470858511143
+    -0.11715722865722866,
+    0.025029816437857143
    ],
-   "bh_threshold": 0.03701298701298701,
+   "bh_threshold": 0.03316326530612245,
    "survives_fdr10": false
   },
   {
@@ -1435,7 +1627,31 @@
     -0.023050152674698086,
     0.11287584085572916
    ],
-   "bh_threshold": 0.03766233766233767,
+   "bh_threshold": 0.0336734693877551,
+   "survives_fdr10": false
+  },
+  {
+   "n": 614,
+   "n_firms": 113,
+   "worst_quintile_mean": 0.05609497714465544,
+   "best_quintile_mean": 0.08364053581623347,
+   "spread": -0.027545558671578034,
+   "ci95": [
+    -0.0764470858511143,
+    0.006929096516312463
+   ],
+   "p_boot": 0.16,
+   "spearman": 0.04883458437594085,
+   "signal": "tax_to_book_change",
+   "signal_desc": "Current tax / pretax income change",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": 0.027545558671578034,
+   "ci95_expected_direction": [
+    -0.006929096516312463,
+    0.0764470858511143
+   ],
+   "bh_threshold": 0.034183673469387756,
    "survives_fdr10": false
   },
   {
@@ -1459,7 +1675,7 @@
     -0.135853993462251,
     0.015259907775151663
    ],
-   "bh_threshold": 0.03831168831168831,
+   "bh_threshold": 0.034693877551020415,
    "survives_fdr10": false
   },
   {
@@ -1483,7 +1699,7 @@
     -0.08115646219326758,
     0.011948105558055973
    ],
-   "bh_threshold": 0.03896103896103896,
+   "bh_threshold": 0.03520408163265306,
    "survives_fdr10": false
   },
   {
@@ -1507,7 +1723,7 @@
     -0.00509659066735872,
     0.03534500174594464
    ],
-   "bh_threshold": 0.03961038961038962,
+   "bh_threshold": 0.03571428571428571,
    "survives_fdr10": false
   },
   {
@@ -1531,7 +1747,7 @@
     -0.08138224001717109,
     0.011900307650297573
    ],
-   "bh_threshold": 0.04025974025974026,
+   "bh_threshold": 0.03622448979591837,
    "survives_fdr10": false
   },
   {
@@ -1555,7 +1771,7 @@
     -0.010194345982763416,
     0.0728428912028916
    ],
-   "bh_threshold": 0.040909090909090916,
+   "bh_threshold": 0.036734693877551024,
    "survives_fdr10": false
   },
   {
@@ -1579,7 +1795,7 @@
     -0.10272267281746994,
     0.026533576152251114
    ],
-   "bh_threshold": 0.04155844155844156,
+   "bh_threshold": 0.037244897959183676,
    "survives_fdr10": false
   },
   {
@@ -1603,7 +1819,31 @@
     -0.10113981474794165,
     0.01929081632653056
    ],
-   "bh_threshold": 0.04220779220779221,
+   "bh_threshold": 0.03775510204081633,
+   "survives_fdr10": false
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.07591623036649214,
+   "best_quintile_mean": 0.05162523900573614,
+   "spread": 0.024290991360756006,
+   "ci95": [
+    -0.010806134935094644,
+    0.05853848849225359
+   ],
+   "p_boot": 0.25,
+   "spearman": 0.0539318357859688,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.024290991360756006,
+   "ci95_expected_direction": [
+    -0.010806134935094644,
+    0.05853848849225359
+   ],
+   "bh_threshold": 0.03826530612244898,
    "survives_fdr10": false
   },
   {
@@ -1627,31 +1867,79 @@
     -0.11723025214490605,
     0.029498487852750884
    ],
-   "bh_threshold": 0.04285714285714286,
+   "bh_threshold": 0.03877551020408163,
    "survives_fdr10": false
   },
   {
-   "n": 683,
-   "n_firms": 110,
-   "worst_quintile_mean": 0.04285714285714286,
-   "best_quintile_mean": 0.015037593984962405,
-   "spread": 0.027819548872180452,
+   "n": 684,
+   "n_firms": 139,
+   "worst_quintile_mean": 0.06993655328148037,
+   "best_quintile_mean": 0.054820537959100434,
+   "spread": 0.015116015322379932,
    "ci95": [
-    -0.012259816207184625,
-    0.08480420942868118
+    -0.007207253005642785,
+    0.044355426122159605
    ],
-   "p_boot": 0.275,
-   "spearman": 0.0637514831009568,
-   "signal": "dso_change",
-   "signal_desc": "Days sales outstanding change",
-   "outcome": "ev_2_06",
-   "outcome_desc": "Material impairment 8-K within 12 months",
-   "spread_in_expected_direction": 0.027819548872180452,
+   "p_boot": 0.255,
+   "spearman": -0.03813466261888694,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.015116015322379932,
    "ci95_expected_direction": [
-    -0.012259816207184625,
-    0.08480420942868118
+    -0.044355426122159605,
+    0.007207253005642785
    ],
-   "bh_threshold": 0.04350649350649351,
+   "bh_threshold": 0.039285714285714285,
+   "survives_fdr10": false
+  },
+  {
+   "n": 874,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.05689277899343545,
+   "best_quintile_mean": 0.08393285371702638,
+   "spread": -0.027040074723590934,
+   "ci95": [
+    -0.07107262552919011,
+    0.011257445180699778
+   ],
+   "p_boot": 0.255,
+   "spearman": -0.039383317192642354,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.027040074723590934,
+   "ci95_expected_direction": [
+    -0.07107262552919011,
+    0.011257445180699778
+   ],
+   "bh_threshold": 0.039795918367346944,
+   "survives_fdr10": false
+  },
+  {
+   "n": 878,
+   "n_firms": 146,
+   "worst_quintile_mean": -0.0030428756414676798,
+   "best_quintile_mean": -2.6551397478608916e-05,
+   "spread": -0.003016324243989071,
+   "ci95": [
+    -0.008812322522525904,
+    0.00206865033760937
+   ],
+   "p_boot": 0.27,
+   "spearman": -0.03668246070258017,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.003016324243989071,
+   "ci95_expected_direction": [
+    -0.00206865033760937,
+    0.008812322522525904
+   ],
+   "bh_threshold": 0.040306122448979596,
    "survives_fdr10": false
   },
   {
@@ -1675,7 +1963,31 @@
     -0.03444815133518599,
     0.11277645056346844
    ],
-   "bh_threshold": 0.044155844155844164,
+   "bh_threshold": 0.04081632653061224,
+   "survives_fdr10": false
+  },
+  {
+   "n": 683,
+   "n_firms": 110,
+   "worst_quintile_mean": 0.04285714285714286,
+   "best_quintile_mean": 0.015037593984962405,
+   "spread": 0.027819548872180452,
+   "ci95": [
+    -0.012259816207184625,
+    0.08480420942868118
+   ],
+   "p_boot": 0.275,
+   "spearman": 0.0637514831009568,
+   "signal": "dso_change",
+   "signal_desc": "Days sales outstanding change",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.027819548872180452,
+   "ci95_expected_direction": [
+    -0.012259816207184625,
+    0.08480420942868118
+   ],
+   "bh_threshold": 0.041326530612244894,
    "survives_fdr10": false
   },
   {
@@ -1699,7 +2011,7 @@
     -0.01648273216671296,
     0.10581479709498197
    ],
-   "bh_threshold": 0.044805194805194806,
+   "bh_threshold": 0.04183673469387755,
    "survives_fdr10": false
   },
   {
@@ -1723,7 +2035,7 @@
     -0.07282683170693512,
     0.020342219783186732
    ],
-   "bh_threshold": 0.045454545454545456,
+   "bh_threshold": 0.042346938775510205,
    "survives_fdr10": false
   },
   {
@@ -1747,55 +2059,7 @@
     -0.05343311687468765,
     0.14932673588578838
    ],
-   "bh_threshold": 0.046103896103896105,
-   "survives_fdr10": false
-  },
-  {
-   "n": 826,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.05325443786982249,
-   "best_quintile_mean": 0.030864197530864196,
-   "spread": 0.02239024033895829,
-   "ci95": [
-    -0.018410643212513202,
-    0.06422905323653959
-   ],
-   "p_boot": 0.285,
-   "spearman": 0.04341811899187563,
-   "signal": "item1a_new_sentence_share",
-   "signal_desc": "Share of risk-factor sentences that are new vs last year",
-   "outcome": "ev_2_05",
-   "outcome_desc": "Restructuring 8-K within 12 months",
-   "spread_in_expected_direction": 0.02239024033895829,
-   "ci95_expected_direction": [
-    -0.018410643212513202,
-    0.06422905323653959
-   ],
-   "bh_threshold": 0.046753246753246755,
-   "survives_fdr10": false
-  },
-  {
-   "n": 510,
-   "n_firms": 80,
-   "worst_quintile_mean": 0.02040816326530612,
-   "best_quintile_mean": 0.04672897196261682,
-   "spread": -0.0263208086973107,
-   "ci95": [
-    -0.07261929565618583,
-    0.024026122465187694
-   ],
-   "p_boot": 0.285,
-   "spearman": 0.005744019670522747,
-   "signal": "allowance_ratio_change",
-   "signal_desc": "Bad-debt allowance / receivables change",
-   "outcome": "ev_severe",
-   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
-   "spread_in_expected_direction": -0.0263208086973107,
-   "ci95_expected_direction": [
-    -0.07261929565618583,
-    0.024026122465187694
-   ],
-   "bh_threshold": 0.047402597402597405,
+   "bh_threshold": 0.04285714285714286,
    "survives_fdr10": false
   },
   {
@@ -1819,31 +2083,79 @@
     -0.02661529724387297,
     0.0994550395622007
    ],
-   "bh_threshold": 0.048051948051948054,
+   "bh_threshold": 0.04336734693877551,
    "survives_fdr10": false
   },
   {
-   "n": 893,
-   "n_firms": 147,
-   "worst_quintile_mean": 0.1043956043956044,
-   "best_quintile_mean": 0.14857142857142858,
-   "spread": -0.04417582417582418,
+   "n": 817,
+   "n_firms": 144,
+   "worst_quintile_mean": 0.10970099540801137,
+   "best_quintile_mean": 0.06687252359871679,
+   "spread": 0.04282847180929458,
    "ci95": [
-    -0.13671699052415107,
-    0.032383318830907365
+    -0.028008034932841295,
+    0.14243947857175415
    ],
-   "p_boot": 0.29,
-   "spearman": -0.02551528099922249,
-   "signal": "item7_hedge_rate",
-   "signal_desc": "MD&A hedging-word rate (own list)",
-   "outcome": "fwd_loss",
-   "outcome_desc": "Net loss next year",
-   "spread_in_expected_direction": -0.04417582417582418,
+   "p_boot": 0.285,
+   "spearman": 0.04750255627158434,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.04282847180929458,
    "ci95_expected_direction": [
-    -0.13671699052415107,
-    0.032383318830907365
+    -0.14243947857175415,
+    0.028008034932841295
    ],
-   "bh_threshold": 0.048701298701298704,
+   "bh_threshold": 0.04387755102040816,
+   "survives_fdr10": false
+  },
+  {
+   "n": 510,
+   "n_firms": 80,
+   "worst_quintile_mean": 0.02040816326530612,
+   "best_quintile_mean": 0.04672897196261682,
+   "spread": -0.0263208086973107,
+   "ci95": [
+    -0.07261929565618583,
+    0.024026122465187694
+   ],
+   "p_boot": 0.285,
+   "spearman": 0.005744019670522747,
+   "signal": "allowance_ratio_change",
+   "signal_desc": "Bad-debt allowance / receivables change",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": -0.0263208086973107,
+   "ci95_expected_direction": [
+    -0.07261929565618583,
+    0.024026122465187694
+   ],
+   "bh_threshold": 0.04438775510204082,
+   "survives_fdr10": false
+  },
+  {
+   "n": 826,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.05325443786982249,
+   "best_quintile_mean": 0.030864197530864196,
+   "spread": 0.02239024033895829,
+   "ci95": [
+    -0.018410643212513202,
+    0.06422905323653959
+   ],
+   "p_boot": 0.285,
+   "spearman": 0.04341811899187563,
+   "signal": "item1a_new_sentence_share",
+   "signal_desc": "Share of risk-factor sentences that are new vs last year",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.02239024033895829,
+   "ci95_expected_direction": [
+    -0.018410643212513202,
+    0.06422905323653959
+   ],
+   "bh_threshold": 0.04489795918367347,
    "survives_fdr10": false
   },
   {
@@ -1867,7 +2179,31 @@
     -0.032669091107557856,
     0.1455978260869565
    ],
-   "bh_threshold": 0.04935064935064935,
+   "bh_threshold": 0.045408163265306126,
+   "survives_fdr10": false
+  },
+  {
+   "n": 893,
+   "n_firms": 147,
+   "worst_quintile_mean": 0.1043956043956044,
+   "best_quintile_mean": 0.14857142857142858,
+   "spread": -0.04417582417582418,
+   "ci95": [
+    -0.13671699052415107,
+    0.032383318830907365
+   ],
+   "p_boot": 0.29,
+   "spearman": -0.02551528099922249,
+   "signal": "item7_hedge_rate",
+   "signal_desc": "MD&A hedging-word rate (own list)",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": -0.04417582417582418,
+   "ci95_expected_direction": [
+    -0.13671699052415107,
+    0.032383318830907365
+   ],
+   "bh_threshold": 0.04591836734693878,
    "survives_fdr10": false
   },
   {
@@ -1891,7 +2227,7 @@
     -0.03442238809979281,
     0.11886110847038671
    ],
-   "bh_threshold": 0.05,
+   "bh_threshold": 0.04642857142857143,
    "survives_fdr10": false
   },
   {
@@ -1915,7 +2251,7 @@
     -0.023014883256399218,
     0.07312243230625581
    ],
-   "bh_threshold": 0.05064935064935065,
+   "bh_threshold": 0.04693877551020409,
    "survives_fdr10": false
   },
   {
@@ -1939,7 +2275,55 @@
     -0.041746086417012274,
     0.14704402001455277
    ],
-   "bh_threshold": 0.0512987012987013,
+   "bh_threshold": 0.04744897959183674,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.04983388704318937,
+   "best_quintile_mean": 0.06561679790026247,
+   "spread": -0.015782910857073097,
+   "ci95": [
+    -0.04682836119976438,
+    0.016770212232683598
+   ],
+   "p_boot": 0.33,
+   "spearman": -0.029677402584807524,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": -0.015782910857073097,
+   "ci95_expected_direction": [
+    -0.04682836119976438,
+    0.016770212232683598
+   ],
+   "bh_threshold": 0.04795918367346939,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.050445103857566766,
+   "best_quintile_mean": 0.03483606557377049,
+   "spread": 0.015609038283796277,
+   "ci95": [
+    -0.012427533076636361,
+    0.04722009994342495
+   ],
+   "p_boot": 0.33,
+   "spearman": 0.0440346869471657,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.015609038283796277,
+   "ci95_expected_direction": [
+    -0.012427533076636361,
+    0.04722009994342495
+   ],
+   "bh_threshold": 0.04846938775510204,
    "survives_fdr10": false
   },
   {
@@ -1963,31 +2347,7 @@
     -0.04809680136234083,
     0.015660266603160264
    ],
-   "bh_threshold": 0.05194805194805195,
-   "survives_fdr10": false
-  },
-  {
-   "n": 825,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.06432748538011696,
-   "best_quintile_mean": 0.0893854748603352,
-   "spread": -0.025057989480218243,
-   "ci95": [
-    -0.07727346444759861,
-    0.023557208122467973
-   ],
-   "p_boot": 0.335,
-   "spearman": -0.040939019075787855,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "ev_10k_amend",
-   "outcome_desc": "10-K amended within 12 months",
-   "spread_in_expected_direction": -0.025057989480218243,
-   "ci95_expected_direction": [
-    -0.07727346444759861,
-    0.023557208122467973
-   ],
-   "bh_threshold": 0.052597402597402594,
+   "bh_threshold": 0.0489795918367347,
    "survives_fdr10": false
   },
   {
@@ -2011,7 +2371,31 @@
     -0.08795417363463125,
     0.024898866286911125
    ],
-   "bh_threshold": 0.05324675324675325,
+   "bh_threshold": 0.04948979591836735,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.059800664451827246,
+   "best_quintile_mean": 0.07349081364829396,
+   "spread": -0.013690149196466717,
+   "ci95": [
+    -0.04525563146316503,
+    0.0169427498141618
+   ],
+   "p_boot": 0.355,
+   "spearman": -0.024235663223015937,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.013690149196466717,
+   "ci95_expected_direction": [
+    -0.04525563146316503,
+    0.0169427498141618
+   ],
+   "bh_threshold": 0.05,
    "survives_fdr10": false
   },
   {
@@ -2035,7 +2419,31 @@
     -0.02968039670226584,
     0.0842437388248101
    ],
-   "bh_threshold": 0.0538961038961039,
+   "bh_threshold": 0.050510204081632655,
+   "survives_fdr10": false
+  },
+  {
+   "n": 679,
+   "n_firms": 130,
+   "worst_quintile_mean": 0.14516129032258066,
+   "best_quintile_mean": 0.11561866125760649,
+   "spread": 0.029542629064974166,
+   "ci95": [
+    -0.034216613013665124,
+    0.09028683853554846
+   ],
+   "p_boot": 0.36,
+   "spearman": 0.015619651976056676,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.029542629064974166,
+   "ci95_expected_direction": [
+    -0.034216613013665124,
+    0.09028683853554846
+   ],
+   "bh_threshold": 0.05102040816326531,
    "survives_fdr10": false
   },
   {
@@ -2059,31 +2467,7 @@
     -0.02377607165729173,
     0.06775457266129055
    ],
-   "bh_threshold": 0.05454545454545455,
-   "survives_fdr10": false
-  },
-  {
-   "n": 327,
-   "n_firms": 51,
-   "worst_quintile_mean": 0.07352941176470588,
-   "best_quintile_mean": 0.1,
-   "spread": -0.02647058823529412,
-   "ci95": [
-    -0.08649061705820368,
-    0.04066765078861845
-   ],
-   "p_boot": 0.37,
-   "spearman": -0.013347739604593411,
-   "signal": "fg_growth_minus_sales",
-   "signal_desc": "Finished-goods inventory growth minus sales growth",
-   "outcome": "ev_2_05",
-   "outcome_desc": "Restructuring 8-K within 12 months",
-   "spread_in_expected_direction": -0.02647058823529412,
-   "ci95_expected_direction": [
-    -0.08649061705820368,
-    0.04066765078861845
-   ],
-   "bh_threshold": 0.05519480519480519,
+   "bh_threshold": 0.051530612244897966,
    "survives_fdr10": false
   },
   {
@@ -2107,7 +2491,79 @@
     -0.0217459751775311,
     0.06733157043993353
    ],
-   "bh_threshold": 0.05584415584415584,
+   "bh_threshold": 0.05204081632653062,
+   "survives_fdr10": false
+  },
+  {
+   "n": 327,
+   "n_firms": 51,
+   "worst_quintile_mean": 0.07352941176470588,
+   "best_quintile_mean": 0.1,
+   "spread": -0.02647058823529412,
+   "ci95": [
+    -0.08649061705820368,
+    0.04066765078861845
+   ],
+   "p_boot": 0.37,
+   "spearman": -0.013347739604593411,
+   "signal": "fg_growth_minus_sales",
+   "signal_desc": "Finished-goods inventory growth minus sales growth",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": -0.02647058823529412,
+   "ci95_expected_direction": [
+    -0.08649061705820368,
+    0.04066765078861845
+   ],
+   "bh_threshold": 0.05255102040816327,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.07659574468085106,
+   "best_quintile_mean": 0.05593220338983051,
+   "spread": 0.020663541291020555,
+   "ci95": [
+    -0.01995696371939434,
+    0.06422354299580448
+   ],
+   "p_boot": 0.375,
+   "spearman": 0.052559152745955996,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.020663541291020555,
+   "ci95_expected_direction": [
+    -0.01995696371939434,
+    0.06422354299580448
+   ],
+   "bh_threshold": 0.05306122448979592,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.0712166172106825,
+   "best_quintile_mean": 0.055327868852459015,
+   "spread": 0.01588874835822348,
+   "ci95": [
+    -0.01866171738676742,
+    0.05855077470897976
+   ],
+   "p_boot": 0.39,
+   "spearman": 0.03805773560432496,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.01588874835822348,
+   "ci95_expected_direction": [
+    -0.01866171738676742,
+    0.05855077470897976
+   ],
+   "bh_threshold": 0.05357142857142857,
    "survives_fdr10": false
   },
   {
@@ -2131,7 +2587,7 @@
     -0.02939576642029579,
     0.0908656070217214
    ],
-   "bh_threshold": 0.0564935064935065,
+   "bh_threshold": 0.054081632653061235,
    "survives_fdr10": false
   },
   {
@@ -2155,7 +2611,7 @@
     -0.025184134696982226,
     0.011124593942595368
    ],
-   "bh_threshold": 0.05714285714285715,
+   "bh_threshold": 0.05459183673469388,
    "survives_fdr10": false
   },
   {
@@ -2179,7 +2635,31 @@
     -0.02646882452957219,
     0.0991004968111623
    ],
-   "bh_threshold": 0.0577922077922078,
+   "bh_threshold": 0.05510204081632653,
+   "survives_fdr10": false
+  },
+  {
+   "n": 670,
+   "n_firms": 129,
+   "worst_quintile_mean": -0.0031182049248477802,
+   "best_quintile_mean": -0.0004352649689828271,
+   "spread": -0.0026829399558649532,
+   "ci95": [
+    -0.010235376032176348,
+    0.004134847026370883
+   ],
+   "p_boot": 0.42,
+   "spearman": -0.07361874565886295,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.0026829399558649532,
+   "ci95_expected_direction": [
+    -0.004134847026370883,
+    0.010235376032176348
+   ],
+   "bh_threshold": 0.055612244897959184,
    "survives_fdr10": false
   },
   {
@@ -2203,7 +2683,31 @@
     -0.03776958986737743,
     0.08938279848270092
    ],
-   "bh_threshold": 0.05844155844155844,
+   "bh_threshold": 0.05612244897959184,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.021739130434782608,
+   "best_quintile_mean": 0.04228121927236971,
+   "spread": -0.020542088837587104,
+   "ci95": [
+    -0.05852881435145239,
+    0.04495365119430734
+   ],
+   "p_boot": 0.43,
+   "spearman": -0.021281905912788533,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": -0.020542088837587104,
+   "ci95_expected_direction": [
+    -0.05852881435145239,
+    0.04495365119430734
+   ],
+   "bh_threshold": 0.056632653061224496,
    "survives_fdr10": false
   },
   {
@@ -2227,7 +2731,31 @@
     -0.029735869737451712,
     0.07927457592202669
    ],
-   "bh_threshold": 0.05909090909090909,
+   "bh_threshold": 0.05714285714285715,
+   "survives_fdr10": false
+  },
+  {
+   "n": 893,
+   "n_firms": 147,
+   "worst_quintile_mean": 0.21428571428571427,
+   "best_quintile_mean": 0.10693301997649823,
+   "spread": 0.10735269430921604,
+   "ci95": [
+    -0.10362172796371459,
+    0.3827705952317143
+   ],
+   "p_boot": 0.445,
+   "spearman": 0.07444743485448857,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.10735269430921604,
+   "ci95_expected_direction": [
+    -0.10362172796371459,
+    0.3827705952317143
+   ],
+   "bh_threshold": 0.0576530612244898,
    "survives_fdr10": false
   },
   {
@@ -2251,7 +2779,7 @@
     -0.016612159774393714,
     0.051704747135349324
    ],
-   "bh_threshold": 0.059740259740259746,
+   "bh_threshold": 0.05816326530612245,
    "survives_fdr10": false
   },
   {
@@ -2275,31 +2803,7 @@
     -0.05358097045463926,
     0.12583967993681947
    ],
-   "bh_threshold": 0.060389610389610396,
-   "survives_fdr10": false
-  },
-  {
-   "n": 825,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.08771929824561403,
-   "best_quintile_mean": 0.0670391061452514,
-   "spread": 0.020680192100362635,
-   "ci95": [
-    -0.030670048822301735,
-    0.08114785575304223
-   ],
-   "p_boot": 0.46,
-   "spearman": 0.05358040448964814,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "ev_2_05",
-   "outcome_desc": "Restructuring 8-K within 12 months",
-   "spread_in_expected_direction": 0.020680192100362635,
-   "ci95_expected_direction": [
-    -0.030670048822301735,
-    0.08114785575304223
-   ],
-   "bh_threshold": 0.06103896103896104,
+   "bh_threshold": 0.058673469387755105,
    "survives_fdr10": false
   },
   {
@@ -2323,7 +2827,31 @@
     -0.009818558009438986,
     0.021548401502217093
    ],
-   "bh_threshold": 0.06168831168831169,
+   "bh_threshold": 0.059183673469387764,
+   "survives_fdr10": false
+  },
+  {
+   "n": 747,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.1277258566978193,
+   "best_quintile_mean": 0.11032863849765258,
+   "spread": 0.017397218200166722,
+   "ci95": [
+    -0.03555509553058646,
+    0.06255556380138733
+   ],
+   "p_boot": 0.46,
+   "spearman": 0.03641466103510703,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.017397218200166722,
+   "ci95_expected_direction": [
+    -0.03555509553058646,
+    0.06255556380138733
+   ],
+   "bh_threshold": 0.059693877551020416,
    "survives_fdr10": false
   },
   {
@@ -2347,18 +2875,18 @@
     -0.047619047619047616,
     0.09960204081632652
    ],
-   "bh_threshold": 0.062337662337662345,
+   "bh_threshold": 0.06020408163265306,
    "survives_fdr10": false
   },
   {
    "n": 670,
    "n_firms": 129,
-   "worst_quintile_mean": -0.0041184261814507465,
-   "best_quintile_mean": -0.000578231271192205,
-   "spread": -0.0035401949102585413,
+   "worst_quintile_mean": -0.0034211971838350244,
+   "best_quintile_mean": -0.000762138917801165,
+   "spread": -0.0026590582660338596,
    "ci95": [
-    -0.013291627938197714,
-    0.006914484152775343
+    -0.009247559634513321,
+    0.00423791307733127
    ],
    "p_boot": 0.485,
    "spearman": -0.06965155413089642,
@@ -2366,12 +2894,36 @@
    "signal_desc": "Change in 'has happened' sentences within kept risk factors",
    "outcome": "fwd_roa_change",
    "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": 0.0035401949102585413,
+   "spread_in_expected_direction": 0.0026590582660338596,
    "ci95_expected_direction": [
-    -0.006914484152775343,
-    0.013291627938197714
+    -0.00423791307733127,
+    0.009247559634513321
    ],
-   "bh_threshold": 0.062987012987013,
+   "bh_threshold": 0.060714285714285714,
+   "survives_fdr10": false
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.09259259259259259,
+   "best_quintile_mean": 0.06698002350176263,
+   "spread": 0.025612569090829956,
+   "ci95": [
+    -0.050528807254982024,
+    0.12643020226641183
+   ],
+   "p_boot": 0.49,
+   "spearman": 0.02500833753321531,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": 0.025612569090829956,
+   "ci95_expected_direction": [
+    -0.050528807254982024,
+    0.12643020226641183
+   ],
+   "bh_threshold": 0.061224489795918366,
    "survives_fdr10": false
   },
   {
@@ -2395,7 +2947,31 @@
     -0.05766244577330187,
     0.026442113963024417
    ],
-   "bh_threshold": 0.06363636363636364,
+   "bh_threshold": 0.061734693877551025,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.043478260869565216,
+   "best_quintile_mean": 0.061946902654867256,
+   "spread": -0.01846864178530204,
+   "ci95": [
+    -0.07379446942953398,
+    0.03870484743069633
+   ],
+   "p_boot": 0.505,
+   "spearman": -0.016368313030455595,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": -0.01846864178530204,
+   "ci95_expected_direction": [
+    -0.07379446942953398,
+    0.03870484743069633
+   ],
+   "bh_threshold": 0.06224489795918368,
    "survives_fdr10": false
   },
   {
@@ -2419,7 +2995,7 @@
     -0.08084305901324812,
     0.03865293629268664
    ],
-   "bh_threshold": 0.0642857142857143,
+   "bh_threshold": 0.06275510204081633,
    "survives_fdr10": false
   },
   {
@@ -2443,7 +3019,7 @@
     -0.06357142857142856,
     0.1298037430049625
    ],
-   "bh_threshold": 0.06493506493506493,
+   "bh_threshold": 0.06326530612244897,
    "survives_fdr10": false
   },
   {
@@ -2467,7 +3043,7 @@
     -0.03501044996311778,
     0.0995195558539596
    ],
-   "bh_threshold": 0.06558441558441559,
+   "bh_threshold": 0.06377551020408163,
    "survives_fdr10": false
   },
   {
@@ -2491,7 +3067,31 @@
     -0.06261906934093132,
     0.1169948412323849
    ],
-   "bh_threshold": 0.06623376623376624,
+   "bh_threshold": 0.0642857142857143,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.17391304347826086,
+   "best_quintile_mean": 0.06489675516224189,
+   "spread": 0.10901628831601898,
+   "ci95": [
+    -0.06358183927598839,
+    0.38176032191285075
+   ],
+   "p_boot": 0.53,
+   "spearman": 0.08641400878851227,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": 0.10901628831601898,
+   "ci95_expected_direction": [
+    -0.06358183927598839,
+    0.38176032191285075
+   ],
+   "bh_threshold": 0.06479591836734694,
    "survives_fdr10": false
   },
   {
@@ -2515,7 +3115,7 @@
     -0.07407407407407407,
     0.030314685314685307
    ],
-   "bh_threshold": 0.06688311688311689,
+   "bh_threshold": 0.0653061224489796,
    "survives_fdr10": false
   },
   {
@@ -2539,7 +3139,7 @@
     -0.06253583845042442,
     0.033713121755700105
    ],
-   "bh_threshold": 0.06753246753246754,
+   "bh_threshold": 0.06581632653061224,
    "survives_fdr10": false
   },
   {
@@ -2563,7 +3163,55 @@
     -0.06428585971699075,
     0.15082599580712783
    ],
-   "bh_threshold": 0.06818181818181818,
+   "bh_threshold": 0.0663265306122449,
+   "survives_fdr10": false
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.09259259259259259,
+   "best_quintile_mean": 0.05992949471210341,
+   "spread": 0.03266309788048918,
+   "ci95": [
+    -0.049546085753703686,
+    0.13545699282504647
+   ],
+   "p_boot": 0.56,
+   "spearman": 0.03203818751574448,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.03266309788048918,
+   "ci95_expected_direction": [
+    -0.049546085753703686,
+    0.13545699282504647
+   ],
+   "bh_threshold": 0.06683673469387756,
+   "survives_fdr10": false
+  },
+  {
+   "n": 874,
+   "n_firms": 142,
+   "worst_quintile_mean": 0.06564551422319474,
+   "best_quintile_mean": 0.05515587529976019,
+   "spread": 0.010489638923434554,
+   "ci95": [
+    -0.02271331042447187,
+    0.0447756003405265
+   ],
+   "p_boot": 0.56,
+   "spearman": 0.019994982877744955,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.010489638923434554,
+   "ci95_expected_direction": [
+    -0.02271331042447187,
+    0.0447756003405265
+   ],
+   "bh_threshold": 0.0673469387755102,
    "survives_fdr10": false
   },
   {
@@ -2587,7 +3235,7 @@
     -0.017744126741528116,
     0.00816205585549181
    ],
-   "bh_threshold": 0.06883116883116884,
+   "bh_threshold": 0.06785714285714287,
    "survives_fdr10": false
   },
   {
@@ -2611,7 +3259,31 @@
     -0.06664364741171076,
     0.031547116839224065
    ],
-   "bh_threshold": 0.06948051948051949,
+   "bh_threshold": 0.06836734693877551,
+   "survives_fdr10": false
+  },
+  {
+   "n": 737,
+   "n_firms": 141,
+   "worst_quintile_mean": -0.00279095904309192,
+   "best_quintile_mean": -0.0009112431547295276,
+   "spread": -0.0018797158883623924,
+   "ci95": [
+    -0.007718615771911822,
+    0.004664302513024888
+   ],
+   "p_boot": 0.595,
+   "spearman": -0.011806641624158202,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.0018797158883623924,
+   "ci95_expected_direction": [
+    -0.004664302513024888,
+    0.007718615771911822
+   ],
+   "bh_threshold": 0.06887755102040816,
    "survives_fdr10": false
   },
   {
@@ -2635,7 +3307,7 @@
     -0.04519944377181988,
     0.08110097697615627
    ],
-   "bh_threshold": 0.07012987012987014,
+   "bh_threshold": 0.06938775510204083,
    "survives_fdr10": false
   },
   {
@@ -2659,7 +3331,55 @@
     -0.05368600685127244,
     0.07033741118167347
    ],
-   "bh_threshold": 0.07077922077922078,
+   "bh_threshold": 0.06989795918367347,
+   "survives_fdr10": false
+  },
+  {
+   "n": 769,
+   "n_firms": 115,
+   "worst_quintile_mean": 0.09333333333333334,
+   "best_quintile_mean": 0.10759493670886076,
+   "spread": -0.014261603375527426,
+   "ci95": [
+    -0.07517102689466407,
+    0.04415987629830824
+   ],
+   "p_boot": 0.61,
+   "spearman": 0.029710488146503386,
+   "signal": "tax_to_book_change",
+   "signal_desc": "Current tax / pretax income change",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.014261603375527426,
+   "ci95_expected_direction": [
+    -0.07517102689466407,
+    0.04415987629830824
+   ],
+   "bh_threshold": 0.07040816326530612,
+   "survives_fdr10": false
+  },
+  {
+   "n": 893,
+   "n_firms": 147,
+   "worst_quintile_mean": 0.1,
+   "best_quintile_mean": 0.1166407465007776,
+   "spread": -0.016640746500777598,
+   "ci95": [
+    -0.062156254607375915,
+    0.03401333543798779
+   ],
+   "p_boot": 0.61,
+   "spearman": -0.0236925443308088,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": -0.016640746500777598,
+   "ci95_expected_direction": [
+    -0.062156254607375915,
+    0.03401333543798779
+   ],
+   "bh_threshold": 0.07091836734693878,
    "survives_fdr10": false
   },
   {
@@ -2689,30 +3409,6 @@
   {
    "n": 769,
    "n_firms": 115,
-   "worst_quintile_mean": 0.09333333333333334,
-   "best_quintile_mean": 0.10759493670886076,
-   "spread": -0.014261603375527426,
-   "ci95": [
-    -0.07517102689466407,
-    0.04415987629830824
-   ],
-   "p_boot": 0.61,
-   "spearman": 0.029710488146503386,
-   "signal": "tax_to_book_change",
-   "signal_desc": "Current tax / pretax income change",
-   "outcome": "ev_10k_amend",
-   "outcome_desc": "10-K amended within 12 months",
-   "spread_in_expected_direction": -0.014261603375527426,
-   "ci95_expected_direction": [
-    -0.07517102689466407,
-    0.04415987629830824
-   ],
-   "bh_threshold": 0.07207792207792209,
-   "survives_fdr10": false
-  },
-  {
-   "n": 769,
-   "n_firms": 115,
    "worst_quintile_mean": 0.03333333333333333,
    "best_quintile_mean": 0.04430379746835443,
    "spread": -0.010970464135021098,
@@ -2731,7 +3427,31 @@
     -0.05540580381771107,
     0.028290940143252077
    ],
-   "bh_threshold": 0.07272727272727274,
+   "bh_threshold": 0.07193877551020408,
+   "survives_fdr10": false
+  },
+  {
+   "n": 737,
+   "n_firms": 141,
+   "worst_quintile_mean": 0.0016778140760427063,
+   "best_quintile_mean": -0.001940690426399512,
+   "spread": 0.0036185045024422183,
+   "ci95": [
+    -0.008889664726656107,
+    0.014070743082470624
+   ],
+   "p_boot": 0.62,
+   "spearman": 0.023503018274384536,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": -0.0036185045024422183,
+   "ci95_expected_direction": [
+    -0.014070743082470624,
+    0.008889664726656107
+   ],
+   "bh_threshold": 0.07244897959183674,
    "survives_fdr10": false
   },
   {
@@ -2755,55 +3475,7 @@
     -0.05729288475922591,
     0.07741828328189114
    ],
-   "bh_threshold": 0.07337662337662339,
-   "survives_fdr10": false
-  },
-  {
-   "n": 825,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.05952380952380952,
-   "best_quintile_mean": 0.04938271604938271,
-   "spread": 0.010141093474426807,
-   "ci95": [
-    -0.03809861647361647,
-    0.05726621902542017
-   ],
-   "p_boot": 0.64,
-   "spearman": 0.05632584129378894,
-   "signal": "rf_added_share",
-   "signal_desc": "Share of risk factors that were added this year",
-   "outcome": "ev_2_05",
-   "outcome_desc": "Restructuring 8-K within 12 months",
-   "spread_in_expected_direction": 0.010141093474426807,
-   "ci95_expected_direction": [
-    -0.03809861647361647,
-    0.05726621902542017
-   ],
-   "bh_threshold": 0.07402597402597402,
-   "survives_fdr10": false
-  },
-  {
-   "n": 878,
-   "n_firms": 146,
-   "worst_quintile_mean": -0.0034989317151661917,
-   "best_quintile_mean": -0.001917180927364587,
-   "spread": -0.0015817507878016048,
-   "ci95": [
-    -0.007821897423784542,
-    0.0040959833691736345
-   ],
-   "p_boot": 0.64,
-   "spearman": 0.0015121886032599952,
-   "signal": "item7_lm_uncertainty",
-   "signal_desc": "MD&A uncertainty-word rate (Loughran-McDonald)",
-   "outcome": "fwd_roa_change",
-   "outcome_desc": "Next-year change in return on assets",
-   "spread_in_expected_direction": 0.0015817507878016048,
-   "ci95_expected_direction": [
-    -0.0040959833691736345,
-    0.007821897423784542
-   ],
-   "bh_threshold": 0.07467532467532467,
+   "bh_threshold": 0.07295918367346939,
    "survives_fdr10": false
   },
   {
@@ -2827,7 +3499,103 @@
     -0.061998456573154996,
     0.11128405141283737
    ],
-   "bh_threshold": 0.07532467532467534,
+   "bh_threshold": 0.07346938775510205,
+   "survives_fdr10": false
+  },
+  {
+   "n": 878,
+   "n_firms": 146,
+   "worst_quintile_mean": -0.0034989317151661917,
+   "best_quintile_mean": -0.001917180927364587,
+   "spread": -0.0015817507878016048,
+   "ci95": [
+    -0.007821897423784542,
+    0.0040959833691736345
+   ],
+   "p_boot": 0.64,
+   "spearman": 0.0015121886032599952,
+   "signal": "item7_lm_uncertainty",
+   "signal_desc": "MD&A uncertainty-word rate (Loughran-McDonald)",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": 0.0015817507878016048,
+   "ci95_expected_direction": [
+    -0.0040959833691736345,
+    0.007821897423784542
+   ],
+   "bh_threshold": 0.07397959183673469,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.05952380952380952,
+   "best_quintile_mean": 0.04938271604938271,
+   "spread": 0.010141093474426807,
+   "ci95": [
+    -0.03809861647361647,
+    0.05726621902542017
+   ],
+   "p_boot": 0.64,
+   "spearman": 0.05632584129378894,
+   "signal": "rf_added_share",
+   "signal_desc": "Share of risk factors that were added this year",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": 0.010141093474426807,
+   "ci95_expected_direction": [
+    -0.03809861647361647,
+    0.05726621902542017
+   ],
+   "bh_threshold": 0.07448979591836735,
+   "survives_fdr10": false
+  },
+  {
+   "n": 619,
+   "n_firms": 127,
+   "worst_quintile_mean": 0.056316012853073055,
+   "best_quintile_mean": 0.0514153886780976,
+   "spread": 0.004900624174975457,
+   "ci95": [
+    -0.020748798021543516,
+    0.03041700359428323
+   ],
+   "p_boot": 0.655,
+   "spearman": 0.015592618464895689,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.004900624174975457,
+   "ci95_expected_direction": [
+    -0.03041700359428323,
+    0.020748798021543516
+   ],
+   "bh_threshold": 0.07500000000000001,
+   "survives_fdr10": false
+  },
+  {
+   "n": 684,
+   "n_firms": 139,
+   "worst_quintile_mean": 0.07142537608559255,
+   "best_quintile_mean": 0.06031441798171214,
+   "spread": 0.011110958103880408,
+   "ci95": [
+    -0.037522614751701745,
+    0.05618992828357738
+   ],
+   "p_boot": 0.665,
+   "spearman": 0.008222956190648504,
+   "signal": "kpi_dropped_curated",
+   "signal_desc": "Well-known operating KPIs dropped from MD&A",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.011110958103880408,
+   "ci95_expected_direction": [
+    -0.05618992828357738,
+    0.037522614751701745
+   ],
+   "bh_threshold": 0.07551020408163266,
    "survives_fdr10": false
   },
   {
@@ -2851,7 +3619,55 @@
     -0.03140735642697227,
     0.04753978445631528
    ],
-   "bh_threshold": 0.07597402597402599,
+   "bh_threshold": 0.0760204081632653,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.08695652173913043,
+   "best_quintile_mean": 0.0599803343166175,
+   "spread": 0.026976187422512933,
+   "ci95": [
+    -0.05801691020100158,
+    0.15084970146601073
+   ],
+   "p_boot": 0.67,
+   "spearman": 0.021104598729955498,
+   "signal": "max_customer_pct",
+   "signal_desc": "Largest named customer share of revenue",
+   "outcome": "ev_severe",
+   "outcome_desc": "Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing)",
+   "spread_in_expected_direction": 0.026976187422512933,
+   "ci95_expected_direction": [
+    -0.05801691020100158,
+    0.15084970146601073
+   ],
+   "bh_threshold": 0.07653061224489796,
+   "survives_fdr10": false
+  },
+  {
+   "n": 661,
+   "n_firms": 135,
+   "worst_quintile_mean": 0.06389179240352016,
+   "best_quintile_mean": 0.05831730086228565,
+   "spread": 0.005574491541234516,
+   "ci95": [
+    -0.017141887412517917,
+    0.028719208217440576
+   ],
+   "p_boot": 0.67,
+   "spearman": -0.0010570798105719857,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.005574491541234516,
+   "ci95_expected_direction": [
+    -0.028719208217440576,
+    0.017141887412517917
+   ],
+   "bh_threshold": 0.07704081632653062,
    "survives_fdr10": false
   },
   {
@@ -2875,7 +3691,7 @@
     -0.06971815679265807,
     0.11424480169426257
    ],
-   "bh_threshold": 0.07662337662337662,
+   "bh_threshold": 0.07755102040816327,
    "survives_fdr10": false
   },
   {
@@ -2899,31 +3715,7 @@
     -0.0785779773169002,
     0.058030278340539185
    ],
-   "bh_threshold": 0.07727272727272727,
-   "survives_fdr10": false
-  },
-  {
-   "n": 679,
-   "n_firms": 130,
-   "worst_quintile_mean": 0.15151515151515152,
-   "best_quintile_mean": 0.12941176470588237,
-   "spread": 0.022103386809269154,
-   "ci95": [
-    -0.084665757636351,
-    0.1124567126613679
-   ],
-   "p_boot": 0.68,
-   "spearman": 0.015619651976056676,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "fwd_loss",
-   "outcome_desc": "Net loss next year",
-   "spread_in_expected_direction": 0.022103386809269154,
-   "ci95_expected_direction": [
-    -0.084665757636351,
-    0.1124567126613679
-   ],
-   "bh_threshold": 0.07792207792207792,
+   "bh_threshold": 0.07806122448979592,
    "survives_fdr10": false
   },
   {
@@ -2947,7 +3739,7 @@
     -0.0798675912633306,
     0.09441010128959769
    ],
-   "bh_threshold": 0.07857142857142858,
+   "bh_threshold": 0.07857142857142857,
    "survives_fdr10": false
   },
   {
@@ -2971,7 +3763,31 @@
     -0.059450503773911006,
     0.082977300022829
    ],
-   "bh_threshold": 0.07922077922077923,
+   "bh_threshold": 0.07908163265306123,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.06808510638297872,
+   "best_quintile_mean": 0.07288135593220339,
+   "spread": -0.004796249549224668,
+   "ci95": [
+    -0.039452619813345594,
+    0.03066995464415209
+   ],
+   "p_boot": 0.735,
+   "spearman": -0.040939019075787855,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.004796249549224668,
+   "ci95_expected_direction": [
+    -0.039452619813345594,
+    0.03066995464415209
+   ],
+   "bh_threshold": 0.07959183673469389,
    "survives_fdr10": false
   },
   {
@@ -2995,7 +3811,7 @@
     -0.0605429970883007,
     0.041992729006496206
    ],
-   "bh_threshold": 0.07987012987012987,
+   "bh_threshold": 0.08010204081632653,
    "survives_fdr10": false
   },
   {
@@ -3019,7 +3835,7 @@
     -0.06929975578669186,
     0.10838474025974022
    ],
-   "bh_threshold": 0.08051948051948052,
+   "bh_threshold": 0.08061224489795919,
    "survives_fdr10": false
   },
   {
@@ -3043,7 +3859,31 @@
     -0.0719393293571673,
     0.048417503687280955
    ],
-   "bh_threshold": 0.08116883116883117,
+   "bh_threshold": 0.08112244897959184,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.06824925816023739,
+   "best_quintile_mean": 0.07377049180327869,
+   "spread": -0.005521233643041301,
+   "ci95": [
+    -0.04094597691747446,
+    0.028888073206082436
+   ],
+   "p_boot": 0.775,
+   "spearman": -0.009191074171147983,
+   "signal": "rf_turned_realized",
+   "signal_desc": "Risk factors that switched from 'could happen' to 'has happened'",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.005521233643041301,
+   "ci95_expected_direction": [
+    -0.04094597691747446,
+    0.028888073206082436
+   ],
+   "bh_threshold": 0.08163265306122448,
    "survives_fdr10": false
   },
   {
@@ -3067,7 +3907,31 @@
     -0.11326426601701939,
     0.10724199662364799
    ],
-   "bh_threshold": 0.08181818181818183,
+   "bh_threshold": 0.08214285714285716,
+   "survives_fdr10": false
+  },
+  {
+   "n": 817,
+   "n_firms": 144,
+   "worst_quintile_mean": 0.07429815447456771,
+   "best_quintile_mean": 0.06695229456134943,
+   "spread": 0.007345859913218275,
+   "ci95": [
+    -0.030833275118933707,
+    0.04803954975367578
+   ],
+   "p_boot": 0.78,
+   "spearman": -0.016671942320641994,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": -0.007345859913218275,
+   "ci95_expected_direction": [
+    -0.04803954975367578,
+    0.030833275118933707
+   ],
+   "bh_threshold": 0.08265306122448979,
    "survives_fdr10": false
   },
   {
@@ -3091,7 +3955,7 @@
     -0.05424362279776554,
     0.07045146035479762
    ],
-   "bh_threshold": 0.08246753246753248,
+   "bh_threshold": 0.08316326530612245,
    "survives_fdr10": false
   },
   {
@@ -3115,7 +3979,7 @@
     -0.07261079228439343,
     0.09794965734146996
    ],
-   "bh_threshold": 0.08311688311688312,
+   "bh_threshold": 0.0836734693877551,
    "survives_fdr10": false
   },
   {
@@ -3139,7 +4003,7 @@
     -0.05637126820919194,
     0.07114671712945445
    ],
-   "bh_threshold": 0.08376623376623377,
+   "bh_threshold": 0.08418367346938775,
    "survives_fdr10": false
   },
   {
@@ -3163,7 +4027,31 @@
     -0.1128543906174313,
     0.08217543196069875
    ],
-   "bh_threshold": 0.08441558441558442,
+   "bh_threshold": 0.08469387755102041,
+   "survives_fdr10": false
+  },
+  {
+   "n": 712,
+   "n_firms": 137,
+   "worst_quintile_mean": -0.0013834606682290862,
+   "best_quintile_mean": -0.00192691457645098,
+   "spread": 0.0005434539082218939,
+   "ci95": [
+    -0.005822139254181791,
+    0.007341112714853255
+   ],
+   "p_boot": 0.845,
+   "spearman": -0.03007930184365511,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "fwd_roa_change",
+   "outcome_desc": "Next-year change in return on assets",
+   "spread_in_expected_direction": -0.0005434539082218939,
+   "ci95_expected_direction": [
+    -0.007341112714853255,
+    0.005822139254181791
+   ],
+   "bh_threshold": 0.08520408163265306,
    "survives_fdr10": false
   },
   {
@@ -3186,30 +4074,6 @@
    "ci95_expected_direction": [
     -0.1002531423945037,
     0.06763593597262944
-   ],
-   "bh_threshold": 0.08506493506493508,
-   "survives_fdr10": false
-  },
-  {
-   "n": 510,
-   "n_firms": 80,
-   "worst_quintile_mean": 0.10204081632653061,
-   "best_quintile_mean": 0.09345794392523364,
-   "spread": 0.008582872401296973,
-   "ci95": [
-    -0.07390758371321283,
-    0.07375388152358174
-   ],
-   "p_boot": 0.86,
-   "spearman": -0.013177225978376934,
-   "signal": "allowance_ratio_change",
-   "signal_desc": "Bad-debt allowance / receivables change",
-   "outcome": "ev_10k_amend",
-   "outcome_desc": "10-K amended within 12 months",
-   "spread_in_expected_direction": 0.008582872401296973,
-   "ci95_expected_direction": [
-    -0.07390758371321283,
-    0.07375388152358174
    ],
    "bh_threshold": 0.08571428571428572,
    "survives_fdr10": false
@@ -3235,7 +4099,31 @@
     -0.013343536988012451,
     0.016913313595721208
    ],
-   "bh_threshold": 0.08636363636363636,
+   "bh_threshold": 0.08622448979591837,
+   "survives_fdr10": false
+  },
+  {
+   "n": 510,
+   "n_firms": 80,
+   "worst_quintile_mean": 0.10204081632653061,
+   "best_quintile_mean": 0.09345794392523364,
+   "spread": 0.008582872401296973,
+   "ci95": [
+    -0.07390758371321283,
+    0.07375388152358174
+   ],
+   "p_boot": 0.86,
+   "spearman": -0.013177225978376934,
+   "signal": "allowance_ratio_change",
+   "signal_desc": "Bad-debt allowance / receivables change",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": 0.008582872401296973,
+   "ci95_expected_direction": [
+    -0.07390758371321283,
+    0.07375388152358174
+   ],
+   "bh_threshold": 0.08673469387755102,
    "survives_fdr10": false
   },
   {
@@ -3259,31 +4147,31 @@
     -0.0574383472937778,
     0.050538312856105425
    ],
-   "bh_threshold": 0.08701298701298701,
+   "bh_threshold": 0.08724489795918368,
    "survives_fdr10": false
   },
   {
-   "n": 684,
-   "n_firms": 139,
-   "worst_quintile_mean": 0.07696721884324069,
-   "best_quintile_mean": 0.08031944574563346,
-   "spread": -0.0033522269023927714,
+   "n": 721,
+   "n_firms": 138,
+   "worst_quintile_mean": 0.12032085561497326,
+   "best_quintile_mean": 0.11239193083573487,
+   "spread": 0.007928924779238386,
    "ci95": [
-    -0.05711717966373478,
-    0.057734250744876016
+    -0.04442226470344911,
+    0.06354534169456662
    ],
-   "p_boot": 0.875,
-   "spearman": 0.09870253728378096,
-   "signal": "tone_change",
-   "signal_desc": "Change in MD&A net tone vs last year",
-   "outcome": "fwd_rev_growth",
-   "outcome_desc": "Next-year revenue growth",
-   "spread_in_expected_direction": 0.0033522269023927714,
+   "p_boot": 0.865,
+   "spearman": 0.06035171818517482,
+   "signal": "item3_new_sentence_share",
+   "signal_desc": "Share of legal-proceedings sentences that are new",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.007928924779238386,
    "ci95_expected_direction": [
-    -0.057734250744876016,
-    0.05711717966373478
+    -0.04442226470344911,
+    0.06354534169456662
    ],
-   "bh_threshold": 0.08766233766233766,
+   "bh_threshold": 0.08775510204081632,
    "survives_fdr10": false
   },
   {
@@ -3307,7 +4195,55 @@
     -0.06693190657256652,
     0.0705708101422387
    ],
-   "bh_threshold": 0.08831168831168833,
+   "bh_threshold": 0.08826530612244898,
+   "survives_fdr10": false
+  },
+  {
+   "n": 684,
+   "n_firms": 139,
+   "worst_quintile_mean": 0.07696721884324069,
+   "best_quintile_mean": 0.08031944574563346,
+   "spread": -0.0033522269023927714,
+   "ci95": [
+    -0.05711717966373478,
+    0.057734250744876016
+   ],
+   "p_boot": 0.875,
+   "spearman": 0.09870253728378096,
+   "signal": "tone_change",
+   "signal_desc": "Change in MD&A net tone vs last year",
+   "outcome": "fwd_rev_growth",
+   "outcome_desc": "Next-year revenue growth",
+   "spread_in_expected_direction": 0.0033522269023927714,
+   "ci95_expected_direction": [
+    -0.057734250744876016,
+    0.05711717966373478
+   ],
+   "bh_threshold": 0.08877551020408164,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.059800664451827246,
+   "best_quintile_mean": 0.06167979002624672,
+   "spread": -0.0018791255744194726,
+   "ci95": [
+    -0.037530009898698584,
+    0.03503949544026947
+   ],
+   "p_boot": 0.88,
+   "spearman": -0.003533414506644211,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "ev_2_05",
+   "outcome_desc": "Restructuring 8-K within 12 months",
+   "spread_in_expected_direction": -0.0018791255744194726,
+   "ci95_expected_direction": [
+    -0.037530009898698584,
+    0.03503949544026947
+   ],
+   "bh_threshold": 0.08928571428571429,
    "survives_fdr10": false
   },
   {
@@ -3331,7 +4267,7 @@
     -0.05477913073007616,
     0.05136642512077291
    ],
-   "bh_threshold": 0.08896103896103896,
+   "bh_threshold": 0.08979591836734695,
    "survives_fdr10": false
   },
   {
@@ -3355,7 +4291,7 @@
     -0.05626319944974038,
     0.07666271152910603
    ],
-   "bh_threshold": 0.08961038961038961,
+   "bh_threshold": 0.09030612244897959,
    "survives_fdr10": false
   },
   {
@@ -3379,7 +4315,55 @@
     -0.04483207361243058,
     0.03188888284929106
    ],
-   "bh_threshold": 0.09025974025974026,
+   "bh_threshold": 0.09081632653061225,
+   "survives_fdr10": false
+  },
+  {
+   "n": 1063,
+   "n_firms": 150,
+   "worst_quintile_mean": 0.04318936877076412,
+   "best_quintile_mean": 0.04068241469816273,
+   "spread": 0.002506954072601389,
+   "ci95": [
+    -0.027024298701481052,
+    0.033816104783820654
+   ],
+   "p_boot": 0.9,
+   "spearman": 0.0056701386799823455,
+   "signal": "filed_friday",
+   "signal_desc": "10-K accepted on a Friday",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.002506954072601389,
+   "ci95_expected_direction": [
+    -0.027024298701481052,
+    0.033816104783820654
+   ],
+   "bh_threshold": 0.09132653061224491,
+   "survives_fdr10": false
+  },
+  {
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.041884816753926704,
+   "best_quintile_mean": 0.040152963671128104,
+   "spread": 0.0017318530827985998,
+   "ci95": [
+    -0.02262091660353792,
+    0.03261664150511867
+   ],
+   "p_boot": 0.905,
+   "spearman": 0.0021777412595766796,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.0017318530827985998,
+   "ci95_expected_direction": [
+    -0.02262091660353792,
+    0.03261664150511867
+   ],
+   "bh_threshold": 0.09183673469387756,
    "survives_fdr10": false
   },
   {
@@ -3403,7 +4387,7 @@
     -0.10531015037593984,
     0.07148504563115564
    ],
-   "bh_threshold": 0.09090909090909091,
+   "bh_threshold": 0.09234693877551022,
    "survives_fdr10": false
   },
   {
@@ -3427,7 +4411,7 @@
     -0.04156440351564065,
     0.04957283608043599
    ],
-   "bh_threshold": 0.09155844155844156,
+   "bh_threshold": 0.09285714285714286,
    "survives_fdr10": false
   },
   {
@@ -3451,7 +4435,7 @@
     -0.06105082818818676,
     0.05363182775805642
    ],
-   "bh_threshold": 0.09220779220779221,
+   "bh_threshold": 0.09336734693877552,
    "survives_fdr10": false
   },
   {
@@ -3475,31 +4459,7 @@
     -0.01434067088518975,
     0.018435972854836797
    ],
-   "bh_threshold": 0.09285714285714286,
-   "survives_fdr10": false
-  },
-  {
-   "n": 679,
-   "n_firms": 130,
-   "worst_quintile_mean": 0.08633093525179857,
-   "best_quintile_mean": 0.08270676691729323,
-   "spread": 0.003624168334505337,
-   "ci95": [
-    -0.06443742265822558,
-    0.07266983030096193
-   ],
-   "p_boot": 0.945,
-   "spearman": 0.025234140030646474,
-   "signal": "rf_added_share",
-   "signal_desc": "Share of risk factors that were added this year",
-   "outcome": "fwd_loss",
-   "outcome_desc": "Net loss next year",
-   "spread_in_expected_direction": 0.003624168334505337,
-   "ci95_expected_direction": [
-    -0.06443742265822558,
-    0.07266983030096193
-   ],
-   "bh_threshold": 0.09350649350649351,
+   "bh_threshold": 0.09387755102040818,
    "survives_fdr10": false
   },
   {
@@ -3523,7 +4483,31 @@
     -0.007185193403376905,
     0.0076688405229856605
    ],
-   "bh_threshold": 0.09415584415584416,
+   "bh_threshold": 0.09438775510204081,
+   "survives_fdr10": false
+  },
+  {
+   "n": 679,
+   "n_firms": 130,
+   "worst_quintile_mean": 0.08633093525179857,
+   "best_quintile_mean": 0.08270676691729323,
+   "spread": 0.003624168334505337,
+   "ci95": [
+    -0.06443742265822558,
+    0.07266983030096193
+   ],
+   "p_boot": 0.945,
+   "spearman": 0.025234140030646474,
+   "signal": "rf_added_share",
+   "signal_desc": "Share of risk factors that were added this year",
+   "outcome": "fwd_loss",
+   "outcome_desc": "Net loss next year",
+   "spread_in_expected_direction": 0.003624168334505337,
+   "ci95_expected_direction": [
+    -0.06443742265822558,
+    0.07266983030096193
+   ],
+   "bh_threshold": 0.09489795918367348,
    "survives_fdr10": false
   },
   {
@@ -3547,7 +4531,7 @@
     -0.04642675459665,
     0.05348079520951856
    ],
-   "bh_threshold": 0.09480519480519481,
+   "bh_threshold": 0.09540816326530611,
    "survives_fdr10": false
   },
   {
@@ -3571,7 +4555,7 @@
     -0.07179820337765001,
     0.06363755980861245
    ],
-   "bh_threshold": 0.09545454545454546,
+   "bh_threshold": 0.09591836734693877,
    "survives_fdr10": false
   },
   {
@@ -3595,7 +4579,7 @@
     -0.016890439956094835,
     0.014096536383987213
    ],
-   "bh_threshold": 0.09610389610389611,
+   "bh_threshold": 0.09642857142857143,
    "survives_fdr10": false
   },
   {
@@ -3619,31 +4603,7 @@
     -0.04555490147295376,
     0.04848909942036779
    ],
-   "bh_threshold": 0.09675324675324676,
-   "survives_fdr10": false
-  },
-  {
-   "n": 825,
-   "n_firms": 134,
-   "worst_quintile_mean": 0.05263157894736842,
-   "best_quintile_mean": 0.05027932960893855,
-   "spread": 0.002352249338429868,
-   "ci95": [
-    -0.04385467233341873,
-    0.04795825954107833
-   ],
-   "p_boot": 0.975,
-   "spearman": -0.00014824057682333246,
-   "signal": "rf_realized_delta_matched",
-   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
-   "outcome": "ev_2_06",
-   "outcome_desc": "Material impairment 8-K within 12 months",
-   "spread_in_expected_direction": 0.002352249338429868,
-   "ci95_expected_direction": [
-    -0.04385467233341873,
-    0.04795825954107833
-   ],
-   "bh_threshold": 0.09740259740259741,
+   "bh_threshold": 0.09693877551020408,
    "survives_fdr10": false
   },
   {
@@ -3667,7 +4627,7 @@
     -0.057974290780141845,
     0.05559017983030141
    ],
-   "bh_threshold": 0.09805194805194806,
+   "bh_threshold": 0.09744897959183674,
    "survives_fdr10": false
   },
   {
@@ -3691,31 +4651,31 @@
     -0.06036758496538683,
     0.0588762842900253
    ],
-   "bh_threshold": 0.0987012987012987,
+   "bh_threshold": 0.0979591836734694,
    "survives_fdr10": false
   },
   {
-   "n": 229,
-   "n_firms": 47,
-   "worst_quintile_mean": 0.09523809523809523,
-   "best_quintile_mean": 0.1,
-   "spread": -0.004761904761904773,
+   "n": 905,
+   "n_firms": 146,
+   "worst_quintile_mean": 0.06806282722513089,
+   "best_quintile_mean": 0.06883365200764818,
+   "spread": -0.0007708247825172904,
    "ci95": [
-    -0.08962063086104008,
-    0.0897495577178239
+    -0.03782534120590074,
+    0.03659172306631472
    ],
    "p_boot": 0.995,
-   "spearman": 0.007434727583238156,
-   "signal": "defrev_growth_minus_sales",
-   "signal_desc": "Deferred revenue growth minus sales growth",
-   "outcome": "ev_2_06",
-   "outcome_desc": "Material impairment 8-K within 12 months",
-   "spread_in_expected_direction": -0.004761904761904773,
+   "spearman": 0.006640782274300545,
+   "signal": "kpi_dropped",
+   "signal_desc": "Metrics mentioned 3+ times last year, gone this year",
+   "outcome": "ev_10k_amend",
+   "outcome_desc": "10-K amended within 12 months",
+   "spread_in_expected_direction": -0.0007708247825172904,
    "ci95_expected_direction": [
-    -0.08962063086104008,
-    0.0897495577178239
+    -0.03782534120590074,
+    0.03659172306631472
    ],
-   "bh_threshold": 0.09935064935064936,
+   "bh_threshold": 0.09846938775510204,
    "survives_fdr10": false
   },
   {
@@ -3739,11 +4699,59 @@
     -0.08167533712289965,
     0.056920802256645586
    ],
+   "bh_threshold": 0.0989795918367347,
+   "survives_fdr10": false
+  },
+  {
+   "n": 229,
+   "n_firms": 47,
+   "worst_quintile_mean": 0.09523809523809523,
+   "best_quintile_mean": 0.1,
+   "spread": -0.004761904761904773,
+   "ci95": [
+    -0.08962063086104008,
+    0.0897495577178239
+   ],
+   "p_boot": 0.995,
+   "spearman": 0.007434727583238156,
+   "signal": "defrev_growth_minus_sales",
+   "signal_desc": "Deferred revenue growth minus sales growth",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": -0.004761904761904773,
+   "ci95_expected_direction": [
+    -0.08962063086104008,
+    0.0897495577178239
+   ],
+   "bh_threshold": 0.09948979591836735,
+   "survives_fdr10": false
+  },
+  {
+   "n": 825,
+   "n_firms": 134,
+   "worst_quintile_mean": 0.0425531914893617,
+   "best_quintile_mean": 0.04067796610169491,
+   "spread": 0.0018752253876667888,
+   "ci95": [
+    -0.026835201178520347,
+    0.034837347504595356
+   ],
+   "p_boot": 1.0,
+   "spearman": -0.00014824057682333246,
+   "signal": "rf_realized_delta_matched",
+   "signal_desc": "Change in 'has happened' sentences within kept risk factors",
+   "outcome": "ev_2_06",
+   "outcome_desc": "Material impairment 8-K within 12 months",
+   "spread_in_expected_direction": 0.0018752253876667888,
+   "ci95_expected_direction": [
+    -0.026835201178520347,
+    0.034837347504595356
+   ],
    "bh_threshold": 0.1,
    "survives_fdr10": false
   }
  ],
- "n_tests": 154,
+ "n_tests": 196,
  "foreshadowing": [
   {
    "topic": "cybersecurity",

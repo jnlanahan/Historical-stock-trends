@@ -1,7 +1,7 @@
 # Early test results
 
 1063 firm-years, 150 companies, fiscal 2012-2019.
-154 signal-outcome pairs tested. 'FDR' marks pairs that survive a 10% false-discovery-rate correction.
+196 signal-outcome pairs tested. 'FDR' marks pairs that survive a 10% false-discovery-rate correction.
 Spread = worst-quintile minus best-quintile outcome, signed so positive means the warning sign worked.
 
 ## Outcome base rates
@@ -19,35 +19,35 @@ Spread = worst-quintile minus best-quintile outcome, signed so positive means th
 | signal | outcome | spread | 95% CI | p | FDR | n |
 |---|---|---|---|---|---|---|
 | item1a_new_sentence_share | ev_2_06 | +0.059 | [+0.026, +0.097] | 0.000 | yes | 826 |
+| item3_new_sentence_share | ev_2_05 | +0.070 | [+0.037, +0.111] | 0.000 | yes | 874 |
+| kpi_dropped_curated | ev_2_06 | -0.043 | [-0.065, -0.025] | 0.000 | yes | 905 |
 | item7_lm_negative | fwd_rev_growth | +0.079 | [+0.041, +0.124] | 0.000 | yes | 817 |
-| dso_change | fwd_rev_growth | -0.169 | [-0.241, -0.106] | 0.000 | yes | 593 |
 | tone_change | fwd_loss | +0.160 | [+0.080, +0.233] | 0.000 | yes | 747 |
+| dso_change | fwd_rev_growth | -0.169 | [-0.241, -0.106] | 0.000 | yes | 593 |
 | accruals_to_assets | fwd_roa_change | +0.035 | [+0.023, +0.048] | 0.000 | yes | 877 |
 | accruals_to_assets | fwd_loss | -0.204 | [-0.284, -0.126] | 0.000 | yes | 877 |
 | allowance_ratio_change | fwd_rev_growth | -0.086 | [-0.155, -0.038] | 0.000 | yes | 411 |
 | dpo_change | fwd_rev_growth | -0.093 | [-0.164, -0.023] | 0.005 | yes | 390 |
+| rf_turned_realized | fwd_loss | +0.080 | [+0.024, +0.145] | 0.005 | yes | 679 |
 | item1a_sim_cosine | fwd_roa_change | +0.011 | [+0.002, +0.021] | 0.010 |  | 671 |
 | tone_change | fwd_roa_change | +0.013 | [+0.003, +0.024] | 0.010 |  | 737 |
+| kpi_dropped | ev_severe | +0.039 | [+0.009, +0.069] | 0.010 |  | 905 |
+| item3_new_sentence_share | ev_2_06 | +0.033 | [+0.007, +0.064] | 0.010 |  | 874 |
 | item1a_sim_cosine | ev_2_05 | +0.063 | [+0.015, +0.123] | 0.015 |  | 827 |
 | accruals_to_assets | ev_2_05 | -0.077 | [-0.146, -0.007] | 0.020 |  | 1001 |
 | rf_added_share | fwd_roa_change | +0.012 | [+0.001, +0.022] | 0.025 |  | 670 |
+| fg_growth_minus_sales | fwd_rev_growth | -0.041 | [-0.085, -0.006] | 0.025 |  | 291 |
 | item7_new_sentence_share | fwd_roa_change | +0.010 | [+0.001, +0.019] | 0.025 |  | 714 |
 | item7_hedge_rate | fwd_rev_growth | +0.061 | [+0.007, +0.112] | 0.025 |  | 817 |
-| fg_growth_minus_sales | fwd_rev_growth | -0.041 | [-0.085, -0.006] | 0.025 |  | 291 |
+| max_customer_pct | fwd_roa_change | +0.006 | [+0.001, +0.015] | 0.030 |  | 878 |
+| rf_turned_realized | ev_2_05 | +0.037 | [+0.004, +0.075] | 0.030 |  | 825 |
 | item7_new_sentence_share | ev_2_05 | +0.073 | [+0.008, +0.148] | 0.030 |  | 878 |
-| item1a_sim_cosine | fwd_rev_growth | -0.042 | [-0.083, -0.003] | 0.035 |  | 620 |
 | say_do_gap | ev_severe | -0.066 | [-0.135, -0.008] | 0.035 |  | 636 |
+| item1a_sim_cosine | fwd_rev_growth | -0.042 | [-0.083, -0.003] | 0.035 |  | 620 |
 | item1a_new_sentence_share | fwd_roa_change | +0.010 | [+0.001, +0.021] | 0.035 |  | 671 |
+| rf_realized_delta_matched | ev_2_05 | +0.041 | [+0.003, +0.083] | 0.040 |  | 825 |
 | inventory_growth_minus_sales | fwd_roa_change | +0.016 | [+0.000, +0.029] | 0.045 |  | 422 |
 | accruals_to_assets | ev_2_06 | -0.041 | [-0.087, -0.003] | 0.045 |  | 1001 |
-| item7_new_sentence_share | ev_2_06 | +0.039 | [+0.002, +0.081] | 0.050 |  | 878 |
-| say_do_gap | fwd_loss | -0.104 | [-0.217, -0.005] | 0.050 |  | 520 |
-| item7_hedge_rate | ev_10k_amend | -0.068 | [-0.151, -0.002] | 0.050 |  | 1063 |
-| item7_lm_negative | ev_2_05 | +0.063 | [-0.000, +0.134] | 0.055 |  | 1063 |
-| item1a_new_sentence_share | fwd_rev_growth | -0.037 | [-0.079, +0.000] | 0.055 |  | 620 |
-| item7_new_sentence_share | fwd_rev_growth | -0.053 | [-0.111, +0.000] | 0.055 |  | 663 |
-| defrev_growth_minus_sales | ev_10k_amend | +0.107 | [-0.004, +0.221] | 0.065 |  | 229 |
-| lag_vs_own_median | fwd_loss | +0.097 | [-0.004, +0.190] | 0.065 |  | 752 |
 
 ## Risk-factor foreshadowing
 

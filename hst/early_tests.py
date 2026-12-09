@@ -83,13 +83,19 @@ def add_derived(df: pd.DataFrame) -> pd.DataFrame:
 
 def quintile_spread(df: pd.DataFrame, sig: str, out: str, sdir: int, reps: int = 400, seed: int = 0):
     d = df[["cik", "fiscal_year", sig, out]].dropna()
-    if len(d) < 100 or d[sig].nunique() < 5:
+    if len(d) < 100 or d[sig].nunique() < 2:
         return None
-    # Rank within year so that drift in filing length over time does not drive results.
-    r = d.groupby("fiscal_year")[sig].rank(pct=True) * sdir
-    if sdir < 0:
-        r = r + 1
-    d = d.assign(q=np.ceil(r * 5).clip(1, 5))
+    if (d[sig] == 0).mean() > 0.4:
+        # Count signals that are mostly zero (risk factors turning real, KPIs
+        # dropped): compare firm-years where it happened with those where it did not.
+        hit = (d[sig] > 0) if sdir > 0 else (d[sig] == 0)
+        d = d.assign(q=np.where(hit, 5, 1))
+    else:
+        # Rank within year so that drift in filing length over time does not drive results.
+        r = d.groupby("fiscal_year")[sig].rank(pct=True) * sdir
+        if sdir < 0:
+            r = r + 1
+        d = d.assign(q=np.ceil(r * 5).clip(1, 5))
     hi, lo = d[d.q == 5][out], d[d.q == 1][out]
     if len(hi) < 20 or len(lo) < 20:
         return None
