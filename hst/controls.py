@@ -8,10 +8,10 @@ differently; this asks whether the text adds anything beyond that.
 from __future__ import annotations
 
 import numpy as np
-import pandas as pd
 import statsmodels.formula.api as smf
 
 from . import config
+from .early_tests import load_firm_years
 
 CHECKS = [
     ("rf_turned_realized", "fwd_loss", "Risk factor switched from 'could' to 'did' -> net loss next year"),
@@ -21,7 +21,7 @@ CHECKS = [
 
 
 def main() -> None:
-    fy = pd.read_parquet(config.DERIVED / "firm_years.parquet")
+    fy = load_firm_years()
     lines = ["# Controlled checks", "",
              "Logit of the outcome on 'signal happened' plus current loss, ROA, log risk-factor count and year effects; company-clustered errors.", "",
              "| check | n | odds ratio | p |", "|---|---|---|---|"]

@@ -3,4 +3,5 @@ __pycache__/
 .cache/
 data/raw/
 data/sections/
+site/data/
 .venv/

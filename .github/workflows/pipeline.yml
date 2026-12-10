@@ -21,7 +21,7 @@ concurrency:
 jobs:
   run:
     runs-on: ubuntu-latest
-    timeout-minutes: 300
+    timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -43,6 +43,7 @@ jobs:
       - name: Run pipeline
         env:
           SEC_USER_AGENT_VAR: ${{ secrets.SEC_USER_AGENT }}
+          TIINGO_API_KEY: ${{ secrets.TIINGO_API_KEY }}
         run: |
           set -a; source pipeline.env; set +a
           if [ -n "$SEC_USER_AGENT_VAR" ]; then export SEC_USER_AGENT="$SEC_USER_AGENT_VAR"; fi
@@ -51,6 +52,7 @@ jobs:
           mkdir -p data/derived
           set -o pipefail
           python -m hst.run $ARGS 2>&1 | tee data/derived/run_stdout.txt
+          python -m hst.prices
           python -m hst.early_tests
           python -m hst.controls
       - name: Save download cache

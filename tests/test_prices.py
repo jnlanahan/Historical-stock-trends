@@ -1,0 +1,48 @@
+import numpy as np
+import pandas as pd
+
+from hst import prices
+
+CAL = pd.bdate_range("2020-01-01", periods=400)
+MKT = np.full(400, 100.0)  # flat market, so excess return equals the stock's return
+
+
+def _run(px, accepted, listed_to=399):
+    return prices.window_returns(prices.on_calendar(px, CAL), MKT, CAL, pd.Timestamp(accepted, tz="UTC"), listed_to)
+
+
+def test_return_starts_at_the_first_close_after_the_report_is_public():
+    px = pd.Series(np.arange(400.0) + 100, index=CAL)
+    day = CAL[10]
+    before_close = _run(px, f"{day:%Y-%m-%d} 15:00")   # 10am New York: that day's close
+    after_close = _run(px, f"{day:%Y-%m-%d} 22:00")    # 5pm New York: next day's close
+    assert np.isclose(before_close["xret_3m"], (110 + 63) / 110 - 1)
+    assert np.isclose(after_close["xret_3m"], (111 + 63) / 111 - 1)
+    assert np.isclose(before_close["xret_1w"], (109 + 5) / 109 - 1)
+
+
+def test_stock_that_stops_trading_keeps_its_last_price():
+    px = pd.Series(100.0, index=CAL[:101])
+    px.iloc[100] = 10.0                                  # collapses, then delists
+    r = _run(px, f"{CAL[10]:%Y-%m-%d} 15:00", listed_to=100)
+    assert np.isclose(r["xret_12m"], -0.9) and r["delisted_12m"]
+    assert np.isclose(r["xret_3m"], 0.0)
+
+
+def test_missing_prices_for_a_listed_stock_are_unknown_not_a_delisting():
+    px = pd.Series(100.0, index=CAL[:101])
+    r = _run(px, f"{CAL[10]:%Y-%m-%d} 15:00", listed_to=399)
+    assert np.isnan(r["xret_12m"]) and not r["delisted_12m"]
+
+
+def test_window_not_finished_yet_is_blank():
+    px = pd.Series(100.0, index=CAL)
+    assert np.isnan(_run(px, f"{CAL[300]:%Y-%m-%d} 15:00")["xret_12m"])
+
+
+def test_reused_ticker_is_matched_by_date():
+    listing = pd.DataFrame({"ticker": ["DO", "DO"],
+                            "startDate": pd.to_datetime(["1995-10-11", "2022-03-30"]),
+                            "endDate": pd.to_datetime(["2022-02-03", "2024-09-04"])})
+    assert prices.pick(listing, "do", pd.Timestamp("2014-02-20")).endDate == pd.Timestamp("2022-02-03")
+    assert prices.pick(listing, "DO", pd.Timestamp("2022-03-01")) is None

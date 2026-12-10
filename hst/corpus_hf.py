@@ -28,8 +28,10 @@ _lock = threading.Lock()
 _cik_rx = re.compile(r'(?<!\\)"cik"\s*:\s*"?0*(\d+)|(?<!\\)"filename"\s*:\s*"0*(\d+)_')
 
 
-def path_for(cik: int, filing_year: int):
-    return DIR / f"{int(cik)}_{int(filing_year)}.json.gz"
+def path_for(cik: int, period_year: int):
+    """EDGAR-CORPUS years are the year the reporting period ends, not the year the
+    10-K was filed (a December 2013 year-end filed in 2014 is under 2013)."""
+    return DIR / f"{int(cik)}_{int(period_year)}.json.gz"
 
 
 def _fetch_split(y: int, split: str, ciks: set[int]) -> str:
@@ -114,8 +116,8 @@ def to_marked_text(s: str) -> str:
     return "\n".join(out)
 
 
-def load(cik: int, filing_year: int) -> dict | None:
-    p = path_for(cik, filing_year)
+def load(cik: int, period_year: int) -> dict | None:
+    p = path_for(cik, period_year)
     if not p.exists():
         return None
     d = json.loads(gzip.decompress(p.read_bytes()))

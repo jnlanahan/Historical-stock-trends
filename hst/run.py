@@ -24,13 +24,13 @@ def _section_path(cik: int, fy: int):
 
 
 def load_sections(cik: int, row) -> dict:
-    if config.TEXT_SOURCE == "hf":
-        d = corpus_hf.load(cik, int(row["filingDate"].year))
-        if d is None:
+    if config.TEXT_SOURCE in ("hf", "both"):
+        d = corpus_hf.load(cik, int(row["reportDate"].year))
+        if d is not None:
+            d.update({"notes": "source:edgar-corpus", "full_words": None, "src": "hf"})
+            return d
+        if config.TEXT_SOURCE == "hf":
             raise FileNotFoundError("not in EDGAR-CORPUS")
-        d["notes"] = "source:edgar-corpus"
-        d["full_words"] = None
-        return d
     p = _section_path(cik, int(row["fiscal_year"]))
     if p.exists():
         return json.loads(tenk_text.read_gz(p))
@@ -83,7 +83,8 @@ def _process_firm(cik: int) -> dict:
         row = {"cik": cik, "accessionNumber": r["accessionNumber"], "fiscal_year": fy,
                "acceptance": str(r["acceptance"]), "section_notes": s.get("notes", ""),
                "full_words": s.get("full_words")}
-        consecutive = prev is not None and prev_fy == fy - 1
+        # Year-over-year comparisons only within one text source: the two split risk factors differently.
+        consecutive = prev is not None and prev_fy == fy - 1 and prev.get("src", "sec") == s.get("src", "sec")
         for sec_name in ("item1a", "item7", "item3"):
             nar = text_features.narrative(s.get(sec_name, ""))
             for k, v in text_features.tone(nar).items():
@@ -147,7 +148,7 @@ def main() -> None:
     if config.TEXT_SOURCE == "auto":
         try:
             sec.get("https://www.sec.gov/Archives/edgar/data/320193/000032019323000106/aapl-20230930.htm")
-            config.TEXT_SOURCE = "sec"
+            config.TEXT_SOURCE = "both"  # EDGAR-CORPUS where it has the filing, the SEC archive otherwise
         except sec.SecError as e:
             config.TEXT_SOURCE = "hf"
             log.append(f"- SEC archive refused this client ({str(e)[:60]}...); using EDGAR-CORPUS text (filings to 2020)")
@@ -165,9 +166,9 @@ def main() -> None:
     sample.to_csv(config.DERIVED / "sample.csv", index=False)
     log.append(f"- Sample: {len(sample)} companies across {sample['sector'].nunique()} sectors (seed {config.SAMPLE_SEED})")
 
-    if config.TEXT_SOURCE == "hf":
+    if config.TEXT_SOURCE in ("hf", "both"):
         stats = corpus_hf.prefetch(set(int(c) for c in sample["cik"]),
-                                   range(config.FIRST_FISCAL_YEAR, config.LAST_FISCAL_YEAR + 2))
+                                   range(config.FIRST_FISCAL_YEAR, min(config.LAST_FISCAL_YEAR + 1, 2020) + 1))
         log.extend(["- EDGAR-CORPUS " + m for m in stats])
         print(log[-1], flush=True)
     # The SEC limit is per client, so split it across worker processes (forked).

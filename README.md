@@ -36,6 +36,8 @@ python -m pytest -q tests
 python -m hst.run --sample 5 --quick
 python -m hst.early_tests
 python -m hst.controls
+python -m hst.site                  # data files for the dashboard in site/
+python -m http.server -d site       # then open http://localhost:8000
 ```
 
 Set `SEC_USER_AGENT` to identify yourself to the SEC (it asks automated clients for a
@@ -49,4 +51,5 @@ EDGAR-CORPUS text (filings to 2020).
 - The Loughran-McDonald word lists are free for academic research; commercial use needs
   their authors' permission. They are read from the `pysentiment2` package at run time and
   not copied here. A public site should show the project's own hedging measure or get permission.
-- Stock prices are not yet included; see `docs/data-plan.md`.
+- Stock prices come from Tiingo (`hst/prices.py`, secret `TIINGO_API_KEY`). Raw prices are never
+  committed; only returns measured against the market are. Check Tiingo's terms before publishing them.

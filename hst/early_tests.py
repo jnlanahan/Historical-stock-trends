@@ -56,6 +56,10 @@ OUTCOMES = {
     "fwd_rev_growth": ("Next-year revenue growth", -1),
     "fwd_roa_change": ("Next-year change in return on assets", -1),
     "fwd_loss": ("Net loss next year", +1),
+    "xret_1w": ("Stock return minus the market, week the report came out", -1),
+    "xret_3m": ("Stock return minus the market, next 3 months", -1),
+    "xret_6m": ("Stock return minus the market, next 6 months", -1),
+    "xret_12m": ("Stock return minus the market, next 12 months", -1),
 }
 
 
@@ -81,21 +85,50 @@ def add_derived(df: pd.DataFrame) -> pd.DataFrame:
     return df
 
 
-def quintile_spread(df: pd.DataFrame, sig: str, out: str, sdir: int, reps: int = 400, seed: int = 0):
-    d = df[["cik", "fiscal_year", sig, out]].dropna()
-    if len(d) < 100 or d[sig].nunique() < 2:
-        return None
+def mask_open_windows(df: pd.DataFrame, as_of: pd.Timestamp, days: int = 365) -> pd.DataFrame:
+    """Blank the event outcomes of filings whose 12 months had not ended when the
+    data was pulled: 'no event' there only means 'no event yet'."""
+    df = df.copy()
+    cols = [c for c in df.columns if c.startswith("ev_")]
+    df[cols] = df[cols].astype(float)
+    df.loc[pd.to_datetime(df["acceptance"], utc=True) + pd.Timedelta(days=days) > as_of, cols] = np.nan
+    return df
+
+
+def pulled_at() -> pd.Timestamp:
+    """When the pipeline fetched the data, from the first line of its run log."""
+    first = (config.DERIVED / "run_log.md").read_text(encoding="utf-8").splitlines()[0]
+    return pd.Timestamp(first.removeprefix("# Pipeline run ").removesuffix(" UTC"), tz="UTC")
+
+
+def load_firm_years() -> pd.DataFrame:
+    df = pd.read_parquet(config.DERIVED / "firm_years.parquet")
+    returns = config.DERIVED / "returns.parquet"
+    if returns.exists():
+        df = df.merge(pd.read_parquet(returns), on=["cik", "accessionNumber"], how="left")
+    return add_derived(mask_open_windows(df, pulled_at()))
+
+
+def assign_groups(d: pd.DataFrame, sig: str, sdir: int) -> tuple[pd.DataFrame, bool]:
+    """Add q: 5 is the warning-sign group, 1 the comparison group. The flag says
+    whether the signal was split into happened / did not happen instead of quintiles."""
     if (d[sig] == 0).mean() > 0.4:
         # Count signals that are mostly zero (risk factors turning real, KPIs
         # dropped): compare firm-years where it happened with those where it did not.
         hit = (d[sig] > 0) if sdir > 0 else (d[sig] == 0)
-        d = d.assign(q=np.where(hit, 5, 1))
-    else:
-        # Rank within year so that drift in filing length over time does not drive results.
-        r = d.groupby("fiscal_year")[sig].rank(pct=True) * sdir
-        if sdir < 0:
-            r = r + 1
-        d = d.assign(q=np.ceil(r * 5).clip(1, 5))
+        return d.assign(q=np.where(hit, 5, 1)), True
+    # Rank within year so that drift in filing length over time does not drive results.
+    r = d.groupby("fiscal_year")[sig].rank(pct=True) * sdir
+    if sdir < 0:
+        r = r + 1
+    return d.assign(q=np.ceil(r * 5).clip(1, 5)), False
+
+
+def quintile_spread(df: pd.DataFrame, sig: str, out: str, sdir: int, reps: int = 400, seed: int = 0):
+    d = df[["cik", "fiscal_year", sig, out]].dropna()
+    if len(d) < 100 or d[sig].nunique() < 2:
+        return None
+    d, _ = assign_groups(d, sig, sdir)
     hi, lo = d[d.q == 5][out], d[d.q == 1][out]
     if len(hi) < 20 or len(lo) < 20:
         return None
@@ -159,8 +192,7 @@ def foreshadowing(df: pd.DataFrame) -> list[dict]:
 
 
 def main() -> None:
-    df = pd.read_parquet(config.DERIVED / "firm_years.parquet")
-    df = add_derived(df)
+    df = load_firm_years()
     results = []
     for sig, (sdesc, sdir) in SIGNALS.items():
         if sig not in df:
