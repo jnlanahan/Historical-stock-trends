@@ -1,99 +1,98 @@
 # Early test results
 
-5990 firm-years, 857 companies, fiscal 2012-2019.
+10057 firm-years, 857 companies, fiscal 2012-2025.
 203 signal-outcome pairs tested. 'FDR' marks pairs that survive a 10% false-discovery-rate correction.
 Spread = worst-quintile minus best-quintile outcome, signed so positive means the warning sign worked.
 
 ## Outcome base rates
 
-- Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing): 0.047
-- Material impairment 8-K within 12 months: 0.029
-- Restructuring 8-K within 12 months: 0.056
-- 10-K amended within 12 months: 0.073
-- Next-year revenue growth: 0.096
+- Severe event within 12 months (bankruptcy, non-reliance, delisting notice, debt default, late filing): 0.064
+- Material impairment 8-K within 12 months: 0.025
+- Restructuring 8-K within 12 months: 0.050
+- 10-K amended within 12 months: 0.065
+- Next-year revenue growth: 0.090
 - Next-year change in return on assets: -0.001
-- Net loss next year: 0.119
+- Net loss next year: 0.129
 
 ## Strongest results
 
 | signal | outcome | spread | 95% CI | p | FDR | n |
 |---|---|---|---|---|---|---|
-| item1a_new_sentence_share | ev_severe | +0.053 | [+0.031, +0.076] | 0.000 | yes | 4717 |
-| item1a_new_sentence_share | ev_2_06 | +0.026 | [+0.012, +0.041] | 0.000 | yes | 4717 |
-| item1a_new_sentence_share | ev_10k_amend | +0.051 | [+0.022, +0.083] | 0.000 | yes | 4717 |
-| item1a_new_sentence_share | fwd_rev_growth | -0.044 | [-0.067, -0.021] | 0.000 | yes | 3571 |
-| item1a_new_sentence_share | fwd_loss | +0.117 | [+0.081, +0.151] | 0.000 | yes | 3943 |
-| item1a_new_sentence_share | fwd_roa_change | +0.015 | [+0.006, +0.028] | 0.000 | yes | 3896 |
-| item7_new_sentence_share | ev_severe | +0.045 | [+0.026, +0.066] | 0.000 | yes | 4939 |
-| item7_new_sentence_share | ev_2_06 | +0.029 | [+0.016, +0.043] | 0.000 | yes | 4939 |
-| item7_new_sentence_share | fwd_loss | +0.153 | [+0.114, +0.191] | 0.000 | yes | 4127 |
-| item7_new_sentence_share | ev_2_05 | +0.045 | [+0.024, +0.067] | 0.000 | yes | 4939 |
-| item7_new_sentence_share | ev_10k_amend | +0.063 | [+0.036, +0.093] | 0.000 | yes | 4939 |
-| item7_new_sentence_share | fwd_rev_growth | -0.044 | [-0.078, -0.017] | 0.000 | yes | 3735 |
-| item1a_sim_cosine | fwd_loss | +0.076 | [+0.039, +0.111] | 0.000 | yes | 3943 |
-| item1a_sim_cosine | ev_severe | +0.049 | [+0.025, +0.070] | 0.000 | yes | 4718 |
-| item1a_sim_cosine | ev_2_05 | +0.045 | [+0.022, +0.066] | 0.000 | yes | 4718 |
-| item1a_sim_cosine | ev_2_06 | +0.026 | [+0.012, +0.040] | 0.000 | yes | 4718 |
-| rf_added_share | ev_severe | +0.059 | [+0.036, +0.080] | 0.000 | yes | 4697 |
-| rf_added_share | ev_10k_amend | +0.040 | [+0.015, +0.064] | 0.000 | yes | 4697 |
-| item1a_sim_cosine | fwd_roa_change | +0.016 | [+0.009, +0.023] | 0.000 | yes | 3896 |
-| rf_realized_delta_matched | fwd_loss | +0.060 | [+0.037, +0.081] | 0.000 | yes | 3925 |
-| rf_turned_realized | fwd_loss | +0.081 | [+0.057, +0.105] | 0.000 | yes | 3925 |
-| rf_added_share | fwd_loss | +0.112 | [+0.077, +0.152] | 0.000 | yes | 3925 |
-| rf_added_share | fwd_roa_change | +0.017 | [+0.010, +0.026] | 0.000 | yes | 3878 |
-| rf_added_share | fwd_rev_growth | -0.042 | [-0.065, -0.017] | 0.000 | yes | 3557 |
-| tone_change | fwd_roa_change | +0.034 | [+0.022, +0.046] | 0.000 | yes | 4217 |
-| tone_change | fwd_loss | +0.076 | [+0.043, +0.108] | 0.000 | yes | 4267 |
-| say_do_gap | fwd_rev_growth | -0.073 | [-0.110, -0.044] | 0.000 | yes | 2900 |
-| tone_change | fwd_rev_growth | +0.056 | [+0.027, +0.088] | 0.000 | yes | 3849 |
-| item7_lm_negative | ev_2_05 | +0.056 | [+0.034, +0.082] | 0.000 | yes | 5990 |
-| item7_lm_negative | fwd_rev_growth | +0.108 | [+0.075, +0.150] | 0.000 | yes | 4606 |
+| item7_new_sentence_share | ev_severe | +0.045 | [+0.017, +0.070] | 0.000 | yes | 3266 |
+| item3_new_sentence_share | ev_severe | +0.027 | [+0.009, +0.045] | 0.000 | yes | 3213 |
+| item7_new_sentence_share | fwd_loss | +0.096 | [+0.055, +0.142] | 0.000 | yes | 2596 |
+| item1a_sim_cosine | ev_severe | +0.060 | [+0.028, +0.089] | 0.000 | yes | 3175 |
+| rf_added_share | ev_severe | +0.096 | [+0.067, +0.128] | 0.000 | yes | 3161 |
+| kpi_dropped | fwd_roa_change | -0.007 | [-0.011, -0.003] | 0.000 | yes | 7972 |
+| rf_turned_realized | fwd_rev_growth | -0.039 | [-0.064, -0.015] | 0.000 | yes | 2426 |
+| rf_added_share | fwd_loss | +0.083 | [+0.047, +0.116] | 0.000 | yes | 2527 |
+| kpi_dropped | fwd_rev_growth | -0.028 | [-0.042, -0.016] | 0.000 | yes | 7470 |
+| kpi_dropped | ev_10k_amend | -0.023 | [-0.038, -0.010] | 0.000 | yes | 9198 |
+| tone_change | fwd_rev_growth | +0.015 | [+0.005, +0.025] | 0.000 | yes | 7470 |
+| tone_change | ev_10k_amend | +0.026 | [+0.012, +0.039] | 0.000 | yes | 9198 |
+| item7_lm_uncertainty | ev_10k_amend | -0.030 | [-0.043, -0.018] | 0.000 | yes | 10057 |
+| item7_lm_negative | ev_10k_amend | -0.029 | [-0.043, -0.017] | 0.000 | yes | 10057 |
+| spec_change | ev_10k_amend | +0.027 | [+0.014, +0.040] | 0.000 | yes | 9198 |
+| spec_change | fwd_rev_growth | +0.014 | [+0.003, +0.023] | 0.000 | yes | 7470 |
+| say_do_gap | fwd_rev_growth | -0.077 | [-0.106, -0.053] | 0.000 | yes | 5652 |
+| item7_hedge_rate | ev_10k_amend | -0.030 | [-0.043, -0.017] | 0.000 | yes | 10057 |
+| lag_vs_own_median | fwd_loss | +0.059 | [+0.030, +0.095] | 0.000 | yes | 8049 |
+| dso_change | fwd_roa_change | -0.016 | [-0.024, -0.010] | 0.000 | yes | 5616 |
+| dso_change | fwd_rev_growth | -0.207 | [-0.367, -0.112] | 0.000 | yes | 5722 |
+| lag_vs_own_median | ev_severe | +0.037 | [+0.020, +0.055] | 0.000 | yes | 9200 |
+| inventory_growth_minus_sales | fwd_rev_growth | -0.080 | [-0.113, -0.049] | 0.000 | yes | 4556 |
+| accruals_to_assets | ev_severe | -0.052 | [-0.073, -0.033] | 0.000 | yes | 9654 |
+| allowance_ratio_change | fwd_loss | -0.068 | [-0.106, -0.028] | 0.000 | yes | 4066 |
+| allowance_ratio_change | fwd_rev_growth | -0.070 | [-0.105, -0.045] | 0.000 | yes | 3906 |
+| accruals_to_assets | fwd_roa_change | +0.050 | [+0.042, +0.059] | 0.000 | yes | 8754 |
+| accruals_to_assets | fwd_loss | -0.188 | [-0.219, -0.155] | 0.000 | yes | 8754 |
+| accruals_to_assets | ev_2_05 | -0.031 | [-0.047, -0.013] | 0.000 | yes | 9654 |
+| accruals_to_assets | ev_10k_amend | -0.035 | [-0.055, -0.016] | 0.000 | yes | 9654 |
 
 ## Risk-factor foreshadowing
 
 | topic added | 8-K item | firm-years | rate if added | rate otherwise | lift | p (one-sided) |
 |---|---|---|---|---|---|---|
-| internal_control | 4.02 | 303 | 0.056 | 0.003 | 18.28 | 0.000 |
-| going_concern_liquidity | 1.03 | 804 | 0.020 | 0.001 | 13.47 | 0.000 |
-| debt_covenants | 1.03 | 756 | 0.019 | 0.002 | 9.85 | 0.000 |
-| listing | 3.01 | 79 | 0.177 | 0.021 | 8.33 | 0.000 |
-| restructuring | 2.05 | 252 | 0.155 | 0.040 | 3.90 | 0.000 |
-| debt_covenants | 2.04 | 745 | 0.036 | 0.011 | 3.18 | 0.000 |
-| going_concern_liquidity | 2.04 | 799 | 0.033 | 0.012 | 2.77 | 0.000 |
-| internal_control | 4.01 | 301 | 0.040 | 0.016 | 2.45 | 0.006 |
-| impairment | 2.06 | 544 | 0.048 | 0.023 | 2.11 | 0.001 |
-| customer_concentration | 1.02 | 33 | 0.182 | 0.135 | 1.35 | 0.283 |
-| key_personnel | 5.02 | 44 | 0.841 | 0.758 | 1.11 | 0.142 |
-| cybersecurity | 1.05 | 1147 | 0.000 | 0.000 | nan | 1.000 |
+| internal_control | 4.02 | 76 | 0.026 | 0.003 | 8.17 | 0.031 |
+| listing | 3.01 | 15 | 0.267 | 0.039 | 6.84 | 0.002 |
+| debt_covenants | 1.03 | 158 | 0.025 | 0.004 | 6.60 | 0.006 |
+| internal_control | 4.01 | 84 | 0.060 | 0.010 | 5.79 | 0.002 |
+| debt_covenants | 2.04 | 154 | 0.039 | 0.011 | 3.43 | 0.011 |
+| going_concern_liquidity | 1.03 | 307 | 0.010 | 0.004 | 2.28 | 0.173 |
+| going_concern_liquidity | 2.04 | 303 | 0.017 | 0.012 | 1.36 | 0.326 |
+| impairment | 2.06 | 110 | 0.018 | 0.018 | 1.03 | 0.587 |
+| key_personnel | 5.02 | 11 | 0.727 | 0.725 | 1.00 | 0.644 |
+| cybersecurity | 1.05 | 200 | 0.000 | 0.003 | nan | 1.000 |
+| restructuring | 2.05 | 39 | 0.000 | 0.036 | nan | 1.000 |
 
 ## Signal coverage (share of firm-years with a value)
 
-- item1a_new_sentence_share: 0.79
-- item7_new_sentence_share: 0.82
-- item3_new_sentence_share: 0.81
-- item1a_sim_cosine: 0.79
-- rf_added_share: 0.78
-- rf_turned_realized: 0.78
-- rf_realized_delta_matched: 0.78
-- kpi_dropped: 0.85
-- kpi_dropped_curated: 0.85
-- spec_change: 0.85
+- item1a_new_sentence_share: 0.32
+- item7_new_sentence_share: 0.32
+- item3_new_sentence_share: 0.32
+- item1a_sim_cosine: 0.32
+- rf_added_share: 0.31
+- rf_turned_realized: 0.31
+- rf_realized_delta_matched: 0.31
+- kpi_dropped: 0.91
+- kpi_dropped_curated: 0.91
+- spec_change: 0.91
 - item7_lm_negative: 1.00
 - item7_lm_uncertainty: 1.00
 - item7_hedge_rate: 1.00
-- tone_change: 0.85
-- say_do_gap: 0.57
-- lag_vs_own_median: 0.86
+- tone_change: 0.91
+- say_do_gap: 0.63
+- lag_vs_own_median: 0.91
 - filed_friday: 1.00
-- dso_change: 0.62
-- fg_growth_minus_sales: 0.31
-- raw_growth_minus_sales: 0.25
-- inventory_growth_minus_sales: 0.49
-- defrev_growth_minus_sales: 0.24
-- dpo_change: 0.41
-- allowance_ratio_change: 0.47
+- dso_change: 0.63
+- fg_growth_minus_sales: 0.32
+- raw_growth_minus_sales: 0.26
+- inventory_growth_minus_sales: 0.50
+- defrev_growth_minus_sales: 0.29
+- dpo_change: 0.42
+- allowance_ratio_change: 0.45
 - warranty_to_sales_change: 0.08
-- tax_to_book_change: 0.70
-- accruals_to_assets: 0.95
+- tax_to_book_change: 0.71
+- accruals_to_assets: 0.96
 - goodwill_to_equity: 0.78
 - max_customer_pct: 1.00
