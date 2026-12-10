@@ -105,6 +105,11 @@ Our",50.0
 63754,2022,"PepsiCo, Inc.",11.0
 63754,2023,"Wal-Mart Stores, Inc.",12.0
 63754,2023,"PepsiCo, Inc.",13.0
+75252,2012,Covidien Ltd.,14.0
+75252,2013,Covidien Ltd.,13.0
+75252,2014,Covidien Ltd.,14.0
+75252,2015,Covidien Ltd.,14.0
+75252,2018,Medline Industries and Cardinal Health,11.0
 73756,2012,"North Sea, West Africa, Brazil, Australia",66.0
 73756,2013,"North Sea, Africa, Brazil, Australia and Asia",66.0
 73756,2014,"North Sea, Africa, Brazil, Australia and Asia",64.0
@@ -119,11 +124,6 @@ Our",50.0
 73756,2023,"Africa, Asia and Australia, United Kingdom, Brazil",58.0
 73756,2024,U.K.,58.0
 73756,2025,U.K.,55.0
-75252,2012,Covidien Ltd.,14.0
-75252,2013,Covidien Ltd.,13.0
-75252,2014,Covidien Ltd.,14.0
-75252,2015,Covidien Ltd.,14.0
-75252,2018,Medline Industries and Cardinal Health,11.0
 75362,2013,"Parts
 The Company",16.0
 75362,2013,Europe.,77.0
@@ -333,10 +333,6 @@ Market",36.0
 350698,2025,For,49.0
 350698,2025,Used,28.0
 353230,2014,SCG,26.0
-352915,2012,Net,50.0
-352915,2013,Net,50.0
-352915,2014,Net,49.0
-352915,2015,Net,49.0
 354190,2012,"Brokerage Segment
 The",73.0
 354190,2012,"Risk Management Segment
@@ -424,6 +420,10 @@ Our",13.0
 The",87.0
 354190,2025,"Risk Management
 The",13.0
+352915,2012,Net,50.0
+352915,2013,Net,50.0
+352915,2014,Net,49.0
+352915,2015,Net,49.0
 354950,2012,Private,22.0
 354950,2013,Private,23.0
 354950,2014,Private,23.0
@@ -432,23 +432,6 @@ The",13.0
 354950,2017,PLCC,23.0
 354950,2018,PLCC,23.0
 354950,2019,PLCC,23.0
-718877,2012,"Call of Duty, Diablo, Skylanders and World of Warcraft-",83.0
-718877,2013,"Call of Duty, Skylanders and World of Warcraft-",80.0
-718877,2014,"Call of Duty, World of Warcraft",67.0
-718877,2016,For,13.0
-718877,2016,"Call of Duty, Candy Crush, World of Warcraft",69.0
-718877,2016,"Call of Duty, World of Warcraft, Destiny",75.0
-718877,2016,"Call of Duty, World of Warcraft, Skylanders",75.0
-718877,2017,For,13.0
-718877,2017,"Call of Duty, World of Warcraft, Destiny",75.0
-718877,2017,"Call of Duty, Candy Crush, World of Warcraft",66.0
-718877,2018,For,13.0
-718877,2018,"Call of Duty, Candy Crush",58.0
-718877,2019,"Call of Duty, Candy Crush",67.0
-718877,2019,"Call of Duty, Candy Crush, World of Warcraft",66.0
-718877,2020,"Call of Duty, Candy Crush",76.0
-718877,2021,"Call of Duty, Candy Crush",82.0
-718877,2022,"Call of Duty, Warcraft",79.0
 721683,2012,North America Services,51.0
 721683,2012,International Services,22.0
 721683,2012,Merchant Services,27.0
@@ -474,6 +457,23 @@ The",13.0
 721683,2018,Issuer Solutions,46.0
 721683,2018,Merchant Solutions,34.0
 721683,2018,Consumer Solutions,20.0
+718877,2012,"Call of Duty, Diablo, Skylanders and World of Warcraft-",83.0
+718877,2013,"Call of Duty, Skylanders and World of Warcraft-",80.0
+718877,2014,"Call of Duty, World of Warcraft",67.0
+718877,2016,For,13.0
+718877,2016,"Call of Duty, Candy Crush, World of Warcraft",69.0
+718877,2016,"Call of Duty, World of Warcraft, Destiny",75.0
+718877,2016,"Call of Duty, World of Warcraft, Skylanders",75.0
+718877,2017,For,13.0
+718877,2017,"Call of Duty, World of Warcraft, Destiny",75.0
+718877,2017,"Call of Duty, Candy Crush, World of Warcraft",66.0
+718877,2018,For,13.0
+718877,2018,"Call of Duty, Candy Crush",58.0
+718877,2019,"Call of Duty, Candy Crush",67.0
+718877,2019,"Call of Duty, Candy Crush, World of Warcraft",66.0
+718877,2020,"Call of Duty, Candy Crush",76.0
+718877,2021,"Call of Duty, Candy Crush",82.0
+718877,2022,"Call of Duty, Warcraft",79.0
 746515,2015,North Asia,39.0
 746515,2016,North Asia,37.0
 746515,2017,North Asia,37.0
@@ -547,6 +547,7 @@ Huawei Technologies Co., Ltd.",10.0
 816761,2014,For,13.0
 816761,2015,For,14.0
 816761,2016,For,15.0
+820313,2021,December,11.0
 818479,2017,U.S.,65.0
 818479,2017,For,15.0
 818479,2017,"Patterson Companies, Inc.",12.0
@@ -555,9 +556,7 @@ Huawei Technologies Co., Ltd.",10.0
 818479,2018,Henry Schein.,15.0
 818479,2019,For,10.0
 818479,2020,For,10.0
-820313,2021,December,11.0
 832101,2012,Health & Science Technologies,35.0
-832988,2025,E-commerce,21.8
 842162,2012,Net,11.0
 842162,2013,Net,11.0
 842162,2014,Europe. Net,10.0
@@ -575,6 +574,7 @@ Huawei Technologies Co., Ltd.",10.0
 842162,2024,Net,8.0
 842162,2025,General Motors,22.0
 842162,2025,Net,9.0
+832988,2025,E-commerce,21.8
 865752,2024,"Reyes Holdings, LLC",9.0
 865752,2025,"Coca-Cola Consolidated, Inc.",10.0
 877212,2014,Enterprise,44.0
@@ -758,8 +758,6 @@ During",47.0
 922621,2013,Net,21.0
 922621,2014,Property,86.0
 922621,2014,Net,12.0
-923796,2020,Executive Order. For,12.0
-923796,2020,For,13.0
 929008,2012,Industrial. Sales,44.0
 929008,2012,Construction. Sales,32.0
 929008,2012,Utility. Sales,12.0
@@ -785,6 +783,8 @@ During",47.0
 929008,2018,Construction. Sales,33.0
 929008,2018,Utility. Sales,16.0
 929008,2018,"Commercial, Institutional and Government. Sales",15.0
+923796,2020,Executive Order. For,12.0
+923796,2020,For,13.0
 935494,2018,U.S.,63.0
 935494,2019,U.S.,63.0
 935494,2020,U.S.,63.0
@@ -878,15 +878,6 @@ Domestic Considerations
 U.S.",69.0
 1047122,2019,U.S.,29.0
 1051470,2012,"Verizon Wireless, AT&T, Sprint and T-Mobile",72.0
-1050915,2012,For,11.0
-1050915,2013,December,11.0
-1050915,2019,For,34.0
-1050915,2020,For,5.0
-1050915,2021,For,7.0
-1050915,2022,For,9.0
-1050915,2023,For,6.0
-1050915,2024,For,6.0
-1050915,2025,For,8.0
 1053112,2012,"Telecommunications Services
 Our Telecommunications Services",94.0
 1053112,2012,"Superstorm Sandy.
@@ -912,17 +903,26 @@ Our Cable",90.0
 Lightpath",5.0
 1053112,2015,"Other
 Our Other",5.0
+1050915,2012,For,11.0
+1050915,2013,December,11.0
+1050915,2019,For,34.0
+1050915,2020,For,5.0
+1050915,2021,For,7.0
+1050915,2022,For,9.0
+1050915,2023,For,6.0
+1050915,2024,For,6.0
+1050915,2025,For,8.0
 1058090,2020,Digital,46.2
-1060391,2016,OCC,5.0
-1060391,2017,OCC,5.0
 1060822,2012,U.S.,12.9
 1060822,2013,U.S.,11.6
 1060822,2014,OshKosh,11.5
+1060391,2016,OCC,5.0
+1060391,2017,OCC,5.0
+1065280,2017,International,44.0
 1061219,2014,Shell Oil Company,8.5
 1061219,2015,Shell Oil Company,7.4
 1061219,2016,Vitol Holding B.V.,9.9
 1061219,2017,Vitol Holding B.V.,11.2
-1065280,2017,International,44.0
 1070985,2012,ICE,12.0
 1070985,2012,Federal,43.0
 1070985,2013,ICE,12.0
@@ -982,9 +982,9 @@ Sales",48.0
 1103982,2012,Also,24.1
 1111335,2013,"Additionally, Ford",28.0
 1111335,2014,"Additionally, Ford",27.0
+1121788,2021,Amazon,10.0
 1121484,2017,Halliburton Company,16.0
 1121484,2020,Halliburton Company,10.0
-1121788,2021,Amazon,10.0
 1124198,2019,"Significant Clients
 During",14.0
 1124198,2024,U.S.,16.0
@@ -1060,13 +1060,13 @@ Our",51.0
 1357204,2018,Rental,8.0
 1357204,2019,Additionally,36.0
 1357204,2019,Rental,9.0
-1363851,2012,"HealthSpring, Inc.",31.0
-1363851,2013,December,23.0
-1363851,2014,December,34.0
 1359841,2012,Target,18.0
 1359841,2012,Kohl,11.0
 1359841,2012,Wal-Mart,20.0
 1359841,2012,Wal-Mart. Our,28.0
+1363851,2012,"HealthSpring, Inc.",31.0
+1363851,2013,December,23.0
+1363851,2014,December,34.0
 1357615,2012,United States,73.0
 1357615,2013,U.S.,66.0
 1357615,2014,U.S.,63.0

@@ -2,12 +2,12 @@
 
 - Companies matched to a ticker: 814 of 857
 - Matched from the ticker in an old 10-K (no ticker today): 252
-- Fetched this run: 199
-- Companies with a price file: 199
-- Still to fetch: 615
+- Fetched this run: 150
+- Companies with a price file: 349
+- Still to fetch: 465
 - Stopped by the price service: Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.
-- Annual reports with a 12-month return: 2186 of 10057
-- Of those, stock stopped trading within the 12 months: 39
+- Annual reports with a 12-month return: 3840 of 10057
+- Of those, stock stopped trading within the 12 months: 64
 
 ## Companies with no ticker match
 

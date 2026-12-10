@@ -13,10 +13,10 @@ Spread = worst-quintile minus best-quintile outcome, signed so positive means th
 - Next-year revenue growth: 0.090
 - Next-year change in return on assets: -0.001
 - Net loss next year: 0.129
-- Stock return minus the market, week the report came out: 0.001
+- Stock return minus the market, week the report came out: 0.003
 - Stock return minus the market, next 3 months: -0.013
-- Stock return minus the market, next 6 months: -0.023
-- Stock return minus the market, next 12 months: -0.008
+- Stock return minus the market, next 6 months: -0.021
+- Stock return minus the market, next 12 months: -0.009
 
 ## Strongest results
 
@@ -28,30 +28,30 @@ Spread = worst-quintile minus best-quintile outcome, signed so positive means th
 | item7_new_sentence_share | fwd_rev_growth | -0.036 | [-0.060, -0.014] | 0.000 | yes | 6501 |
 | rf_turned_realized | fwd_loss | +0.054 | [+0.037, +0.073] | 0.000 | yes | 6652 |
 | item7_new_sentence_share | fwd_loss | +0.144 | [+0.112, +0.176] | 0.000 | yes | 7003 |
-| rf_realized_delta_matched | fwd_loss | +0.038 | [+0.020, +0.055] | 0.000 | yes | 6652 |
 | kpi_dropped | ev_2_05 | +0.020 | [+0.011, +0.030] | 0.000 | yes | 7946 |
+| rf_realized_delta_matched | fwd_loss | +0.038 | [+0.020, +0.055] | 0.000 | yes | 6652 |
 | allowance_ratio_change | fwd_loss | -0.068 | [-0.106, -0.028] | 0.000 | yes | 4066 |
 | allowance_ratio_change | fwd_rev_growth | -0.070 | [-0.105, -0.045] | 0.000 | yes | 3906 |
-| inventory_growth_minus_sales | fwd_rev_growth | -0.080 | [-0.113, -0.049] | 0.000 | yes | 4556 |
-| dso_change | fwd_rev_growth | -0.207 | [-0.367, -0.112] | 0.000 | yes | 5722 |
-| dso_change | fwd_roa_change | -0.016 | [-0.024, -0.010] | 0.000 | yes | 5616 |
-| item7_lm_negative | ev_severe | +0.031 | [+0.014, +0.053] | 0.000 | yes | 9463 |
-| dpo_change | fwd_rev_growth | -0.087 | [-0.115, -0.059] | 0.000 | yes | 3801 |
-| kpi_dropped_curated | fwd_loss | +0.069 | [+0.032, +0.106] | 0.000 | yes | 7420 |
-| item7_lm_negative | fwd_rev_growth | +0.095 | [+0.030, +0.221] | 0.000 | yes | 8192 |
-| item7_lm_negative | fwd_roa_change | -0.007 | [-0.012, -0.002] | 0.000 | yes | 8764 |
 | item7_lm_negative | fwd_loss | +0.083 | [+0.040, +0.122] | 0.000 | yes | 8858 |
-| tone_change | fwd_loss | +0.041 | [+0.020, +0.062] | 0.000 | yes | 8048 |
-| say_do_gap | fwd_loss | -0.074 | [-0.103, -0.042] | 0.000 | yes | 5564 |
-| lag_vs_own_median | ev_severe | +0.039 | [+0.021, +0.059] | 0.000 | yes | 8606 |
-| lag_vs_own_median | fwd_loss | +0.059 | [+0.030, +0.095] | 0.000 | yes | 8049 |
-| accruals_to_assets | ev_10k_amend | -0.035 | [-0.055, -0.017] | 0.000 | yes | 9074 |
-| tax_to_book_change | xret_6m | -0.053 | [-0.087, -0.013] | 0.000 | yes | 1653 |
-| item1a_sim_cosine | fwd_loss | +0.049 | [+0.016, +0.080] | 0.000 | yes | 6688 |
+| inventory_growth_minus_sales | fwd_rev_growth | -0.080 | [-0.113, -0.049] | 0.000 | yes | 4556 |
+| item7_lm_negative | fwd_roa_change | -0.007 | [-0.012, -0.002] | 0.000 | yes | 8764 |
+| item7_lm_negative | fwd_rev_growth | +0.095 | [+0.030, +0.221] | 0.000 | yes | 8192 |
+| item7_lm_negative | ev_severe | +0.031 | [+0.014, +0.053] | 0.000 | yes | 9463 |
+| kpi_dropped_curated | fwd_loss | +0.069 | [+0.032, +0.106] | 0.000 | yes | 7420 |
+| dpo_change | fwd_rev_growth | -0.087 | [-0.115, -0.059] | 0.000 | yes | 3801 |
 | rf_added_share | ev_10k_amend | +0.056 | [+0.035, +0.078] | 0.000 | yes | 7125 |
 | rf_added_share | fwd_rev_growth | -0.045 | [-0.065, -0.026] | 0.000 | yes | 6183 |
 | rf_added_share | fwd_loss | +0.118 | [+0.089, +0.148] | 0.000 | yes | 6652 |
-| rf_added_share | ev_severe | +0.065 | [+0.043, +0.088] | 0.000 | yes | 7125 |
+| accruals_to_assets | ev_2_05 | -0.030 | [-0.047, -0.013] | 0.000 | yes | 9074 |
+| accruals_to_assets | ev_10k_amend | -0.035 | [-0.055, -0.017] | 0.000 | yes | 9074 |
+| accruals_to_assets | fwd_roa_change | +0.050 | [+0.042, +0.059] | 0.000 | yes | 8754 |
+| item1a_sim_cosine | fwd_loss | +0.049 | [+0.016, +0.080] | 0.000 | yes | 6688 |
+| dso_change | fwd_roa_change | -0.016 | [-0.024, -0.010] | 0.000 | yes | 5616 |
+| dso_change | fwd_rev_growth | -0.207 | [-0.367, -0.112] | 0.000 | yes | 5722 |
+| item1a_sim_cosine | ev_10k_amend | +0.053 | [+0.033, +0.076] | 0.000 | yes | 7162 |
+| item1a_sim_cosine | ev_severe | +0.048 | [+0.025, +0.069] | 0.000 | yes | 7162 |
+| lag_vs_own_median | fwd_loss | +0.059 | [+0.030, +0.095] | 0.000 | yes | 8049 |
+| lag_vs_own_median | ev_severe | +0.039 | [+0.021, +0.059] | 0.000 | yes | 8606 |
 
 ## Risk-factor foreshadowing
 
