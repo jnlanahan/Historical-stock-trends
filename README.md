@@ -35,10 +35,13 @@ pip install -r requirements.txt pysentiment2
 python -m pytest -q tests
 python -m hst.run --sample 5 --quick
 python -m hst.early_tests
+python -m hst.controls
 ```
 
 Set `SEC_USER_AGENT` to identify yourself to the SEC (it asks automated clients for a
-name and contact address). In Actions, set it as a repository variable.
+name and contact address). In Actions, set it as a repository secret named
+`SEC_USER_AGENT`. Without it, or with the SEC unreachable, set `TEXT_SOURCE=hf` to use
+EDGAR-CORPUS text (filings to 2020).
 
 ## Licences and data limits
 
