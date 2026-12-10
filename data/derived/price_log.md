@@ -1,0 +1,56 @@
+# Stock prices 2026-12-10
+
+- Companies matched to a ticker: 814 of 857
+- Matched from the ticker in an old 10-K (no ticker today): 252
+- Fetched this run: 199
+- Companies with a price file: 199
+- Still to fetch: 615
+- Stopped by the price service: Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.
+- Annual reports with a 12-month return: 2186 of 10057
+- Of those, stock stopped trading within the 12 months: 39
+
+## Companies with no ticker match
+
+- FOREST CITY ENTERPRISES INC
+- HOLLYFRONTIER CORP
+- PUBLIX SUPER MARKETS, INC.
+- STARWOOD HOTEL & RESORTS WORLDWIDE, INC
+- TECO ENERGY INC
+- AARON'S INC
+- SVB Financial Group
+- TOTAL SYSTEM SERVICES INC
+- CONTINENTAL RESOURCES, INC
+- BIG LOTS, INC.
+- PLUM CREEK TIMBER CO INC
+- COTERRA ENERGY INC.
+- XL GROUP LTD
+- SUPERIOR ENERGY SERVICES INC
+- LIBERTY PROPERTY TRUST
+- CAMERON INTERNATIONAL CORP
+- TUPPERWARE BRANDS CORPORATION
+- BRE PROPERTIES INC /MD/
+- ULTRA PETROLEUM CORP
+- BROADCOM CORP
+- L 3 COMMUNICATIONS HOLDINGS INC
+- TW TELECOM INC.
+- ENDO HEALTH SOLUTIONS INC.
+- NETSUITE INC
+- PVR PARTNERS, L. P.
+- GREER BANCSHARES INC
+- Energy Transfer Operating, L.P.
+- OLD COPPER COMPANY, INC.
+- CNL LIFESTYLE PROPERTIES INC
+- WINDSTREAM HOLDINGS, INC.
+- DCP MIDSTREAM, LP
+- ROSETTA RESOURCES INC.
+- VALIDUS HOLDINGS LTD
+- QURATE RETAIL, INC.
+- GRIZZLY ENERGY, LLC
+- SOLARWINDS, INC.
+- WEATHERFORD INTERNATIONAL LTD./SWITZERLAND
+- DIRECTV
+- TOWERS WATSON & CO.
+- SEMGROUP CORP
+- COCA-COLA ENTERPRISES, INC.
+- THE HOWARD HUGHES CORPORATION
+- NEW SOURCE ENERGY PARTNERS L.P.

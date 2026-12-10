@@ -1,3 +1,43 @@
+  EDGAR-CORPUS 2012/train: cached
+  EDGAR-CORPUS 2012/validate: cached
+  EDGAR-CORPUS 2012/test: cached
+  EDGAR-CORPUS 2013/train: cached
+  EDGAR-CORPUS 2013/validate: cached
+  EDGAR-CORPUS 2013/test: cached
+  EDGAR-CORPUS 2014/train: cached
+  EDGAR-CORPUS 2014/validate: cached
+  EDGAR-CORPUS 2014/test: cached
+  EDGAR-CORPUS 2015/train: cached
+  EDGAR-CORPUS 2015/validate: cached
+  EDGAR-CORPUS 2015/test: cached
+  EDGAR-CORPUS 2016/train: cached
+  EDGAR-CORPUS 2016/validate: cached
+  EDGAR-CORPUS 2016/test: cached
+  EDGAR-CORPUS 2017/train: cached
+  EDGAR-CORPUS 2017/validate: cached
+  EDGAR-CORPUS 2017/test: cached
+  EDGAR-CORPUS 2018/train: cached
+  EDGAR-CORPUS 2018/validate: cached
+  EDGAR-CORPUS 2018/test: cached
+  EDGAR-CORPUS 2019/train: cached
+  EDGAR-CORPUS 2019/validate: cached
+  EDGAR-CORPUS 2019/test: cached
+  EDGAR-CORPUS 2020/train: cached
+  EDGAR-CORPUS 2020/validate: cached
+  EDGAR-CORPUS 2020/test: cached
+- EDGAR-CORPUS 2020/test: cached
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -239,18 +279,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 20/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -336,31 +364,19 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 30/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -675,6 +691,30 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 60/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -760,55 +800,19 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 70/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -1147,6 +1151,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 100/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -1256,43 +1272,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 110/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -1619,31 +1623,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 140/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -1922,43 +1926,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 170/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -2249,6 +2217,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+200/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -2261,7 +2230,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-200/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -2419,18 +2387,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 220/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -2504,43 +2460,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 230/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -3001,31 +2945,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 280/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -3498,55 +3418,19 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 330/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -3704,7 +3588,43 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 350/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -4092,6 +4012,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 390/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -4201,55 +4133,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 400/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -4759,7 +4643,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-460/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -4772,6 +4655,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+460/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -5014,6 +4898,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+490/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -5026,7 +4911,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-490/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -5208,43 +5104,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 510/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -5462,55 +5346,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 530/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -5862,30 +5698,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 570/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -5947,31 +5759,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 580/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -6153,6 +5965,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 600/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -6226,6 +6050,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+610/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -6238,7 +6063,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-610/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -6420,31 +6244,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 630/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -6578,6 +6378,30 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 650/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -6627,91 +6451,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 660/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -6833,54 +6573,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 680/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -6919,6 +6611,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
 
   soup = BeautifulSoup(html, "lxml")
 690/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -7161,18 +6865,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 720/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -7270,31 +6962,31 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 730/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -7537,18 +7229,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 760/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -7610,31 +7290,19 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 770/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -7889,6 +7557,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
+800/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -7901,7 +7570,18 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-800/857 firms done
+/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
+
+Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
+
+If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
+
+    from bs4 import XMLParsedAsHTMLWarning
+    import warnings
+
+    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
+
+  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -8059,91 +7739,7 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 820/857 firms done
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
 Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
@@ -8350,18 +7946,6 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-/home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
-
-Assuming this really is an XML document, what you're doing might work, but you should know that using an XML parser will be more reliable. To parse this document as XML, make sure you have the Python package 'lxml' installed, and pass the keyword argument `features="xml"` into the BeautifulSoup constructor.
-
-If you want or need to use an HTML parser on this document, you can make this warning go away by filtering it. To do that, run this code before calling the BeautifulSoup constructor:
-
-    from bs4 import XMLParsedAsHTMLWarning
-    import warnings
-
-    warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
-
-  soup = BeautifulSoup(html, "lxml")
 850/857 firms done
 /home/runner/work/Historical-stock-trends/Historical-stock-trends/hst/tenk_text.py:55: XMLParsedAsHTMLWarning: It looks like you're using an HTML parser to parse an XML document.
 
@@ -8411,25 +7995,53 @@ If you want or need to use an HTML parser on this document, you can make this wa
     warnings.filterwarnings("ignore", category=XMLParsedAsHTMLWarning)
 
   soup = BeautifulSoup(html, "lxml")
-# Pipeline run 2026-12-10 00:19 UTC
+# Pipeline run 2026-12-10 03:15 UTC
 
-- Text source: sec
+- Text source: both
 - Universe: 861 filers with public float >= $2B in frame CY2013Q2I
 - Sample: 857 companies across 22 sectors (seed 20261209)
+- EDGAR-CORPUS 2012/train: cached
+- EDGAR-CORPUS 2012/validate: cached
+- EDGAR-CORPUS 2012/test: cached
+- EDGAR-CORPUS 2013/train: cached
+- EDGAR-CORPUS 2013/validate: cached
+- EDGAR-CORPUS 2013/test: cached
+- EDGAR-CORPUS 2014/train: cached
+- EDGAR-CORPUS 2014/validate: cached
+- EDGAR-CORPUS 2014/test: cached
+- EDGAR-CORPUS 2015/train: cached
+- EDGAR-CORPUS 2015/validate: cached
+- EDGAR-CORPUS 2015/test: cached
+- EDGAR-CORPUS 2016/train: cached
+- EDGAR-CORPUS 2016/validate: cached
+- EDGAR-CORPUS 2016/test: cached
+- EDGAR-CORPUS 2017/train: cached
+- EDGAR-CORPUS 2017/validate: cached
+- EDGAR-CORPUS 2017/test: cached
+- EDGAR-CORPUS 2018/train: cached
+- EDGAR-CORPUS 2018/validate: cached
+- EDGAR-CORPUS 2018/test: cached
+- EDGAR-CORPUS 2019/train: cached
+- EDGAR-CORPUS 2019/validate: cached
+- EDGAR-CORPUS 2019/test: cached
+- EDGAR-CORPUS 2020/train: cached
+- EDGAR-CORPUS 2020/validate: cached
+- EDGAR-CORPUS 2020/test: cached
 - Firm-years with text features: 10057
-- Individual risk factors parsed: 138231
-- Major-customer mentions: 353
+- Individual risk factors parsed: 537296
+- Major-customer mentions: 996
 - Errors: 0
 
 ## Section extraction notes (count of firm-years)
-- item1:missing: 6304
-- item1a:missing: 6177
-- item3:missing: 6109
-- item7:missing: 6091
-- item3:short: 3236
-- item7:short: 156
-- item1a:short: 52
-- item1:short: 41
-- item7:by_reference: 38
+- source:edgar-corpus: 6836
+- item3:short: 2369
+- item1:missing: 541
+- item1a:missing: 487
+- item3:missing: 378
+- item7:missing: 364
+- item7:short: 93
+- item1a:short: 30
+- item7:by_reference: 22
+- item1:short: 22
 
 ## First errors

@@ -1,6 +1,4 @@
 cik,fiscal_year,customer,pct
-2488,2014,Collectively,61.0
-7332,2020,For,10.0
 7332,2021,For,12.0
 7332,2021,Indigo Merger,16.0
 7332,2021,Company. For,10.0
@@ -10,6 +8,17 @@ cik,fiscal_year,customer,pct
 7332,2022,Indigo Merger,16.0
 7332,2023,For,14.0
 7332,2023,Company. For,17.0
+24741,2012,CORNING INCORPORATED,77.0
+29669,2016,Forms. In,45.6
+29669,2016,"Strategic Services
+The Strategic Services Segment",25.1
+29669,2016,For,9.4
+29669,2017,"Strategic Services
+The Strategic Services",25.4
+29669,2017,For,10.1
+29669,2018,"Asia, Europe, Canada and Latin America. In",82.6
+29669,2019,"Asia, Canada, Europe and Latin America. In",79.6
+29669,2020,"Asia, Canada, Europe and Latin America. In",77.3
 40987,2019,"UK, Germany, Poland",57.0
 40987,2020,"UK, Germany, Poland",66.0
 40987,2021,"U.K., Ireland, Germany, Poland",66.0
@@ -21,17 +30,41 @@ cik,fiscal_year,customer,pct
 40987,2024,"U.S., Canada, Mexico, Australia, New Zealand",37.0
 40987,2025,"U.K., Ireland, Germany, Poland",63.0
 40987,2025,"U.S., Canada, Australia, New Zealand, Indonesia",37.0
-42582,2019,Although,20.0
 42582,2021,Although,14.0
 42582,2022,Although,15.0
 42582,2023,Although,17.0
 42582,2024,Although,18.0
+46080,2012,"Us, Inc. and Target",42.0
+46080,2013,"Us, Inc. and Target",39.0
+50863,2012,For,43.0
+50863,2013,For,44.0
+50863,2014,For,46.0
+50863,2015,Dell Inc.,15.0
+50863,2015,Lenovo Group Limited,13.0
+50863,2015,Combined,46.0
+51253,2016,North America and Germany.,52.0
+51253,2017,"Overview
+Our",50.0
+55067,2012,"Wal-Mart Stores, Inc.",20.0
+55067,2013,"Wal-Mart Stores, Inc.",21.0
+55067,2014,"Wal-Mart Stores, Inc.",21.0
+55067,2015,"Wal-Mart Stores, Inc.",21.0
+55067,2016,"Wal-Mart Stores, Inc.",21.0
+55067,2017,"Wal-Mart Stores, Inc.",20.0
+55067,2018,"Wal-Mart Stores, Inc.",19.0
 55067,2019,"Wal-Mart Stores, Inc.",19.0
 55067,2020,"Wal-Mart Stores, Inc.",19.0
 55067,2021,"Wal-Mart Stores, Inc.",19.0
 55067,2022,"Wal-Mart Stores, Inc.",18.0
 55067,2023,"Wal-Mart Stores, Inc.",15.0
 55067,2024,"Wal-Mart Stores, Inc.",16.0
+60667,2012,Installed Sales,7.0
+60667,2013,Installed Sales,7.0
+60667,2014,Installed Sales,8.0
+60667,2015,Installed Sales,8.0
+60667,2016,Installed Sales,7.0
+60667,2017,Installed Sales,7.0
+60667,2018,Installed Sales,7.0
 60667,2019,Installed Sales,6.0
 60667,2020,Installed Sales,5.0
 60667,2021,Installed Sales,5.0
@@ -39,6 +72,30 @@ cik,fiscal_year,customer,pct
 60667,2022,Installed,5.0
 60667,2023,Installed,5.0
 60667,2024,Installed,5.0
+63276,2012,"Wal-Mart, Toys",37.0
+63276,2013,"Wal-Mart, Toys",36.0
+63276,2014,"Wal-Mart, Toys",35.0
+63276,2015,"Wal-Mart, Toys",37.0
+63276,2016,"Wal-Mart, Toys",39.0
+63276,2020,Mattel,47.0
+63276,2021,Mattel,46.0
+63276,2022,Mattel,43.0
+63276,2023,Mattel,44.0
+63276,2024,Mattel,44.0
+63754,2012,"Wal-Mart Stores, Inc.",11.0
+63754,2012,"PepsiCo, Inc.",11.0
+63754,2013,"Wal-Mart Stores, Inc.",12.0
+63754,2013,"PepsiCo, Inc.",11.0
+63754,2014,"Wal-Mart Stores, Inc.",11.0
+63754,2014,"PepsiCo, Inc.",11.0
+63754,2015,"Wal-Mart Stores, Inc.",11.0
+63754,2015,"PepsiCo, Inc.",11.0
+63754,2016,"Wal-Mart Stores, Inc.",11.0
+63754,2016,"PepsiCo, Inc.",11.0
+63754,2017,"Wal-Mart Stores, Inc.",11.0
+63754,2017,"PepsiCo, Inc.",11.0
+63754,2018,"Wal-Mart Stores, Inc.",11.0
+63754,2018,"PepsiCo, Inc.",10.0
 63754,2019,"Wal-Mart Stores, Inc.",11.0
 63754,2020,"Wal-Mart Stores, Inc.",12.0
 63754,2020,"PepsiCo, Inc.",11.0
@@ -48,17 +105,68 @@ cik,fiscal_year,customer,pct
 63754,2022,"PepsiCo, Inc.",11.0
 63754,2023,"Wal-Mart Stores, Inc.",12.0
 63754,2023,"PepsiCo, Inc.",13.0
-63276,2020,Mattel,47.0
-63276,2021,Mattel,46.0
-63276,2022,Mattel,43.0
-63276,2023,Mattel,44.0
-63276,2024,Mattel,44.0
+73756,2012,"North Sea, West Africa, Brazil, Australia",66.0
+73756,2013,"North Sea, Africa, Brazil, Australia and Asia",66.0
+73756,2014,"North Sea, Africa, Brazil, Australia and Asia",64.0
+73756,2015,"North Sea, Africa, Brazil, Australia and Asia",57.0
+73756,2016,"North Sea, Africa, Brazil, Australia and Asia",57.0
+73756,2017,"North Sea, Africa, Brazil, Australia and Asia",51.0
+73756,2018,"North Sea, Africa, Brazil, Australia and Asia",50.0
+73756,2019,"North Sea, Africa, Brazil, Australia and Asia",55.0
 73756,2020,"North Sea, Africa, Brazil, Australia and Asia",53.0
 73756,2021,"Africa, Norway, United Kingdom, Brazil, Asia",57.0
 73756,2022,"Africa, Norway, United Kingdom, Brazil, Asia",53.0
 73756,2023,"Africa, Asia and Australia, United Kingdom, Brazil",58.0
 73756,2024,U.K.,58.0
 73756,2025,U.K.,55.0
+75252,2012,Covidien Ltd.,14.0
+75252,2013,Covidien Ltd.,13.0
+75252,2014,Covidien Ltd.,14.0
+75252,2015,Covidien Ltd.,14.0
+75252,2018,Medline Industries and Cardinal Health,11.0
+75362,2013,"Parts
+The Company",16.0
+75362,2013,Europe.,77.0
+75362,2013,"Financial Services
+The Company",6.4
+75362,2014,"Parts
+The Company",16.0
+75362,2015,PFS,6.0
+75362,2015,Compared,77.0
+75362,2015,"Parts
+The Company",16.0
+75362,2015,"Financial Services
+The Company",6.0
+75362,2016,PFS,7.0
+75362,2016,Compared,75.0
+75362,2016,"Parts
+The Company",18.0
+75362,2016,"Financial Services
+The Company",7.0
+75362,2017,PFS,7.0
+75362,2017,Compared,76.0
+75362,2017,"Parts
+The Company",18.0
+75362,2017,"Financial Services
+The Company",7.0
+75362,2018,PFS,6.0
+75362,2018,Compared,77.0
+75362,2018,"Parts
+The Company",17.0
+75362,2018,"Financial Services
+The Company",7.0
+75362,2019,PFS,6.0
+75362,2019,Compared,78.0
+75362,2019,"Parts
+The Company",16.0
+75362,2019,"Financial Services
+The Company",6.0
+75362,2020,PFS,8.0
+75362,2020,Compared,70.0
+75362,2020,"Parts
+The Company",21.0
+75362,2020,"Financial Services
+The Company",8.0
 75362,2023,Compared,77.0
 75362,2023,"Parts
 The Company",18.0
@@ -74,6 +182,33 @@ The Company",6.0
 The Company",24.0
 75362,2025,"Financial Services
 The Company",8.0
+77476,2014,Innovation,9.0
+78239,2012,Inc.,8.7
+85961,2012,"Operations
+For",64.0
+85961,2013,SMMT,63.0
+85961,2013,May,37.0
+85961,2014,"Operations
+For",63.0
+85961,2014,July,37.0
+85961,2015,"Operations
+For",63.0
+85961,2015,"Product Offerings
+For",14.0
+85961,2016,"Operations
+For",61.0
+85961,2016,"Product Offerings
+For",15.0
+85961,2016,June,24.0
+85961,2017,"Operations
+For",58.0
+85961,2017,"Product Offerings
+For",15.0
+85961,2017,June,27.0
+85961,2018,"Operations
+For",56.0
+85961,2018,"Product Offerings
+For",16.0
 85961,2019,"Operations
 In",56.0
 85961,2019,"Operations
@@ -111,10 +246,47 @@ In",38.0
 85961,2025,"Operations
 During",43.0
 85961,2025,Operations,18.0
+86312,2012,Workers,73.0
+86312,2013,Workers,75.0
+86312,2014,Workers,76.0
+86312,2015,Workers,73.0
+86312,2016,Workers,72.0
+86312,2017,Workers,71.0
+86312,2018,Workers,69.0
+92416,2012,Additionally,26.0
+92416,2013,Additionally,25.0
+92416,2014,Additionally,25.0
+92416,2015,Additionally,25.0
+92416,2016,Additionally,24.0
+92416,2017,Additionally,23.0
+93556,2015,U.S.,27.0
+93556,2016,U.S.,27.0
+97210,2012,Apple Inc.,10.0
+97210,2015,"JA Mitsui Leasing, Ltd.",13.0
+97210,2015,Apple Inc.,12.0
+97210,2016,"JA Mitsui Leasing, Ltd.",13.0
+97210,2018,"JA Mitsui Leasing, Ltd.",12.0
+97210,2019,Taiwan Semiconductor Manufacturing Company Ltd.,13.0
+97210,2020,Taiwan Semiconductor Manufacturing Company Ltd.,15.0
 97210,2023,Texas Instruments Inc.,10.0
 97210,2023,Taiwan Semiconductor Manufacturing Company Ltd.,12.0
 97210,2023,"Semiconductor Test, System Test and Wireless Test",11.0
 97210,2024,Texas Instruments Inc.,10.0
+102729,2012,While Australia,16.0
+102729,2013,While Australia,15.0
+102729,2014,While Australia,14.0
+102729,2015,While Australia,13.0
+102729,2016,While Australia,13.0
+102729,2017,Australia,13.0
+103379,2012,VF-operated,21.0
+103379,2013,VF-operated,22.0
+103379,2014,VF-operated,26.0
+105770,2013,U.S.,55.0
+105770,2014,U.S.,54.0
+105770,2015,U.S.,52.0
+105770,2016,U.S.,51.1
+105770,2017,U.S.,54.1
+105770,2018,U.S.,55.4
 105770,2019,U.S.,55.7
 105770,2020,U.S.,54.6
 105770,2021,U.S.,57.7
@@ -124,9 +296,26 @@ During",43.0
 105770,2025,U.S.,56.7
 109380,2019,Noninterest,20.0
 109380,2025,Noninterest,22.0
-314808,2019,Total,16.0
+313927,2017,"Animal Productivity, Specialty Chemicals and Specialty Cleaners",8.0
+313927,2018,"Animal Productivity, Specialty Chemicals and Specialty Cleaners",7.0
+313927,2019,"Animal and Food Production, Specialty Chemicals and Specialty",7.0
+313927,2020,"Animal and Food Production, Specialty Chemicals and Specialty",6.0
+313927,2020,"OTHER ITEMS
+Market",36.0
 314808,2021,December,42.0
 314808,2025,Azule Energy,35.0
+350698,2012,For,57.0
+350698,2012,Used,24.0
+350698,2013,For,57.0
+350698,2013,Used,24.0
+350698,2014,For,57.0
+350698,2014,Used,23.0
+350698,2015,For,57.0
+350698,2015,Used,23.0
+350698,2016,For,57.0
+350698,2016,Used,23.0
+350698,2017,For,57.0
+350698,2017,Used,23.0
 350698,2018,For,55.0
 350698,2018,Used,24.0
 350698,2019,For,52.0
@@ -143,6 +332,50 @@ During",43.0
 350698,2024,Used,29.0
 350698,2025,For,49.0
 350698,2025,Used,28.0
+353230,2014,SCG,26.0
+352915,2012,Net,50.0
+352915,2013,Net,50.0
+352915,2014,Net,49.0
+352915,2015,Net,49.0
+354190,2012,"Brokerage Segment
+The",73.0
+354190,2012,"Risk Management Segment
+The",22.0
+354190,2013,"Brokerage Segment
+The",68.0
+354190,2013,"Risk Management Segment
+The",19.0
+354190,2014,"Brokerage Segment
+The",63.0
+354190,2014,"Risk Management Segment
+The",14.0
+354190,2015,"Brokerage Segment
+The",62.0
+354190,2015,"Risk Management Segment
+The",13.0
+354190,2016,"Brokerage Segment
+The",63.0
+354190,2016,"Capsicum.
+Risk Management Segment
+The",13.0
+354190,2017,"Brokerage Segment
+The",62.0
+354190,2017,"Risk Management Segment
+Our",13.0
+354190,2017,"Corporate Segment
+The",25.0
+354190,2017,"Capsicum.
+Risk Management Segment
+The",13.0
+354190,2018,"Brokerage Segment
+The",61.0
+354190,2018,"Risk Management Segment
+Our",14.0
+354190,2018,"Corporate Segment
+The",25.0
+354190,2018,"Capsicum.
+Risk Management Segment
+The",14.0
 354190,2019,"Brokerage Segment
 The",68.0
 354190,2019,"Risk Management Segment
@@ -191,16 +424,114 @@ Our",13.0
 The",87.0
 354190,2025,"Risk Management
 The",13.0
+354950,2012,Private,22.0
+354950,2013,Private,23.0
+354950,2014,Private,23.0
+354950,2015,Private,23.0
+354950,2016,Private,23.0
+354950,2017,PLCC,23.0
+354950,2018,PLCC,23.0
 354950,2019,PLCC,23.0
+718877,2012,"Call of Duty, Diablo, Skylanders and World of Warcraft-",83.0
+718877,2013,"Call of Duty, Skylanders and World of Warcraft-",80.0
+718877,2014,"Call of Duty, World of Warcraft",67.0
+718877,2016,For,13.0
+718877,2016,"Call of Duty, Candy Crush, World of Warcraft",69.0
+718877,2016,"Call of Duty, World of Warcraft, Destiny",75.0
+718877,2016,"Call of Duty, World of Warcraft, Skylanders",75.0
+718877,2017,For,13.0
+718877,2017,"Call of Duty, World of Warcraft, Destiny",75.0
+718877,2017,"Call of Duty, Candy Crush, World of Warcraft",66.0
+718877,2018,For,13.0
+718877,2018,"Call of Duty, Candy Crush",58.0
 718877,2019,"Call of Duty, Candy Crush",67.0
 718877,2019,"Call of Duty, Candy Crush, World of Warcraft",66.0
 718877,2020,"Call of Duty, Candy Crush",76.0
 718877,2021,"Call of Duty, Candy Crush",82.0
 718877,2022,"Call of Duty, Warcraft",79.0
+721683,2012,North America Services,51.0
+721683,2012,International Services,22.0
+721683,2012,Merchant Services,27.0
+721683,2013,North America Services,46.0
+721683,2013,Merchant Services,25.0
+721683,2013,International Services,19.0
+721683,2013,NetSpend,10.0
+721683,2014,North America Services,45.0
+721683,2014,Merchant Services,21.0
+721683,2014,NetSpend,19.0
+721683,2014,International Services,15.0
+721683,2015,North America Services,47.0
+721683,2015,NetSpend,21.0
+721683,2015,Merchant Services,20.0
+721683,2015,International Services,12.0
+721683,2016,Merchant Services,44.0
+721683,2016,North America Services,32.0
+721683,2016,Netspend,16.0
+721683,2016,International Services,8.0
+721683,2017,Merchant Solutions,49.0
+721683,2017,Issuer Solutions,36.0
+721683,2017,Netspend,15.0
+721683,2018,Issuer Solutions,46.0
+721683,2018,Merchant Solutions,34.0
+721683,2018,Consumer Solutions,20.0
+746515,2015,North Asia,39.0
+746515,2016,North Asia,37.0
+746515,2017,North Asia,37.0
+746515,2018,North Asia,35.0
 746515,2019,North Asia,31.0
 746515,2020,North Asia,38.0
 746515,2021,North Asia,39.0
+768251,2012,"Arrow Electronics, Inc.",40.0
+768251,2012,"Macnica, Inc.",21.0
+768251,2012,"Toronto and Turin.
+Huawei Technologies Co., Ltd.",16.0
+768251,2012,"Huawei Technologies Co., Ltd.",16.0
+768251,2013,"Arrow Electronics, Inc.",41.0
+768251,2013,"Macnica, Inc.",23.0
+768251,2013,"Toronto and Turin.
+Huawei Technologies Co., Ltd.",11.0
+768251,2013,"Huawei Technologies Co., Ltd.",11.0
+768251,2014,"Arrow Electronics, Inc.",39.0
+768251,2014,"Macnica, Inc.",22.0
+768251,2014,"Asia.
+Huawei Technologies Co., Ltd.",10.0
+768251,2014,LM Ericsson Telephone Company,10.0
+768251,2014,"Japan and EMEA.
+Huawei Technologies Co., Ltd.",10.0
+769397,2012,Platform Solutions and Emerging Business,37.0
+769397,2012,"Architecture, Engineering and Construction",30.0
+769397,2012,Manufacturing,25.0
+769397,2012,Media and Entertainment,8.0
+769397,2012,Flagship,56.0
+769397,2012,Max.,30.0
+769397,2012,Infrastructure Design Suites and AutoCAD Design Suites.,15.0
+769397,2012,Tech Data,21.0
+769397,2013,Platform Solutions and Emerging Business,35.0
+769397,2013,"Architecture, Engineering and Construction",32.0
+769397,2013,Manufacturing,25.0
+769397,2013,Media and Entertainment,8.0
+769397,2013,Flagship,51.0
+769397,2013,Max.,34.0
+769397,2013,Infrastructure Design Suites and AutoCAD Design Suites.,14.0
+769397,2014,"Architecture, Engineering",35.0
+769397,2014,Platform Solutions and Emerging Business,32.0
+769397,2014,Manufacturing,27.0
+769397,2014,Media and Entertainment,6.0
+769397,2014,Flagship,48.0
+769397,2014,Maya.,36.0
+769397,2014,AutoCAD Design Suites.,16.0
+769397,2015,"Architecture, Engineering",38.0
+769397,2015,Manufacturing,29.0
+769397,2015,Form,27.0
+769397,2015,Media and Entertainment,6.0
+769397,2015,Flagship,45.0
+769397,2015,Max.,37.0
+769397,2015,AutoCAD Design Suites.,18.0
+769397,2015,Tech Data,25.0
 769397,2020,Tech Data Corporation,37.0
+796343,2014,For,11.0
+805022,2016,BBH,29.0
+805022,2018,BBH,25.0
 812074,2025,Europe and Americas,10.0
 814453,2020,Walmart Inc.,15.0
 814453,2020,U.S.,33.0
@@ -211,14 +542,29 @@ The",13.0
 814453,2022,U.S.,35.0
 814453,2023,Amazon,13.0
 814453,2023,U.S.,37.0
+816761,2012,For,16.0
+816761,2013,For,16.0
+816761,2014,For,13.0
+816761,2015,For,14.0
+816761,2016,For,15.0
+818479,2017,U.S.,65.0
+818479,2017,For,15.0
+818479,2017,"Patterson Companies, Inc.",12.0
+818479,2017,"Henry Schein, Inc.",11.0
 818479,2018,December,12.0
 818479,2018,Henry Schein.,15.0
 818479,2019,For,10.0
 818479,2020,For,10.0
-820313,2019,Company,12.0
-820313,2020,Company,11.0
 820313,2021,December,11.0
+832101,2012,Health & Science Technologies,35.0
 832988,2025,E-commerce,21.8
+842162,2012,Net,11.0
+842162,2013,Net,11.0
+842162,2014,Europe. Net,10.0
+842162,2015,Europe. Net,12.0
+842162,2016,Net,12.0
+842162,2017,Net,12.0
+842162,2018,Net,11.0
 842162,2019,Net,7.0
 842162,2020,Net,8.0
 842162,2021,Net,8.0
@@ -229,41 +575,160 @@ The",13.0
 842162,2024,Net,8.0
 842162,2025,General Motors,22.0
 842162,2025,Net,9.0
-865752,2019,"Coca-Cola Consolidated, Inc.",13.0
-865752,2020,Coca-Cola European Partners,10.0
 865752,2024,"Reyes Holdings, LLC",9.0
 865752,2025,"Coca-Cola Consolidated, Inc.",10.0
+877212,2014,Enterprise,44.0
+877212,2015,December,44.0
+877212,2016,December,45.0
+877212,2017,December,57.3
+877890,2012,Although,16.0
+877890,2012,International,45.3
+877890,2012,"International Revenues
+International",45.3
+877890,2013,Although,14.0
+877890,2013,International,45.4
+877890,2013,"International Revenues
+International",45.4
+877890,2014,Although,13.0
+877890,2014,International,45.2
+877890,2014,"International Revenues
+International",45.2
+877890,2015,"International Revenues
+International",43.1
+877890,2016,International,40.7
+877890,2016,"International Revenues
+International",40.7
+877890,2017,International,46.3
+877890,2017,"International Revenues
+International",46.3
+877890,2018,International,47.0
+877890,2018,"International Revenues
+International",47.0
 877890,2019,International,48.2
 877890,2020,International,50.5
 877890,2021,International,49.7
-874766,2019,For,5.0
 878927,2021,United States and North America. In,5.4
-884887,2019,Passenger,72.0
-884887,2019,Onboard,28.0
-884887,2020,Passenger,68.0
-884887,2020,Onboard,32.0
+880266,2012,Tractors,59.0
+880266,2012,Combines,6.0
+880266,2012,Application,5.0
+880266,2012,Hay,10.0
+880266,2012,Grain,7.0
+880266,2012,Replacement,13.0
+880266,2013,Tractors,60.0
+880266,2013,Combines,6.0
+880266,2013,Application,5.0
+880266,2013,Hay,9.0
+880266,2013,Grain,7.0
+880266,2013,Replacement,13.0
+883569,2017,Wearables,11.0
+884887,2012,Passenger,73.0
+884887,2012,Onboard,27.0
+884887,2013,Passenger,72.0
+884887,2013,Onboard,28.0
 884887,2025,Passenger,70.0
 884887,2025,Onboard,30.0
-885590,2019,U.S. and Puerto Rico,60.0
-885590,2020,U.S. and Puerto Rico,60.0
+886835,2012,"EOG Resources, Inc.",13.0
+886835,2015,"However, EOG Resources, Inc.",10.0
+886835,2016,Anadarko Petroleum Corporation,11.0
+886835,2017,Most,30.0
 885590,2021,U.S. and Puerto Rico,6.0
 885590,2022,U.S. and Puerto Rico,5.0
 885590,2023,U.S. and Puerto Rico,5.0
 885590,2024,U.S. and Puerto Rico,5.0
 885590,2025,U.S.,5.0
+892553,2012,"K.
+Energy and Chemicals Segment
+Our",32.0
+892553,2012,"Shaw Group, CTCI, Samsung, Uhde and KBR.",47.0
+892553,2012,"Rocky Mountains.
+BioMedical Segment
+The BioMedical",21.0
+892553,2012,"Foreign Operations
+During",29.9
+892553,2013,"K.
+Energy & Chemicals Segment
+Our",27.0
+892553,2013,"Distribution and Storage Segment
+Through",50.0
+892553,2013,"Rocky Mountains.
+BioMedical Segment
+The BioMedical",23.0
+892553,2013,"Foreign Operations
+During",34.4
+892553,2014,"Foreign Operations
+During",31.0
+892553,2015,"Foreign Operations
+During",27.0
+892553,2016,"Foreign Operations
+During",32.0
+892553,2017,"Foreign Operations
+During",31.0
+892553,2018,"Foreign Operations
+During",44.0
+892553,2019,"Foreign Operations
+During",47.0
 892553,2020,"Asia, Australia, India, Europe",51.0
 892553,2021,"Asia, Australia, India, Europe",56.0
 892553,2022,"Asia, Australia, India, Europe",42.0
+893949,2014,Administrative,7.0
+893949,2015,Administrative,8.0
+893949,2016,Administrative,8.5
+893949,2017,Administrative,9.0
+893949,2018,Administrative,10.0
+893949,2020,Administrative,12.5
 893949,2021,Administrative,12.6
 893949,2022,Administrative,13.0
 893949,2023,Administrative,14.0
 893949,2024,Administrative,14.0
 893949,2025,Administrative,14.0
+895447,2014,"Nike, Inc. and Skechers USA, Inc.",40.0
+895447,2014,"Nike, Inc.",29.0
+895447,2015,"Nike, Inc. and Skechers USA, Inc.",43.0
+895447,2015,"Nike, Inc.",31.0
 895447,2016,"Nike, Inc. and Skechers USA, Inc.",45.0
 895447,2016,"Nike, Inc.",33.0
+895447,2017,"Nike, Inc. and Skechers USA, Inc.",46.0
+895447,2017,"Skechers USA, Inc.",11.0
+895447,2018,"Nike, Inc. and Skechers USA, Inc.",43.0
+895447,2018,"Skechers USA, Inc.",11.0
+895447,2019,"Nike, Inc. and Skechers USA, Inc.",41.0
+895447,2019,"Skechers USA, Inc.",11.0
 895447,2020,"Nike, Inc. and Skechers USA, Inc.",43.0
 895447,2020,"Skechers USA, Inc.",10.0
 895447,2021,"Nike, Inc. and Skechers USA, Inc.",39.0
+910638,2018,For,13.0
+912463,2012,Asia. In,10.9
+912463,2013,Middle East. In,35.1
+912463,2013,Asia. In,11.4
+912463,2013,November. In,7.0
+912463,2014,Middle East. In,34.1
+912463,2014,Asia. In,11.6
+912463,2014,November. In,7.0
+912463,2015,Middle East. In,33.0
+912463,2015,Asia. In,11.0
+912463,2015,November. In,6.8
+912615,2012,"World Co., Ltd. Free People",5.3
+912615,2012,Free People,5.3
+912615,2013,Free People,7.7
+912615,2013,"City, Los Angeles, Chicago, London and Tokyo.",5.8
+912615,2013,United States. Free People,7.7
+912615,2013,"World Co., Ltd. Free People",5.8
+912615,2014,Free People,9.2
+912615,2014,"City, Los Angeles, Chicago, London and Tokyo.",6.8
+912615,2014,United States. Free People,9.2
+912615,2014,Retail,93.2
+912615,2015,Free People,10.1
+912615,2015,"York City, Los Angeles, Chicago and London.",7.6
+912615,2015,Retail,93.2
+912615,2016,Free People,10.6
+912615,2016,"Los Angeles, Chicago and New York City.",8.1
+912615,2016,Retail,92.4
+912615,2017,Free People,11.3
+912615,2017,"Los Angeles, Chicago and New York City.",8.7
+912615,2017,Retail,91.9
+912615,2018,"Los Angeles, Chicago and New York City.",8.8
+912615,2018,Asia. Free People,11.6
+912615,2018,Retail,91.3
 912615,2019,"York City, Los Angeles, Chicago and London.",8.2
 912615,2019,Free People,12.5
 912615,2019,Retail,91.6
@@ -284,13 +749,65 @@ The",13.0
 912615,2024,Free People,20.7
 912615,2024,Middle East. Urban Outfitters,14.3
 912615,2024,European Retail,7.9
+916076,2018,"Texas, Colorado, North Carolina, Georgia",72.0
 916076,2019,"Texas, Colorado, North Carolina, Georgia",72.0
-929008,2019,Industrial. Sales,36.0
-929008,2019,Construction. Sales,33.0
-929008,2019,Utility. Sales,16.0
-929008,2019,"Commercial, Institutional and Government. Sales",15.0
+921082,2012,Federal Government,7.0
+922621,2012,Property,80.0
+922621,2012,Net,18.0
+922621,2013,Property,77.0
+922621,2013,Net,21.0
+922621,2014,Property,86.0
+922621,2014,Net,12.0
+923796,2020,Executive Order. For,12.0
+923796,2020,For,13.0
+929008,2012,Industrial. Sales,44.0
+929008,2012,Construction. Sales,32.0
+929008,2012,Utility. Sales,12.0
+929008,2013,Industrial. Sales,43.0
+929008,2013,Construction. Sales,32.0
+929008,2013,Utility. Sales,13.0
+929008,2014,Industrial. Sales,42.0
+929008,2014,Construction. Sales,31.0
+929008,2014,Utility. Sales,14.0
+929008,2014,"Commercial, Institutional and Governmental. Sales",13.0
+929008,2015,Industrial. Sales,39.0
+929008,2015,Construction. Sales,32.0
+929008,2015,Utility. Sales,15.0
+929008,2015,"Commercial, Institutional and Governmental. Sales",14.0
+929008,2016,Industrial. Sales,36.0
+929008,2016,Construction. Sales,34.0
+929008,2016,Utility. Sales,16.0
+929008,2017,Industrial. Sales,37.0
+929008,2017,Construction. Sales,33.0
+929008,2017,Utility. Sales,16.0
+929008,2017,"Commercial, Institutional and Government. Sales",14.0
+929008,2018,Industrial. Sales,36.0
+929008,2018,Construction. Sales,33.0
+929008,2018,Utility. Sales,16.0
+929008,2018,"Commercial, Institutional and Government. Sales",15.0
+935494,2018,U.S.,63.0
 935494,2019,U.S.,63.0
 935494,2020,U.S.,63.0
+943452,2012,For,16.0
+943452,2013,For,15.0
+943452,2014,For,17.0
+1000180,2013,"Samsung Electronics Co., Ltd.",10.0
+1018963,2012,U.S.-based,26.0
+1018963,2013,U.S.-based,29.0
+1018963,2014,U.S.-based,28.0
+1018963,2015,U.S.-based,33.0
+1018963,2016,U.S.-based,31.0
+1018963,2017,U.S.-based,31.0
+1018963,2018,U.S.-based,32.0
+1021561,2012,Japan,23.0
+1021561,2013,Mainland China,32.0
+1022671,2016,Steel,9.0
+1022671,2017,North America. Our,15.0
+1022671,2017,Steel,72.0
+1022671,2017,Metals,15.0
+1022671,2018,North America. Our,13.0
+1022671,2018,Steel,75.0
+1022671,2018,Metals,13.0
 1022671,2020,"Sinton, Texas. Our",11.0
 1022671,2020,Steel,9.0
 1022671,2020,Metals,11.0
@@ -299,13 +816,20 @@ The",13.0
 1022671,2024,Metals,11.0
 1022671,2025,North America. Our,11.0
 1022671,2025,Metals,11.0
+1037646,2012,Service,21.0
+1037646,2013,Service,22.0
+1037646,2014,Service,22.0
+1037646,2015,Service,22.0
+1037646,2016,Service,22.0
+1037646,2017,Service,22.0
+1037646,2018,Service,22.0
+1037646,2019,Service,22.0
 1037646,2020,Service,22.0
 1037646,2021,Service,20.0
 1037646,2022,Service,20.0
 1037646,2023,Service,23.0
 1037646,2024,Service,24.0
 1037646,2025,Service,25.0
-1042893,2019,Chevron,14.0
 1042893,2021,Chevron,12.0
 1042893,2022,Chevron Corporation,10.0
 1042893,2022,Chevron,12.0
@@ -313,7 +837,37 @@ The",13.0
 1042893,2023,Chevron Corporation,11.0
 1042893,2023,Chevron,10.0
 1042893,2023,Company,12.0
+1043604,2013,"Verizon Communications, Inc.",10.3
+1043604,2014,"Verizon Communications, Inc.",10.3
+1045810,2014,"Concentration of Revenue
+Revenue",75.0
+1045810,2015,ASUSTeK Computer Inc.,11.0
+1045810,2015,"Concentration of Revenue
+Revenue",79.0
+1045810,2016,ASUSTeK Computer Inc.,12.0
+1045810,2018,"Concentration of Revenue
+Revenue",87.0
 1045810,2019,Dell Technologies Inc.,11.0
+1047122,2012,U.S. Government,73.0
+1047122,2012,U.S.,26.0
+1047122,2013,U.S. Government,72.0
+1047122,2013,U.S.,27.0
+1047122,2014,"QDR.
+U.S. Government",70.0
+1047122,2014,U.S.,29.0
+1047122,2015,"Business Environment
+Domestic Considerations
+U.S.",68.0
+1047122,2015,U.S.,31.0
+1047122,2016,"Business Environment
+Domestic Considerations
+U.S.",67.0
+1047122,2016,U.S.,31.0
+1047122,2017,"K.
+Business Environment
+Domestic Considerations
+U.S.",67.0
+1047122,2017,U.S.,32.0
 1047122,2018,"Business Environment
 Domestic Considerations
 U.S.",68.0
@@ -323,6 +877,9 @@ Business Environment
 Domestic Considerations
 U.S.",69.0
 1047122,2019,U.S.,29.0
+1051470,2012,"Verizon Wireless, AT&T, Sprint and T-Mobile",72.0
+1050915,2012,For,11.0
+1050915,2013,December,11.0
 1050915,2019,For,34.0
 1050915,2020,For,5.0
 1050915,2021,For,7.0
@@ -330,7 +887,76 @@ U.S.",69.0
 1050915,2023,For,6.0
 1050915,2024,For,6.0
 1050915,2025,For,8.0
+1053112,2012,"Telecommunications Services
+Our Telecommunications Services",94.0
+1053112,2012,"Superstorm Sandy.
+Our",52.0
+1053112,2012,Lightpath,5.0
+1053112,2012,"Other
+Our Other",6.0
+1053112,2013,"Cable
+Our Cable",89.0
+1053112,2013,"Lightpath
+Lightpath",5.0
+1053112,2013,"Other
+Our Other",6.0
+1053112,2014,"Cable
+Our Cable",90.0
+1053112,2014,"Lightpath
+Lightpath",5.0
+1053112,2014,"Other
+Our Other",5.0
+1053112,2015,"Cable
+Our Cable",90.0
+1053112,2015,"Lightpath
+Lightpath",5.0
+1053112,2015,"Other
+Our Other",5.0
 1058090,2020,Digital,46.2
+1060391,2016,OCC,5.0
+1060391,2017,OCC,5.0
+1060822,2012,U.S.,12.9
+1060822,2013,U.S.,11.6
+1060822,2014,OshKosh,11.5
+1061219,2014,Shell Oil Company,8.5
+1061219,2015,Shell Oil Company,7.4
+1061219,2016,Vitol Holding B.V.,9.9
+1061219,2017,Vitol Holding B.V.,11.2
+1065280,2017,International,44.0
+1070985,2012,ICE,12.0
+1070985,2012,Federal,43.0
+1070985,2013,ICE,12.0
+1070985,2013,Federal,44.0
+1086222,2012,Resellers,22.0
+1086222,2013,For,21.0
+1086222,2014,For,25.0
+1086222,2015,For,26.0
+1097864,2012,"Corp
+Landis & GYR AG
+British Aerospace",55.0
+1097864,2012,Distributors Sales,38.0
+1097864,2012,Electronic Manufacturing Service Providers Direct,7.0
+1097864,2013,"Collins
+St. Jude Medical
+Seagate Technology",48.0
+1097864,2013,Distributors Sales,44.0
+1097864,2013,Electronic Manufacturing Service Providers Direct,8.0
+1097864,2014,"Seagate Technology
+Whirlpool Corp
+Valeo
+Rockwell",42.0
+1097864,2014,Distributors Sales,50.0
+1097864,2014,Electronic Manufacturing Service Providers Direct,8.0
+1097864,2016,OEMs Direct,38.0
+1097864,2016,Distributors Sales,56.0
+1097864,2016,Electronic Manufacturing Service Providers Direct,6.0
+1097864,2017,OEMs Direct,34.0
+1097864,2017,Distributors Sales,60.0
+1097864,2017,Electronic Manufacturing Service Providers Direct,6.0
+1097864,2018,"Networking and Wireless.
+OEMs Direct",34.0
+1097864,2018,Distributors Sales,60.0
+1097864,2018,Electronic Manufacturing Service Providers Direct,6.0
 1097864,2019,"Networking and Wireless.
 Distributors Sales",57.0
 1097864,2019,OEMs Sales,36.0
@@ -352,14 +978,58 @@ Sales",42.0
 Sales",52.0
 1097864,2023,"Direct Customers
 Sales",48.0
+1100962,2013,AMS,19.0
+1103982,2012,Also,24.1
+1111335,2013,"Additionally, Ford",28.0
+1111335,2014,"Additionally, Ford",27.0
+1121484,2017,Halliburton Company,16.0
 1121484,2020,Halliburton Company,10.0
 1121788,2021,Amazon,10.0
-1124610,2022,Dell,14.0
 1124198,2019,"Significant Clients
 During",14.0
 1124198,2024,U.S.,16.0
 1124198,2025,U.S.,17.0
-1124804,2020,For,12.0
+1124610,2017,Hybrid Cloud Computing,8.0
+1124610,2022,Dell,14.0
+1126975,2016,"GENERAL BUSINESS INFORMATION
+Major Customers
+One",12.0
+1128928,2012,"Labor Day.
+Customers
+Our",45.1
+1128928,2013,"Labor Day.
+Customers
+Our",43.5
+1128928,2014,"Labor Day.
+Customers
+Our",43.9
+1128928,2015,"Customers
+Our",46.8
+1128928,2016,"Customers
+Our",46.8
+1128928,2017,"Customers
+Our",48.5
+1128928,2018,"Customers
+Our",50.3
+1128928,2019,"Customers
+Our",51.0
+1131096,2012,Business,97.0
+1131096,2014,Business,95.0
+1196501,2015,For,22.3
+1320695,2012,For,55.2
+1320695,2013,For,52.7
+1320695,2014,For,54.0
+1320695,2015,For,55.2
+1320695,2016,For,57.7
+1320695,2017,For,60.6
+1320695,2017,Costco,10.3
+1320695,2018,For,59.0
+1320695,2018,Costco Wholesale Corporation,10.3
+1320695,2019,For,57.6
+1320695,2020,For,58.5
+1324404,2016,CHS,12.0
+1324404,2017,CHS,11.0
+1324404,2018,CHS,14.0
 1324404,2019,CHS,15.0
 1324404,2020,CHS,13.0
 1324404,2021,CHS,14.0
@@ -367,6 +1037,11 @@ During",14.0
 1324404,2023,CHS,13.0
 1324404,2024,CHS,12.0
 1324404,2025,CHS,13.0
+1327811,2012,Subscription,70.0
+1327811,2015,Subscription,80.0
+1327811,2016,Subscription,82.0
+1327811,2017,Subscription,83.0
+1327811,2018,Subscription,85.0
 1327811,2019,Subscription,85.0
 1327811,2020,Subscription,88.0
 1327811,2021,Subscription,88.0
@@ -374,15 +1049,91 @@ During",14.0
 1327811,2023,Subscription,91.0
 1327811,2024,Subscription,91.0
 1327811,2025,Subscription,92.0
-1331875,2020,IMOs. During,88.0
 1331875,2021,IMOs. During,93.0
+1357204,2012,Rental,15.0
+1357204,2013,Rental,13.0
+1357204,2014,Rental,13.0
+1357204,2015,Rental,12.0
+1357204,2016,Rental,12.0
+1357204,2017,Rental,12.0
+1357204,2018,Additionally,37.0
+1357204,2018,Rental,8.0
 1357204,2019,Additionally,36.0
 1357204,2019,Rental,9.0
+1363851,2012,"HealthSpring, Inc.",31.0
+1363851,2013,December,23.0
+1363851,2014,December,34.0
+1359841,2012,Target,18.0
+1359841,2012,Kohl,11.0
+1359841,2012,Wal-Mart,20.0
+1359841,2012,Wal-Mart. Our,28.0
+1357615,2012,United States,73.0
+1357615,2013,U.S.,66.0
+1357615,2014,U.S.,63.0
+1364885,2013,Supply Agreement,70.0
+1390844,2012,For,52.0
+1390844,2012,Volvo,10.0
+1390844,2013,Volvo,10.0
+1390844,2013,For,52.0
+1390844,2014,Volvo,10.0
+1397187,2012,North America. This,16.1
+1397187,2012,Corporate-owned,80.0
+1397187,2012,Other,6.0
+1397187,2013,Corporate-owned,77.3
+1397187,2013,Other,6.2
+1397187,2014,"Other Channels
+Other",7.1
+1397187,2014,Corporate-owned,75.0
+1397187,2015,"Other Channels
+Other",6.9
+1397187,2015,Company-operated,73.6
+1397187,2016,"Other Channels
+Other",8.0
+1397187,2017,"Other Channels
+Other",8.9
+1397187,2018,"Other Channels
+Other",9.2
 1397187,2019,"Other Channels
 Other",8.6
+1408198,2018,December,11.9
+1408198,2019,December,11.5
+1408198,2020,December,11.0
+1452575,2014,Asia,52.0
+1452575,2014,Latin America,20.0
+1452575,2014,North America,28.0
+1452575,2015,Asia,50.0
+1452575,2015,Latin America,19.0
+1452575,2016,Asia,50.0
+1452575,2016,Latin America,19.0
+1452575,2016,North America,31.0
+1470215,2012,"Data, Surveys and Technology.
+The Talent and Rewards",17.0
+1470215,2013,"Data, Surveys and Technology.
+The Talent and Rewards",17.0
+1474735,2012,Total,6.0
+1474735,2013,Total,7.0
+1474735,2014,Total,8.0
 1474735,2021,Total,12.0
 1474735,2022,Total,15.0
 1474735,2025,Total,13.0
+1477294,2017,"China.
+Performance Sensing Business
+Overview
+Our",74.0
+1477294,2017,"Sensing Solutions Business
+Overview
+Our Sensing",26.0
+1477294,2018,"China.
+Performance Sensing Segment
+Overview
+Performance",75.0
+1477294,2018,"Sensing Solutions Segment
+Overview
+Sensing Solutions",25.0
+1477294,2019,"Performance Sensing and Sensing Solutions.
+Performance Sensing",74.0
+1477294,2019,"Sensing Solutions
+Sensing Solutions",26.0
 1477294,2020,Performance Sensing,73.0
 1477294,2020,"Sensing Solutions
 Sensing Solutions",27.0
@@ -409,8 +1160,34 @@ The Automotive",57.0
 Industrials",21.3
 1477294,2025,"Commercial Equipment
 The Aerospace, Defense",21.7
-1486159,2019,For,16.0
 1498828,2020,Retail Retail,8.2
+1514991,2012,"National Networks
+In",93.0
+1514991,2013,DIRECTV,10.0
+1514991,2013,"National Networks
+In",93.0
+1514991,2014,"Cablevision.
+National Networks
+In",80.0
+1514991,2014,"AMC Networks International and IFC Films.
+In",20.0
+1514991,2015,"National Networks
+In",83.0
+1514991,2015,"AMC Networks International and IFC Films.
+In",17.0
+1514991,2016,"National Networks
+In",84.0
+1514991,2017,"National Networks
+In",84.0
+1514991,2018,"National Networks
+In",81.0
+1520262,2014,VIVITROL. Revenues,74.0
+1520262,2015,ARISTADA. Revenues,88.0
+1520262,2016,ARISTADA. Revenues,92.0
+1520262,2017,BYDUREON. Revenues,91.0
+1520262,2018,FAMPYRA. Revenues,80.0
+1521332,2017,European,32.0
+1521332,2018,European,32.0
 1521332,2019,European,33.0
 1521332,2020,OEM,69.0
 1521332,2020,European,34.0
@@ -418,7 +1195,28 @@ The Aerospace, Defense",21.7
 1521332,2023,European,34.0
 1521332,2024,European,33.0
 1521332,2025,European,32.0
+1545158,2012,"United States and Canada.
+Our",42.0
+1545158,2013,"United States and Canada.
+Our",43.0
+1545158,2013,"Wal-Mart Stores, Inc.",26.0
+1545158,2014,"United States and Canada.
+Our",42.0
+1545158,2014,"Wal-Mart Stores, Inc.",26.0
+1526520,2014,"Other Segment
+Our Other",9.0
+1526520,2015,"Other Segment
+Our Other",15.0
 1526520,2024,Expedia,22.0
+1555365,2012,"Wal-Mart Stores, Inc.",18.0
+1555365,2013,"Wal-Mart Stores, Inc.",17.5
+1555280,2012,U.S.,59.0
+1555280,2013,Operations,58.0
+1555280,2014,Operations,57.0
+1555280,2015,Operations,51.0
+1555280,2016,Operations,49.0
+1555280,2017,Operations,50.0
+1555280,2018,Operations,50.0
 1555280,2019,U.S.,48.0
 1555280,2020,U.S.,46.0
 1555280,2021,U.S.,47.0
@@ -426,5 +1224,7 @@ The Aerospace, Defense",21.7
 1555280,2023,U.S.,46.0
 1555280,2024,U.S.,44.0
 1555280,2025,U.S.,45.0
+1571949,2018,"EU, Canada and Singapore.
+The Trading and Clearing",49.0
 1571949,2019,"EU, Canada and Singapore.
 The Trading and Clearing",49.0

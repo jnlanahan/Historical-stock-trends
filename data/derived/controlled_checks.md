@@ -4,6 +4,6 @@ Logit of the outcome on 'signal happened' plus current loss, ROA, log risk-facto
 
 | check | n | odds ratio | p |
 |---|---|---|---|
-| Risk factor switched from 'could' to 'did' -> net loss next year | 2509 | 1.06 | 0.679 |
-| Risk factor switched from 'could' to 'did' -> restructuring 8-K | 3075 | 2.14 | 0.000 |
-| Metric dropped from MD&A -> severe event | 8858 | 0.90 | 0.444 |
+| Risk factor switched from 'could' to 'did' -> net loss next year | 6588 | 1.08 | 0.395 |
+| Risk factor switched from 'could' to 'did' -> restructuring 8-K | 6852 | 1.45 | 0.002 |
+| Metric dropped from MD&A -> severe event | 7644 | 0.86 | 0.137 |
