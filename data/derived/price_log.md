@@ -1,13 +1,15 @@
-# Stock prices 2026-12-10
+# Stock prices 2026-12-11
 
-- Companies matched to a ticker: 814 of 857
-- Matched from the ticker in an old 10-K (no ticker today): 252
-- Fetched this run: 150
-- Companies with a price file: 349
-- Still to fetch: 465
+- Companies matched to a ticker: 813 of 857
+- Stock listings to fetch (some companies have two): 836
+- Listings found from the ticker in an old 10-K: 277
+- Fetched this run: 200
+- Listings with a price file: 545
+- Still to fetch: 291
 - Stopped by the price service: Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.
-- Annual reports with a 12-month return: 3840 of 10057
-- Of those, stock stopped trading within the 12 months: 64
+- Companies with returns: 490
+- Annual reports with a 12-month return: 5388 of 10057
+- Of those, stock stopped trading within the 12 months: 107
 
 ## Companies with no ticker match
 
@@ -21,6 +23,7 @@
 - TOTAL SYSTEM SERVICES INC
 - CONTINENTAL RESOURCES, INC
 - BIG LOTS, INC.
+- EQUITY COMMONWEALTH
 - PLUM CREEK TIMBER CO INC
 - COTERRA ENERGY INC.
 - XL GROUP LTD
