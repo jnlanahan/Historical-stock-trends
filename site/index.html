@@ -215,6 +215,55 @@ const scoreChip = t => rank(t) === 0 ? '<span class="chip ok">✓ Real warning s
   : rank(t) === 1 ? '<span class="chip">~ Goes with trouble, but current profits may explain it</span>'
   : t.fdr ? '<span class="chip">↺ Opposite of what was expected</span>' : '<span class="chip">✕ No clear link</span>';
 
+let pathKey = "item1a_new_sentence_share";
+const AFTERWARDS = {fwd_loss:"The company lost money the next year", ev_severe:"Serious trouble followed within a year",
+  ev_2_05:"Layoffs or closures followed within a year", ev_2_06:"A big write-down followed within a year"};
+const signed = (v, d=0) => (v > 0 ? "+" : v < 0 ? "−" : "") + Math.abs(v*100).toFixed(d) + "%";
+
+/* Two lines: average stock return minus the market, from 12 months before the report to 12 months after. */
+function pathChart(p, names){
+  const w = 720, h = 330, m = {l:46, r:126, t:30, b:38}, pw = w-m.l-m.r, ph = h-m.t-m.b;
+  const all = p.hi.concat(p.lo), top = niceMax(Math.max(0.01, ...all)), bot = -niceMax(Math.max(0.01, ...all.map(v => -v)));
+  const x = i => m.l + pw*i/24, y = v => m.t + ph*(top-v)/(top-bot);
+  const when = i => i < 12 ? `${12-i} month${i===11?"":"s"} before the report` : i === 12 ? "Day before the report" : `${i-12} month${i===13?"":"s"} after the report`;
+  let out = `<svg viewBox="0 0 ${w} ${h}" role="img" aria-label="Stock return compared with the market, before and after the annual report">`;
+  [bot, bot/2, 0, top/2, top].forEach(v => out += `<line class="${v===0?"zero":"grid"}" x1="${m.l}" x2="${m.l+pw}" y1="${y(v)}" y2="${y(v)}"/><text x="${m.l-8}" y="${y(v)+4}" text-anchor="end">${signed(v)}</text>`);
+  [[0,"12 months before"],[6,"6 before"],[12,"Report"],[18,"6 after"],[24,"12 months after"]].forEach(([i,t]) => out += `<text x="${x(i)}" y="${h-12}" text-anchor="middle">${t}</text>`);
+  for(let i = 0; i < 25; i++) out += `<g class="row" tabindex="0" ${tipAttr(`${when(i)}. ${names[0]}: ${signed(p.hi[i],1)}. ${names[1]}: ${signed(p.lo[i],1)}.`)}><rect class="hit" x="${x(i)-pw/48}" y="${m.t}" width="${pw/24}" height="${ph}"/></g>`;
+  out += `<g style="pointer-events:none"><line x1="${x(12)}" x2="${x(12)}" y1="${m.t-8}" y2="${m.t+ph}" stroke="var(--ink)" stroke-width="1"/>
+    <text class="val" x="${x(12)}" y="${m.t-14}" text-anchor="middle">Report published</text>`;
+  let yh = y(p.hi[24]), yl = y(p.lo[24]);
+  if(Math.abs(yh-yl) < 15){ const mid = (yh+yl)/2, up = yh <= yl ? -8 : 8; yh = mid+up; yl = mid-up; }
+  [[p.lo, "--base", names[1], yl], [p.hi, "--flag", names[0], yh]].forEach(([a, c, name, ly]) => out +=
+    `<polyline fill="none" stroke="var(${c})" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round" points="${a.map((v,i)=>`${x(i).toFixed(1)},${y(v).toFixed(1)}`).join(" ")}"/>
+     <circle cx="${x(12)}" cy="${y(a[12])}" r="4" fill="var(${c})" stroke="var(--surface)" stroke-width="2"/>
+     <circle cx="${x(24)}" cy="${y(a[24])}" r="4" fill="var(${c})" stroke="var(--surface)" stroke-width="2"/>
+     <text class="val" x="${x(24)+10}" y="${ly+4}">${esc(name)}</text>`);
+  return out + "</g></svg>";
+}
+
+function pathCard(){
+  const P = S.paths || {}, keys = Object.keys(P);
+  if(!keys.length) return "";
+  if(!P[pathKey]) pathKey = keys[0];
+  const p = P[pathKey], after = AFTERWARDS[pathKey], yesNo = (S.tests.find(t => t.s === pathKey) || {}).yesNo;
+  const names = after ? ["It happened", "It did not"] : yesNo ? ["Did this", "Did not"] : ["Did this most", "Did this least"];
+  const say = v => `${v < 0 ? "trailed" : "beat"} the market by ${Math.abs(v*100).toFixed(1)} points`;
+  const opt = k => `<option value="${k}" ${k===pathKey?"selected":""}>${esc(NAMES[k] || AFTERWARDS[k])}</option>`;
+  const signs = GROUPS.flatMap(g => g[1]).filter(k => P[k]), later = Object.keys(AFTERWARDS).filter(k => P[k]);
+  const month = i => i < 12 ? `${12-i} before` : i === 12 ? "Report" : `${i-12} after`;
+  return `<section class="card"><h2>What the stock did before and after the report</h2>
+    <p>Each line is the average stock, compared with the overall market, starting a year before the annual report came out. Pick a sign, or something that happened afterwards.</p>
+    <label for="path-key">Show companies where</label>
+    <select id="path-key"><optgroup label="A sign in the annual report">${signs.map(opt).join("")}</optgroup><optgroup label="What happened afterwards">${later.map(opt).join("")}</optgroup></select>
+    <p style="margin-top:12px"><b>Before the report:</b> over the prior year, the blue group ${say(p.hi[12])} (grey group: ${say(p.lo[12])}).
+      <b>After the report:</b> over the next year, the blue group ${say(p.hi[24]-p.hi[12])} (grey group: ${say(p.lo[24]-p.lo[12])}).</p>
+    ${legend(esc(names[0]) + ` (${num(p.nHi)} reports)`, esc(names[1]) + ` (${num(p.nLo)} reports)`)}
+    <div style="max-width:780px">${pathChart(p, names)}</div>
+    ${table(["Months from report", names[0], names[1]], p.hi.map((v,i) => [month(i), signed(v,1), signed(p.lo[i],1)]))}
+    <p class="small muted">Averages, so single companies vary widely. Only reports with two full years of prices around them are included.</p></section>`;
+}
+
 function shortAnswer(){
   const count = o => { const ts = S.tests.filter(t => t.o === o); return [ts.filter(t => rank(t) === 0).length, ts.length]; };
   const [loss, n] = count("fwd_loss"), [stock, ns] = count("xret_12m"), m = S.meta;
@@ -236,7 +285,7 @@ function overview(){
   const row = t => `<div class="answer"><div><b>${NAMES[t.s]}</b><br>${scoreChip(t)}</div>
     <div>${bar(t.yesNo ? "Yes" : "Most", t.hi, "--flag")}${bar(t.yesNo ? "No" : "Least", t.lo, "--base")}</div></div>`;
   const real = tests.filter(t => rank(t) === 0).length;
-  return coverageNote() + shortAnswer() + `
+  return coverageNote() + shortAnswer() + pathCard() + `
   <section class="card"><h2>Every sign, one by one</h2>
     <p>Each row is one thing a company can say or do in its annual report. Blue is the companies that did it, or did it most. Grey is the companies that did not, or did it least.</p>
     <label for="front-outcome">Compare against</label>
@@ -391,6 +440,7 @@ document.addEventListener("click", e => { const el = e.target.closest("[data-act
 document.addEventListener("keydown", e => { const el = e.target.closest("g[data-act]");
   if(el && (e.key === "Enter" || e.key === " ")){ e.preventDefault(); act(el); } });
 document.addEventListener("change", e => { if(e.target.id === "outcome"){ lab.o = e.target.value; render(); }
+  if(e.target.id === "path-key"){ pathKey = e.target.value; const y = scrollY; render(); scrollTo(0,y); }
   if(e.target.id === "front-outcome"){ front = e.target.value; const y = scrollY; render(); scrollTo(0,y); } });
 document.addEventListener("input", e => {
   if(e.target.id !== "search") return;
