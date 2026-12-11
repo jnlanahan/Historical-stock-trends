@@ -118,7 +118,8 @@ def fetch(ticker: str, start: str, end: str, token: str, deadline: float) -> str
                          params={"startDate": start, "endDate": end, "format": "csv"},
                          headers={"Authorization": f"Token {token}"})
         msg = r.text[:200].replace("\n", " ")
-        if r.status_code == 429 or "allocation" in msg:
+        # Tiingo reports its limits in the message, sometimes with a normal 200 status.
+        if r.status_code == 429 or "allocation" in msg or "run over" in msg:
             # An hourly limit clears by waiting; a daily or monthly one does not.
             if "hour" in msg.lower() and "month" not in msg.lower() and time.time() + 660 < deadline:
                 print(f"  hourly limit reached, waiting 10 minutes ({msg[:80]})", flush=True)
@@ -209,6 +210,9 @@ def main() -> None:
         for o in pd.read_csv(old).dropna(subset=["ticker"]).itertuples():
             if (DIR / f"{o.cik}.csv.gz").exists():
                 (DIR / f"{o.cik}.csv.gz").rename(_cache(o.cik, o.ticker, o.start))
+    for p in DIR.glob("*.csv.gz"):  # empty files left when a monthly limit was mistaken for "no prices"
+        if p.stat().st_size < 100:
+            p.unlink()
     tmap = ticker_map(sample, fy, listings())
     tmap.to_csv(config.DERIVED / "ticker_map.csv", index=False)
     matched = tmap[tmap.ticker.notna()]
@@ -237,7 +241,9 @@ def main() -> None:
             stop = str(e)
             continue
         new += 1
-        _cache(c.cik, c.ticker, c.start).write_bytes(gzip.compress((text or "").encode()))
+        if not text:  # nothing under this ticker; do not keep an empty file, so it is tried again
+            continue
+        _cache(c.cik, c.ticker, c.start).write_bytes(gzip.compress(text.encode()))
         if new % 25 == 0:
             print(f"  {new} listings fetched", flush=True)
         time.sleep(1)
@@ -253,8 +259,6 @@ def main() -> None:
         cal, m = mkt.index, mkt.values
         for c in have:
             text = gzip.decompress(_cache(c.cik, c.ticker, c.start).read_bytes()).decode()
-            if not text:
-                continue
             s = on_calendar(closes(text), cal)
             listed_to = int(cal.searchsorted(c.end, side="right")) - 1
             # Each 10-K is measured on the listing that was trading the day it was filed.
