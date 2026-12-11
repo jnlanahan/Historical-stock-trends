@@ -70,27 +70,42 @@ def filed_ticker(cik: int, accession: str) -> str | None:
 
 
 def ticker_map(sample: pd.DataFrame, fy: pd.DataFrame, listing: pd.DataFrame) -> pd.DataFrame:
+    """One row per stock listing that carried a company's shares. A company can
+    have more than one: new shares after a bankruptcy, or a changed ticker."""
+    trading_now = listing.endDate.max() - pd.Timedelta(days=7)
     rows = []
     for c in sample.itertuples():
         f = fy[fy.cik == c.cik].sort_values("acceptance")
         if f.empty:
             continue
-        first, last = f.iloc[0], f.iloc[-1]
-        current = str(c.tickers).split(",")[0].strip() if isinstance(c.tickers, str) else ""
-        found = None
-        for how, get in (("sec", lambda: current),
-                         ("first 10-K", lambda: filed_ticker(c.cik, first.accessionNumber)),
-                         ("last 10-K", lambda: filed_ticker(c.cik, last.accessionNumber))):
-            cand = get()
-            if not cand:
-                continue
-            hit = pick(listing, cand, first["day"])
-            if hit is None:
-                hit = pick(listing, cand, last["day"])
-            if hit is not None:
-                found = {"ticker": hit.ticker, "start": hit.startDate, "end": hit.endDate, "how": how}
+        segs = []
+        # Skip preferred-share tickers such as CTA-PB.
+        current = next((x.strip() for x in str(c.tickers).split(",") if "-P" not in x), "") if isinstance(c.tickers, str) else ""
+        # Today's ticker only counts for the listing trading today: the same letters
+        # on an older date can be another company (VAL was Valspar until 2017).
+        hit = pick(listing, current, trading_now) if current else None
+        if hit is not None:
+            segs.append({"ticker": hit.ticker, "start": hit.startDate, "end": hit.endDate, "how": "sec"})
+        # For 10-Ks no listing covers yet, use the ticker in the 10-K itself, which
+        # must have been trading on the day that 10-K was filed. Try the earliest
+        # such 10-K, then the latest; stop after two misses in a row.
+        tried, misses = set(), 0
+        while misses < 2 and len(tried) < 6:
+            todo = f[[not any(g["start"] <= d <= g["end"] for g in segs) for d in f["day"]]]
+            todo = todo[~todo.accessionNumber.isin(tried)]
+            if todo.empty:
                 break
-        rows.append({"cik": c.cik, "name": c.name, **(found or {"ticker": None})})
+            filing = todo.iloc[0 if misses == 0 else -1]
+            tried.add(filing["accessionNumber"])
+            cand = filed_ticker(c.cik, filing["accessionNumber"])
+            hit = pick(listing, cand, filing["day"]) if cand else None
+            if hit is None:
+                misses += 1
+                continue
+            misses = 0
+            segs.append({"ticker": hit.ticker, "start": hit.startDate, "end": hit.endDate,
+                         "how": f"10-K filed {filing['day']:%Y}"})
+        rows += [{"cik": c.cik, "name": c.name, **g} for g in segs] or [{"cik": c.cik, "name": c.name, "ticker": None}]
     return pd.DataFrame(rows)
 
 
@@ -157,8 +172,8 @@ def window_returns(s: np.ndarray, m: np.ndarray, cal: pd.DatetimeIndex, acceptan
     return out
 
 
-def _cache(name):
-    return DIR / f"{name}.csv.gz"
+def _cache(cik, ticker, start):
+    return DIR / f"{cik}_{ticker}_{pd.Timestamp(start):%Y%m%d}.csv.gz"
 
 
 def main() -> None:
@@ -175,23 +190,32 @@ def main() -> None:
     sample = pd.read_csv(config.DERIVED / "sample.csv")
     today = f"{pd.Timestamp.now(tz='UTC'):%Y-%m-%d}"
 
+    old = config.DERIVED / "ticker_map.csv"
+    if old.exists():  # price files were first named by company alone; add the listing they hold
+        for o in pd.read_csv(old).dropna(subset=["ticker"]).itertuples():
+            if (DIR / f"{o.cik}.csv.gz").exists():
+                (DIR / f"{o.cik}.csv.gz").rename(_cache(o.cik, o.ticker, o.start))
     tmap = ticker_map(sample, fy, listings())
     tmap.to_csv(config.DERIVED / "ticker_map.csv", index=False)
     matched = tmap[tmap.ticker.notna()]
     log = [f"# Stock prices {today}", "",
-           f"- Companies matched to a ticker: {len(matched)} of {len(tmap)}",
-           f"- Matched from the ticker in an old 10-K (no ticker today): {int((matched.how != 'sec').sum())}"]
+           f"- Companies matched to a ticker: {matched.cik.nunique()} of {tmap.cik.nunique()}",
+           f"- Stock listings to fetch (some companies have two): {len(matched)}",
+           f"- Listings found from the ticker in an old 10-K: {int((matched.how != 'sec').sum())}"]
 
     stop = None
-    if not _cache(MARKET).exists():
+    market = DIR / f"{MARKET}.csv.gz"
+    if not market.exists():
         try:
-            _cache(MARKET).write_bytes(gzip.compress(fetch(MARKET, START, today, token, deadline).encode()))
+            market.write_bytes(gzip.compress(fetch(MARKET, START, today, token, deadline).encode()))
         except Limit as e:
             stop = str(e)
     new = 0
-    order = matched.sample(frac=1, random_state=config.SAMPLE_SEED)
+    # A fixed random order of companies, so a part-finished download is a fair sample.
+    rank = {c: i for i, c in enumerate(pd.Series(sorted(matched.cik.unique())).sample(frac=1, random_state=config.SAMPLE_SEED))}
+    order = matched.assign(rank=matched.cik.map(rank)).sort_values(["rank", "start"])
     for c in order.itertuples():
-        if _cache(c.cik).exists() or stop or new >= max_new:
+        if _cache(c.cik, c.ticker, c.start).exists() or stop or new >= max_new:
             continue
         try:
             text = fetch(c.ticker, max(START, f"{c.start:%Y-%m-%d}"), f"{c.end:%Y-%m-%d}", token, deadline)
@@ -199,37 +223,40 @@ def main() -> None:
             stop = str(e)
             continue
         new += 1
-        _cache(c.cik).write_bytes(gzip.compress((text or "").encode()))
+        _cache(c.cik, c.ticker, c.start).write_bytes(gzip.compress((text or "").encode()))
         if new % 25 == 0:
-            print(f"  {new} companies fetched", flush=True)
+            print(f"  {new} listings fetched", flush=True)
         time.sleep(1)
-    have = [c for c in order.itertuples() if _cache(c.cik).exists()]
-    log += [f"- Fetched this run: {new}", f"- Companies with a price file: {len(have)}",
+    have = [c for c in order.itertuples() if _cache(c.cik, c.ticker, c.start).exists()]
+    log += [f"- Fetched this run: {new}", f"- Listings with a price file: {len(have)}",
             f"- Still to fetch: {len(matched) - len(have)}"]
     if stop:
         log.append(f"- Stopped by the price service: {stop}")
 
     rows = []
-    if _cache(MARKET).exists():
-        mkt = closes(gzip.decompress(_cache(MARKET).read_bytes()).decode())
+    if market.exists():
+        mkt = closes(gzip.decompress(market.read_bytes()).decode())
         cal, m = mkt.index, mkt.values
         for c in have:
-            text = gzip.decompress(_cache(c.cik).read_bytes()).decode()
+            text = gzip.decompress(_cache(c.cik, c.ticker, c.start).read_bytes()).decode()
             if not text:
                 continue
             s = on_calendar(closes(text), cal)
             listed_to = int(cal.searchsorted(c.end, side="right")) - 1
-            for f in fy[fy.cik == c.cik].itertuples():
-                rows.append({"cik": c.cik, "accessionNumber": f.accessionNumber,
+            # Each 10-K is measured on the listing that was trading the day it was filed.
+            for f in fy[(fy.cik == c.cik) & (fy.day >= c.start) & (fy.day <= c.end)].itertuples():
+                rows.append({"cik": c.cik, "accessionNumber": f.accessionNumber, "ticker": c.ticker,
                              **window_returns(s, m, cal, f.acceptance, listed_to)})
-    out = pd.DataFrame(rows, columns=["cik", "accessionNumber"] + [f"xret_{h}" for h in HORIZONS] + ["delisted_12m"])
+    out = pd.DataFrame(rows, columns=["cik", "accessionNumber", "ticker"] + [f"xret_{h}" for h in HORIZONS] + ["delisted_12m"])
+    out = out.drop_duplicates(["cik", "accessionNumber"])
     out.to_parquet(config.DERIVED / "returns.parquet", index=False)
-    log += [f"- Annual reports with a 12-month return: {int(out.xret_12m.notna().sum())} of {len(fy)}",
+    log += [f"- Companies with returns: {out.cik.nunique()}",
+            f"- Annual reports with a 12-month return: {int(out.xret_12m.notna().sum())} of {len(fy)}",
             f"- Of those, stock stopped trading within the 12 months: {int(out.delisted_12m.fillna(False).sum())}",
             "", "## Companies with no ticker match", ""]
     log += [f"- {n}" for n in tmap[tmap.ticker.isna()].name]
     (config.DERIVED / "price_log.md").write_text("\n".join(log) + "\n", encoding="utf-8")
-    print("\n".join(log[:10]))
+    print("\n".join(log[:12]))
 
 
 if __name__ == "__main__":

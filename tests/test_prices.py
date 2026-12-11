@@ -46,3 +46,15 @@ def test_reused_ticker_is_matched_by_date():
                             "endDate": pd.to_datetime(["2022-02-03", "2024-09-04"])})
     assert prices.pick(listing, "do", pd.Timestamp("2014-02-20")).endDate == pd.Timestamp("2022-02-03")
     assert prices.pick(listing, "DO", pd.Timestamp("2022-03-01")) is None
+
+
+def test_company_relisted_after_bankruptcy_gets_both_listings(monkeypatch):
+    listing = pd.DataFrame({"ticker": ["BTU", "BTU", "VAL"],
+                            "startDate": pd.to_datetime(["2001-05-22", "2017-04-03", "1992-03-17"]),
+                            "endDate": pd.to_datetime(["2017-03-31", "2026-12-09", "2017-07-14"])})
+    days = pd.to_datetime(["2014-02-20", "2016-03-01", "2018-02-20"])
+    fy = pd.DataFrame({"cik": 1, "accessionNumber": ["a", "b", "c"], "acceptance": days, "day": days})
+    sample = pd.DataFrame({"cik": [1], "name": ["Coal Co"], "tickers": ["BTU"]})
+    monkeypatch.setattr(prices, "filed_ticker", lambda cik, acc: "BTU")
+    m = prices.ticker_map(sample, fy, listing)
+    assert sorted(m.start.dt.year) == [2001, 2017]          # old shares and new shares, not Valspar's VAL
