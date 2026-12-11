@@ -1,14 +1,14 @@
 # Stock prices 2026-12-11
 
-- Companies matched to a ticker: 813 of 857
-- Stock listings to fetch (some companies have two): 836
+- Companies matched to a ticker: 812 of 857
+- Stock listings to fetch (some companies have two): 835
 - Listings found from the ticker in an old 10-K: 277
-- Fetched this run: 200
-- Listings with a price file: 545
-- Still to fetch: 291
+- Fetched this run: 50
+- Listings with a price file: 594
+- Still to fetch: 241
 - Stopped by the price service: Error: You have run over your hourly request allocation. Please upgrade at https://api.tiingo.com/pricing to have your limits increased.
-- Companies with returns: 490
-- Annual reports with a 12-month return: 5388 of 10057
+- Companies with returns: 489
+- Annual reports with a 12-month return: 5375 of 10057
 - Of those, stock stopped trading within the 12 months: 107
 
 ## Companies with no ticker match
@@ -36,6 +36,7 @@
 - BROADCOM CORP
 - L 3 COMMUNICATIONS HOLDINGS INC
 - TW TELECOM INC.
+- LAMAR ADVERTISING CO/NEW
 - ENDO HEALTH SOLUTIONS INC.
 - NETSUITE INC
 - PVR PARTNERS, L. P.
