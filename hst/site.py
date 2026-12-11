@@ -81,7 +81,8 @@ def summary(df: pd.DataFrame) -> dict:
         "meta": {
             "firmYears": res["n_firm_years"], "firms": res["n_firms"], "years": res["years"],
             "riskFactors": int(n_rf.group(1)) if n_rf else None,
-            "source": "sec" if "Text source: sec" in log else "hf",
+            "source": next((x.split(": ")[1] for x in log.splitlines() if x.startswith("- Text source:")), "hf"),
+            "priceFirms": int(df.loc[df["xret_12m"].notna(), "cik"].nunique()) if "xret_12m" in df else 0,
             "note": next((x.removeprefix("- Note: ") for x in log.splitlines() if x.startswith("- Note: ")), ""),
             "pulled": f"{early_tests.pulled_at():%Y-%m-%d}",
             "nTests": res["n_tests"], "nSurvive": sum(t["fdr"] for t in tests),

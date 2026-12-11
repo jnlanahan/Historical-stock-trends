@@ -35,8 +35,9 @@ nav a[aria-current="page"]{color:var(--ink);border-bottom-color:var(--flag)}
 .split{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;align-items:start}
 .answer{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:20px;align-items:center;border-top:1px solid var(--rule);padding:10px 0}
 .group{margin:26px 0 8px;font-size:17px}
-.bar{display:grid;grid-template-columns:44px minmax(0,1fr) 52px;gap:10px;align-items:center;font-size:13px;margin:5px 0}
-.bar i{display:block;height:16px} .bar b{display:block;height:100%;border-radius:0 4px 4px 0}
+.bar{display:grid;grid-template-columns:44px minmax(0,1fr) 62px;gap:10px;align-items:center;font-size:13px;margin:5px 0}
+.bar i{display:block;height:16px;position:relative} .bar b{display:block;height:100%;border-radius:3px}
+.bar i::before{content:"";position:absolute;left:var(--zero,0);top:-3px;bottom:-3px;border-left:1px solid var(--axis)}
 .bar strong{font-size:16px;text-align:right}
 @media (max-width:820px){.split,.answer{grid-template-columns:minmax(0,1fr)}}
 label{font-size:13px;color:var(--muted);display:block;margin-bottom:4px}
@@ -88,12 +89,15 @@ blockquote{margin:0 0 12px;padding-left:12px;border-left:3px solid var(--rule)}
 <script>
 const SHORT = {
   ev_severe:"Severe event", ev_2_06:"Write-down (impairment)", ev_2_05:"Restructuring",
-  ev_10k_amend:"Annual report amended", fwd_rev_growth:"Revenue growth", fwd_roa_change:"Change in return on assets", fwd_loss:"Net loss"
+  ev_10k_amend:"Annual report amended", fwd_rev_growth:"Revenue growth", fwd_roa_change:"Change in return on assets", fwd_loss:"Net loss",
+  xret_1w:"Stock vs market, week of the report", xret_3m:"Stock vs market, next 3 months", xret_6m:"Stock vs market, next 6 months", xret_12m:"Stock vs market, next 12 months"
 };
 const PHRASE = {
   ev_severe:"had a severe event within 12 months", ev_2_06:"announced a write-down within 12 months",
   ev_2_05:"announced a restructuring within 12 months", ev_10k_amend:"amended the report within 12 months",
-  fwd_rev_growth:"Average revenue growth the next year", fwd_roa_change:"Average change in return on assets the next year", fwd_loss:"lost money the next year"
+  fwd_rev_growth:"Average revenue growth the next year", fwd_roa_change:"Average change in return on assets the next year", fwd_loss:"lost money the next year",
+  xret_1w:"Average stock return minus the market, from the day before the report to a week after", xret_3m:"Average stock return minus the market over the next 3 months",
+  xret_6m:"Average stock return minus the market over the next 6 months", xret_12m:"Average stock return minus the market over the next 12 months"
 };
 const TOPIC = {cybersecurity:"Cyber attack", going_concern_liquidity:"Running short of cash", debt_covenants:"Breaking loan terms",
   customer_concentration:"Losing a big customer", key_personnel:"Losing key people", internal_control:"Weak accounting controls",
@@ -105,7 +109,7 @@ let co = {cik:null, fy:null};
 const $ = id => document.getElementById(id);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const num = n => n.toLocaleString("en-US");
-const isRate = o => !o.startsWith("fwd_") || o === "fwd_loss";
+const isRate = o => o.startsWith("ev_") || o === "fwd_loss";
 const pct = (x, d=1) => x == null ? "n/a" : (x*100).toFixed(d) + "%";
 const pts = x => (x > 0 ? "+" : "") + (x*100).toFixed(1) + " pts";
 const test = (s,o) => S.tests.find(t => t.s === s && t.o === o);
@@ -195,32 +199,48 @@ const GROUPS = [
   ["Quiet shifts in the accounts", ["dso_change","fg_growth_minus_sales","raw_growth_minus_sales","inventory_growth_minus_sales","defrev_growth_minus_sales","dpo_change","allowance_ratio_change","warranty_to_sales_change","tax_to_book_change","accruals_to_assets","goodwill_to_equity","max_customer_pct"]]
 ];
 const FRONT = {
+  xret_12m:["Stock price, next 12 months", "Average stock return compared with the overall market, over the 12 months after the report. Below zero means the stock did worse than the market."],
+  xret_6m:["Stock price, next 6 months", "Average stock return compared with the overall market, over the 6 months after the report. Below zero means the stock did worse than the market."],
+  xret_3m:["Stock price, next 3 months", "Average stock return compared with the overall market, over the 3 months after the report. Below zero means the stock did worse than the market."],
+  xret_1w:["Stock price, the week the report came out", "Average stock return compared with the overall market, from the day before the report to a week after."],
   fwd_loss:["Lost money the next year", "Out of 100 companies, how many lost money the next year."],
   ev_severe:["Serious trouble within a year", "Out of 100 companies, how many had a bankruptcy, debt default, delisting warning, withdrawn accounts or late annual report within a year."],
   ev_2_05:["Layoffs or closures within a year", "Out of 100 companies, how many announced a restructuring within a year."],
   ev_2_06:["Big write-down within a year", "Out of 100 companies, how many announced a large write-down of assets within a year."],
   fwd_rev_growth:["Sales growth the next year", "Average sales growth the next year. A shorter blue bar is the bad sign."]
 };
-let front = "fwd_loss";
+let front = null;
 const rank = t => t.fdr && t.spread > 0 ? (t.holds ? 0 : 1) : 2;
 const scoreChip = t => rank(t) === 0 ? '<span class="chip ok">✓ Real warning sign</span>'
   : rank(t) === 1 ? '<span class="chip">~ Goes with trouble, but current profits may explain it</span>'
   : t.fdr ? '<span class="chip">↺ Opposite of what was expected</span>' : '<span class="chip">✕ No clear link</span>';
 
+function shortAnswer(){
+  const count = o => { const ts = S.tests.filter(t => t.o === o); return [ts.filter(t => rank(t) === 0).length, ts.length]; };
+  const [loss, n] = count("fwd_loss"), [stock, ns] = count("xret_12m"), m = S.meta;
+  if(!ns) return `<div class="note">This does not test the stock price yet. No prices have been collected.</div>`;
+  return `<section class="card"><h2>The short answer so far</h2>
+    <p><b>Trouble at the company: yes.</b> ${loss} of ${n} signs in the annual report are real warnings that the company will lose money the next year.</p>
+    <p><b>The stock price: ${stock ? "for a few signs" : "not so far"}.</b> ${stock} of ${ns} signs are real warnings that the stock will do worse than the market over the next 12 months.</p>
+    <p class="small muted">Stock results are preliminary. Prices are in for ${num(m.priceFirms)} of ${num(m.firms)} companies, chosen at random; the rest are still downloading. A common explanation for a gap like this is that investors have already seen the bad news in earnings announcements before the annual report arrives. This data cannot confirm that.</p></section>`;
+}
+
 function overview(){
-  const growth = front === "fwd_rev_growth", fmt = growth ? v => pct(v) : v => (v*100).toFixed(0);
+  const have = Object.keys(FRONT).filter(o => S.tests.some(t => t.o === o));
+  if(!have.includes(front)) front = have[0];
+  const stock = front.startsWith("xret_"), growth = front === "fwd_rev_growth";
+  const fmt = stock ? v => (v > 0 ? "+" : "") + (v*100).toFixed(1) + "%" : growth ? v => pct(v) : v => (v*100).toFixed(0);
   const tests = S.tests.filter(t => t.o === front);
-  const max = Math.max(...tests.flatMap(t => [t.hi, t.lo]));
-  const bar = (label, v, color) => `<div class="bar"><span>${label}</span><i><b style="width:${Math.max(0,v)/max*100}%;background:var(${color})"></b></i><strong>${fmt(v)}</strong></div>`;
+  const vals = tests.flatMap(t => [t.hi, t.lo]), max = Math.max(0, ...vals), min = Math.min(0, ...vals), span = (max - min) || 1;
+  const bar = (label, v, color) => `<div class="bar"><span>${label}</span><i style="--zero:${-min/span*100}%"><b style="margin-left:${(Math.min(v,0)-min)/span*100}%;width:${Math.abs(v)/span*100}%;background:var(${color})"></b></i><strong>${fmt(v)}</strong></div>`;
   const row = t => `<div class="answer"><div><b>${NAMES[t.s]}</b><br>${scoreChip(t)}</div>
     <div>${bar(t.yesNo ? "Yes" : "Most", t.hi, "--flag")}${bar(t.yesNo ? "No" : "Least", t.lo, "--base")}</div></div>`;
   const real = tests.filter(t => rank(t) === 0).length;
-  return coverageNote() + `
-  <section class="card"><h2>What in an annual report warns of trouble ahead?</h2>
+  return coverageNote() + shortAnswer() + `
+  <section class="card"><h2>Every sign, one by one</h2>
     <p>Each row is one thing a company can say or do in its annual report. Blue is the companies that did it, or did it most. Grey is the companies that did not, or did it least.</p>
-    <p><b>This does not test the stock price yet.</b> No prices have been collected. It tests whether trouble at the company followed.</p>
-    <label for="front-outcome">Kind of trouble</label>
-    <select id="front-outcome">${Object.keys(FRONT).map(o => `<option value="${o}" ${o===front?"selected":""}>${FRONT[o][0]}</option>`).join("")}</select>
+    <label for="front-outcome">Compare against</label>
+    <select id="front-outcome">${have.map(o => `<option value="${o}" ${o===front?"selected":""}>${FRONT[o][0]}</option>`).join("")}</select>
     <p style="margin-top:12px">${FRONT[front][1]} <b>${real} of ${tests.length}</b> signs checked are real warning signs for this.</p>
     <p class="small muted">Real warning sign: the gap is unlikely to be luck, and is still there after allowing for how profitable the company already was. “Most” and “Least” are the top and bottom fifth of companies each year.</p>
     ${GROUPS.map(([title, list]) => { const g = list.map(s => tests.find(t => t.s === s)).filter(Boolean).sort((a,b) => rank(a)-rank(b) || b.spread-a.spread);
@@ -341,13 +361,14 @@ function method(){
   const m = S.meta;
   return `<section class="card"><h2>How this works</h2>
     <h3>Which companies</h3><p>US companies whose shares held by the public were worth $2 billion or more in mid-2013. The list was fixed then, so companies that later failed stay in. Companies that became large after 2013 are not here.</p>
-    <h3>Where the text comes from</h3><p>${m.source==="sec"?"Annual reports (10-K filings) downloaded from the SEC.":"EDGAR-CORPUS, a public research copy of SEC annual reports that stops at filings made in 2020."} Data collected ${esc(m.pulled)}.</p>
+    <h3>Where the text comes from</h3><p>${m.source==="hf"?"EDGAR-CORPUS, a public research copy of SEC annual reports that stops at filings made in 2020.":m.source==="both"?"EDGAR-CORPUS, a public research copy of SEC annual reports, for older years, and the SEC's own archive for newer ones. Year-over-year changes are not measured across the switch between the two.":"Annual reports (10-K filings) downloaded from the SEC."} Data collected ${esc(m.pulled)}.</p>
     <h3>How a signal is tested</h3><p>Each year, companies are ranked on the signal and split into fifths. The fifth showing the most warning is compared with the fifth showing the least. Signals that are usually zero are split into happened and did not happen. Event outcomes are skipped where the following 12 months were not yet over.</p>
     <h3>The luck check</h3><p>With ${m.nTests} tests, some look good by accident. A false-discovery correction at 10% keeps the ones unlikely to be luck. This still does not prove the words cause or even add anything: troubled companies may simply write differently.</p>
     <h3>Checks that allow for current profits</h3>
     <div class="scroll"><table><tr><th>Check</th><th>Odds multiple</th><th>Reports</th><th>p-value</th></tr>${S.controls.map(c=>`<tr><td>${esc(c.check.replace("->","→"))}</td><td>${c.or.toFixed(2)}×</td><td>${num(c.n)}</td><td>${c.p < 0.001 ? "below 0.001" : c.p.toFixed(3)}</td></tr>`).join("")}</table></div>
     <p class="small muted">Only these three have been checked this way. The other results do not allow for how the company was already doing.</p>
-    <h3>Not included</h3><p>Stock prices, news and earnings calls.</p>
+    <h3>Stock prices</h3><p>${m.priceFirms ? `Daily prices from Tiingo for ${num(m.priceFirms)} of ${num(m.firms)} companies so far, fetched in random order. Each return starts at the first market close after the report became public and is compared with an S&P 500 fund over the same days. If a stock stopped trading, its last price is used and the money is assumed to earn the market return afterwards. Shares wiped out in a bankruptcy are not always captured.` : "Not collected yet."}</p>
+    <h3>Not included</h3><p>News and earnings calls.</p>
     <h3>Licence limit</h3><p>Some tone signals use the Loughran-McDonald word lists, which are free for academic research. Showing those results on a commercial or public site needs the authors' permission.</p></section>`;
 }
 
