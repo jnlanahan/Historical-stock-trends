@@ -58,3 +58,14 @@ def test_company_relisted_after_bankruptcy_gets_both_listings(monkeypatch):
     monkeypatch.setattr(prices, "filed_ticker", lambda cik, acc: "BTU")
     m = prices.ticker_map(sample, fy, listing)
     assert sorted(m.start.dt.year) == [2001, 2017]          # old shares and new shares, not Valspar's VAL
+
+
+def test_price_path_runs_from_a_year_before_to_a_year_after():
+    cal = pd.bdate_range("2018-01-01", periods=800)
+    mkt = np.full(800, 100.0)
+    px = pd.Series(np.r_[np.linspace(200, 100, 301), np.full(499, 100.0)], index=cal)   # halves, then flat
+    s = prices.on_calendar(px, cal)
+    path = prices.price_path(s, mkt, 300, 799)
+    assert len(path) == 25 and path[0] == 0
+    assert np.isclose(path[12], 100 / s[48] - 1) and np.isclose(path[24], path[12])
+    assert prices.price_path(s, mkt, 100, 799) is None                                  # no full year before

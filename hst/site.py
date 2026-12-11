@@ -12,7 +12,7 @@ import re
 import pandas as pd
 import statsmodels.formula.api as smf
 
-from . import config, early_tests, filings
+from . import config, early_tests, filings, prices
 
 OUT = config.ROOT / "site" / "data"
 SHARDS = 24
@@ -54,6 +54,33 @@ def _holds(d: pd.DataFrame, out: str, spread: float):
     return bool(fit.pvalues["hit"] < 0.05 and fit.params["hit"] * spread > 0)
 
 
+def _paths(d: pd.DataFrame, flagged: pd.Series):
+    """Average stock-minus-market path, a year either side of the report, for the
+    flagged reports and the comparison ones."""
+    d = d.dropna(subset=prices.PATH_COLS)
+    hi, lo = d[flagged.reindex(d.index) == 1], d[flagged.reindex(d.index) == 0]
+    if len(hi) < 30 or len(lo) < 30:
+        return None
+    return {"hi": [_r(x) for x in hi[prices.PATH_COLS].mean()], "lo": [_r(x) for x in lo[prices.PATH_COLS].mean()],
+            "nHi": len(hi), "nLo": len(lo)}
+
+
+def paths(df: pd.DataFrame) -> dict:
+    if prices.PATH_COLS[0] not in df:
+        return {}
+    out = {}
+    for sig, (_, sdir) in early_tests.SIGNALS.items():
+        if sig not in df:
+            continue
+        d, _ = early_tests.assign_groups(df.dropna(subset=[sig]), sig, sdir)
+        d = d[d.q.isin([1, 5])]
+        out[sig] = _paths(d, (d.q == 5).astype(int))
+    for ev in ("fwd_loss", "ev_severe", "ev_2_05", "ev_2_06"):  # what the stock did around reports that trouble followed
+        d = df.dropna(subset=[ev])
+        out[ev] = _paths(d, d[ev])
+    return {k: v for k, v in out.items() if v}
+
+
 def summary(df: pd.DataFrame) -> dict:
     res = json.loads((config.DERIVED / "early_results.json").read_text(encoding="utf-8"))
     log = (config.DERIVED / "run_log.md").read_text(encoding="utf-8")
@@ -91,6 +118,7 @@ def summary(df: pd.DataFrame) -> dict:
         "outcomes": {k: v[0] for k, v in early_tests.OUTCOMES.items()},
         "events": filings.EVENT_ITEMS,
         "tests": tests,
+        "paths": paths(df),
         "foreshadowing": res["foreshadowing"],
         "controls": controls,
     }

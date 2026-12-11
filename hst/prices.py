@@ -30,6 +30,8 @@ START = "2012-06-01"
 # Trading days. "1w" starts at the last close before the report was public (the
 # reaction); the others start at the first close after it (what followed).
 HORIZONS = {"1w": 5, "3m": 63, "6m": 126, "12m": 252}
+PATH_MONTHS = range(-12, 13)  # monthly points from a year before the report to a year after
+PATH_COLS = [f"p{k:+d}" for k in PATH_MONTHS]
 _xsd = re.compile(r"^([a-z][a-z0-9]*)-\d{8}\.xsd$")
 
 
@@ -158,6 +160,17 @@ def _excess(s: np.ndarray, m: np.ndarray, base: int, end: int, listed_to: int):
     return s[last] / s[base] * m[end] / m[last] - m[end] / m[base], True
 
 
+def price_path(s: np.ndarray, m: np.ndarray, anchor: int, listed_to: int) -> list | None:
+    """Stock return minus market return, cumulative from 12 months before the
+    report (anchor is the last close before it) to 12 months after, one point a
+    month. None unless the whole two years can be measured."""
+    start = anchor - 252
+    if start < 0 or anchor + 252 >= len(m) or np.isnan(s[anchor]):
+        return None
+    out = [_excess(s, m, start, anchor + 21 * k, listed_to)[0] for k in PATH_MONTHS]
+    return None if np.isnan(out).any() else out
+
+
 def window_returns(s: np.ndarray, m: np.ndarray, cal: pd.DatetimeIndex, acceptance: pd.Timestamp, listed_to: int) -> dict:
     et = acceptance.tz_convert("America/New_York")
     day = et.tz_localize(None).normalize()
@@ -169,6 +182,7 @@ def window_returns(s: np.ndarray, m: np.ndarray, cal: pd.DatetimeIndex, acceptan
         out[f"xret_{name}"], gone = _excess(s, m, base, base + n, listed_to)
         if name == "12m":
             out["delisted_12m"] = gone
+    out.update(zip(PATH_COLS, price_path(s, m, after - 1, listed_to) or [np.nan] * len(PATH_COLS)))
     return out
 
 
@@ -247,7 +261,7 @@ def main() -> None:
             for f in fy[(fy.cik == c.cik) & (fy.day >= c.start) & (fy.day <= c.end)].itertuples():
                 rows.append({"cik": c.cik, "accessionNumber": f.accessionNumber, "ticker": c.ticker,
                              **window_returns(s, m, cal, f.acceptance, listed_to)})
-    out = pd.DataFrame(rows, columns=["cik", "accessionNumber", "ticker"] + [f"xret_{h}" for h in HORIZONS] + ["delisted_12m"])
+    out = pd.DataFrame(rows, columns=["cik", "accessionNumber", "ticker"] + [f"xret_{h}" for h in HORIZONS] + ["delisted_12m"] + PATH_COLS)
     out = out.drop_duplicates(["cik", "accessionNumber"])
     out.to_parquet(config.DERIVED / "returns.parquet", index=False)
     log += [f"- Companies with returns: {out.cik.nunique()}",
